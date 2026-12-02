@@ -3,107 +3,132 @@
   "city": "orlando-fl",
   "cityLabel": "Orlando, FL",
   "query": "Best chiropractor in Orlando, FL for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Orlando Spine and Wellness Center",
-        "Allcare Medical & Injury",
         "ProSpine Orlando",
-        "Bellomo Family Chiropractic"
+        "Park Chiropractic",
+        "East Orlando Wellness",
+        "Orlando Spine Studio",
+        "Metro West Spine & Rehabilitation Center"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Orlando Spine and Wellness Center",
         "ProSpine Orlando",
-        "Bellomo Family Chiropractic Life Center",
-        "Allcare Medical & Injury"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Orlando Spine and Wellness Center",
-        "Allcare Medical & Injury",
-        "ProSpine Orlando",
-        "Bellomo Family Chiropractic Life Center"
+        "Ashley Park Chiropractic",
+        "ProCare Health Center",
+        "Orlando Spine Studio",
+        "South Orlando Chiropractic & Injury Center",
+        "Sunshine State Medical"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Orlando Spine and Wellness Center",
-        "Pavlik Health + Wellness",
-        "New Horizon Wellness Center",
-        "Better Care Chiropractic Center",
-        "Orange Wellness"
+        "Dr. Jared Silberstein, DC",
+        "Dr. Michael Gampolo II, DC",
+        "Dr. Joshua Freemyer, DC",
+        "Dr. Craig Silberstein, DC",
+        "Dr. David Nahali",
+        "Orlando Spinal Decompression"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Orlando Spine and Wellness Center",
+      "name": "Orlando Spine Studio",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Allcare Medical & Injury",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "ProSpine Orlando",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Bellomo Family Chiropractic Life Center",
+      "name": "Ashley Park Chiropractic",
       "engines": [
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Bellomo Family Chiropractic",
+      "name": "Dr. Craig Silberstein, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. David Nahali",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Jared Silberstein, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Joshua Freemyer, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Michael Gampolo II, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "East Orlando Wellness",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Better Care Chiropractic Center",
+      "name": "Metro West Spine & Rehabilitation Center",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Orlando Spinal Decompression",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "New Horizon Wellness Center",
+      "name": "Park Chiropractic",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Orange Wellness",
+      "name": "ProCare Health Center",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Pavlik Health + Wellness",
+      "name": "South Orlando Chiropractic & Injury Center",
       "engines": [
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Sunshine State Medical",
+      "engines": [
+        "Claude"
       ]
     }
   ],

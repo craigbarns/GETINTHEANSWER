@@ -3,46 +3,33 @@
   "city": "chicago-il",
   "cityLabel": "Chicago, IL",
   "query": "Top personal injury lawyer in Chicago, IL with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Clifford Law Offices",
-        "Salvi, Schostok & Pritchard P.C",
-        "Rapoport Weisberg & Sims P.C",
-        "Loevy & Loevy",
-        "Willens & Baez"
+        "Smith LaCien LLP",
+        "Birg Law",
+        "Collins Law Group"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Clifford Law Offices",
-        "Salvi, Schostok & Pritchard P.C",
-        "Rapoport Weisberg & Sims P.C",
-        "Willens & Baez",
-        "Loevy + Loevy"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Clifford Law Offices",
-        "Salvi, Schostok & Pritchard P.C",
-        "Rapoport Weisberg & Sims P.C",
-        "Loevy + Loevy",
-        "Willens & Baez"
+        "Wise Law Offices",
+        "Smith LaCien LLP",
+        "Birg Injury Law",
+        "Collins Law Group"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Clifford Law Offices",
-        "Salvi, Schostok & Pritchard P.C",
         "Corboy & Demetrio",
-        "Smith LaCien LLP",
-        "Malman Law"
+        "Power Rogers"
       ]
     }
   ],
@@ -52,41 +39,33 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Salvi, Schostok & Pritchard P.C",
+      "name": "Collins Law Group",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Loevy & Loevy",
+      "name": "Smith LaCien LLP",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Rapoport Weisberg & Sims P.C",
+      "name": "Birg Injury Law",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Willens & Baez",
+      "name": "Birg Law",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
@@ -96,17 +75,17 @@
       ]
     },
     {
-      "name": "Malman Law",
+      "name": "Power Rogers",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Smith LaCien LLP",
+      "name": "Wise Law Offices",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 12
 }

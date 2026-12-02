@@ -3,106 +3,81 @@
   "city": "columbus-oh",
   "cityLabel": "Columbus, OH",
   "query": "Who offers 24/7 emergency AC repair near me in Columbus, OH?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Service Experts Columbus",
-        "Buckeye Heating, Cooling, Plumbing & Electrical",
-        "Custom Air",
-        "DorMar Heating, Air Conditioning & Plumbing",
-        "Fire & Ice Heating, Cooling, Plumbing & Electrical"
+        "Quality Air Heating and Air Conditioning",
+        "Fire & Ice",
+        "Comfort Crew Heating & Cooling",
+        "Atlas Butler"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Service Experts Columbus",
-        "Buckeye Heating, Cooling, Plumbing & Electrical",
-        "DorMar Heating, Air Conditioning & Plumbing",
-        "Custom Air",
-        "Fire & Ice Heating, Cooling, Plumbing & Electrical"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Service Experts Columbus",
-        "Buckeye Heating, Cooling, Plumbing & Electrical",
-        "DorMar Heating, Air Conditioning & Plumbing",
-        "Fire & Ice Heating, Cooling, Plumbing & Electrical"
+        "Quality Air and Heat",
+        "Fire & Ice",
+        "Comfort Crew Heating & Cooling",
+        "Atlas Butler"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Indoor Temp",
-        "Service Experts Columbus",
+        "Maxim Aire",
+        "Thermo Pros Heating & Cooling",
+        "American Air Heating, Cooling, Electric, and Plumbing",
+        "Fire & Ice",
         "The Waterworks",
-        "Right Way Heating & Cooling",
-        "Muetzel Plumbing, Heating & Cooling",
-        "Airtron Columbus",
+        "Atlas Butler",
         "Logan Services",
-        "Atlas Butler"
+        "Custom Air"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Service Experts Columbus",
+      "name": "Atlas Butler",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Buckeye Heating, Cooling, Plumbing & Electrical",
+      "name": "Fire & Ice",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "DorMar Heating, Air Conditioning & Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Fire & Ice Heating, Cooling, Plumbing & Electrical",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Custom Air",
+      "name": "Comfort Crew Heating & Cooling",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Airtron Columbus",
+      "name": "Service Experts Columbus",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "American Air Heating, Cooling, Electric, and Plumbing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Atlas Butler",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Indoor Temp",
+      "name": "Custom Air",
       "engines": [
         "Perplexity"
       ]
@@ -114,15 +89,21 @@
       ]
     },
     {
-      "name": "Muetzel Plumbing, Heating & Cooling",
+      "name": "Maxim Aire",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Right Way Heating & Cooling",
+      "name": "Quality Air Heating and Air Conditioning",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Quality Air and Heat",
+      "engines": [
+        "Claude"
       ]
     },
     {
@@ -130,7 +111,13 @@
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Thermo Pros Heating & Cooling",
+      "engines": [
+        "Perplexity"
+      ]
     }
   ],
-  "totalNamed": 22
+  "totalNamed": 18
 }

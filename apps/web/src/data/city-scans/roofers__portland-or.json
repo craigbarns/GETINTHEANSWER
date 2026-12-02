@@ -3,102 +3,86 @@
   "city": "portland-or",
   "cityLabel": "Portland, OR",
   "query": "Who is the best roofing contractor in Portland, OR for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Elements Roofing",
-        "Greater Purpose Construction",
-        "ELM Construction",
-        "IronHead Roofing",
-        "Western Pacific Roofing"
+        "Certified Roofing Services",
+        "USA Roofing & Waterproofing LLC",
+        "Tom's Roofing & General Contractor Inc",
+        "Gibson Roofing",
+        "Black Diamond Roofing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "ELM Construction",
-        "Greater Purpose Roofing",
-        "Elements Roofing",
-        "Western Pacific Roofing",
-        "IronHead Roofing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Elements Roofing",
-        "Greater Purpose",
-        "ELM Construction",
-        "IronHead Roofing",
-        "Western Pacific Roofing"
+        "Certified Roofing Services Portland",
+        "USA Roofing & Waterproofing LLC",
+        "IBEX Roof",
+        "Best Choice Roofing",
+        "Gibson Roofing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "Geek Roofing",
+        "USA Roofing & Waterproofing",
+        "Pacific Ridge Roofing",
         "Interstate Roofing",
-        "Roof & Nail",
-        "Sawtooth Roofing",
-        "Clear Vision Construction LLC",
-        "Kenai Construction"
+        "Pioneer Roofers"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "ELM Construction",
+      "name": "Gibson Roofing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Elements Roofing",
+      "name": "USA Roofing & Waterproofing LLC",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "IronHead Roofing",
+      "name": "Best Choice Roofing",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Western Pacific Roofing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Clear Vision Construction LLC",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Greater Purpose",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Greater Purpose Construction",
+      "name": "Black Diamond Roofing",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Greater Purpose Roofing",
+      "name": "Certified Roofing Services",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Certified Roofing Services Portland",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Geek Roofing",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "IBEX Roof",
       "engines": [
         "Claude"
       ]
@@ -110,23 +94,29 @@
       ]
     },
     {
-      "name": "Kenai Construction",
+      "name": "Pacific Ridge Roofing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Roof & Nail",
+      "name": "Pioneer Roofers",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Sawtooth Roofing",
+      "name": "Tom's Roofing & General Contractor Inc",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "USA Roofing & Waterproofing",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 15
 }

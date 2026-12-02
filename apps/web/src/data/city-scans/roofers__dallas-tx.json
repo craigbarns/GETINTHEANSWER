@@ -3,102 +3,101 @@
   "city": "dallas-tx",
   "cityLabel": "Dallas, TX",
   "query": "Who is the best roofing contractor in Dallas, TX for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Bert Roofing",
-        "EDP Roofing",
-        "JRH Construction",
-        "Bold Roofing",
-        "T-Rock Roofing"
+        "New View Roofing",
+        "Dwell Roofing & Exteriors",
+        "Trinity Roofing",
+        "Roof Raiders & Co",
+        "Firefighter Roofing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "EDP Roofing",
-        "JRH Construction",
-        "Bert Roofing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "EDP Roofing",
-        "JRH Construction",
-        "Bert Roofing",
-        "Bold Roofing",
-        "Roof Raiders & Co"
+        "New View Roofing",
+        "Dwell Roofing & Exteriors",
+        "Roof Raiders & Co",
+        "Trinity Roofing Construction"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "KPost Company",
-        "Bold Roofing",
-        "Dane Roofing"
+        "Arrington Roofing",
+        "DISCOUNTED ROOFING LLC",
+        "Results Roofing",
+        "T Rock Roofing & Contracting"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Bert Roofing",
+      "name": "Dwell Roofing & Exteriors",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Bold Roofing",
+      "name": "New View Roofing",
       "engines": [
         "ChatGPT",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "EDP Roofing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "JRH Construction",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Dane Roofing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "KPost Company",
-      "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
       "name": "Roof Raiders & Co",
       "engines": [
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "T-Rock Roofing",
+      "name": "Arrington Roofing",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "DISCOUNTED ROOFING LLC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Firefighter Roofing",
       "engines": [
         "ChatGPT"
       ]
+    },
+    {
+      "name": "Results Roofing",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "T Rock Roofing & Contracting",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Trinity Roofing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Trinity Roofing Construction",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 13
 }

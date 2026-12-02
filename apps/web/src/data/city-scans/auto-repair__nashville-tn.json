@@ -3,100 +3,92 @@
   "city": "nashville-tn",
   "cityLabel": "Nashville, TN",
   "query": "Best independent auto repair shop in Nashville, TN for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "German Performance Options (GPO)",
+        "EurWerks",
+        "German Motorworks",
         "Rennstahl",
-        "EuroFix",
         "Import Specialty Service",
-        "EurWerks"
+        "Lance's Foreign Auto Repair"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "German Performance Options (GPO)",
-        "Rennstahl",
+        "EurWerks",
         "German Motorworks",
-        "EuroFix"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "German Performance Options (GPO)",
+        "German Performance Options",
         "Rennstahl",
-        "German Motorworks",
-        "EuroFix",
-        "Import Specialty Service"
+        "Exotic Autosport"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "German Performance Options",
         "EurWerks",
-        "Rennstahl",
         "Mentor Auto Service",
-        "German Motorworks",
-        "GPO Tuning"
+        "Import Auto Maintenance",
+        "Rennstahl"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Rennstahl",
+      "name": "EurWerks",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "EuroFix",
+      "name": "Rennstahl",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
       "name": "German Motorworks",
       "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "German Performance Options",
+      "engines": [
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "German Performance Options (GPO)",
+      "name": "Exotic Autosport",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "EurWerks",
+      "name": "Import Auto Maintenance",
       "engines": [
-        "ChatGPT",
         "Perplexity"
       ]
     },
     {
       "name": "Import Specialty Service",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "GPO Tuning",
+      "name": "Lance's Foreign Auto Repair",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
@@ -106,5 +98,5 @@
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 15
 }

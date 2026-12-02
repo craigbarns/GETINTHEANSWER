@@ -3,147 +3,96 @@
   "city": "charlotte-nc",
   "cityLabel": "Charlotte, NC",
   "query": "Who is the best roofing contractor in Charlotte, NC for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "WaynCo Roofing",
-        "ARX Roofing & Exteriors",
-        "Masters Roofing",
-        "Merritt Roofing",
-        "Steele Restoration"
+        "ProGuard Roofing and Restoration",
+        "Royal Guard Roofing and Restoration",
+        "Roof Medic",
+        "Storm Guard Roofing of Charlotte",
+        "Carolina Storm Roofing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "WaynCo Roofing",
-        "Masters Roofing",
-        "ARX Roofing & Exteriors",
-        "Steele Restoration",
-        "Mitten & Company"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "WaynCo Roofing",
-        "ARX Roofing",
-        "Steel Restoration",
-        "Masters Roofing Inc",
-        "Merritt Roofing"
+        "Roof Medic",
+        "Storm Guard Roofing of Charlotte",
+        "Carolina Storm Roofing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Southern Star Roofing",
-        "Carolina Storm Roofing",
+        "Best Roofing Now LLC",
+        "Weatherguard Roofing LLC",
         "Roof Medic",
-        "Race City Roofing",
-        "Taylor Roofing",
-        "Well Krafted Roofing"
+        "Charlotte Ace Roofing",
+        "Merritt Roofing"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "WaynCo Roofing",
+      "name": "Roof Medic",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "ARX Roofing & Exteriors",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Masters Roofing",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Merritt Roofing",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Steele Restoration",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "ARX Roofing",
-      "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
       "name": "Carolina Storm Roofing",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Masters Roofing Inc",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Mitten & Company",
-      "engines": [
+        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Race City Roofing",
+      "name": "Storm Guard Roofing of Charlotte",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Best Roofing Now LLC",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Roof Medic",
+      "name": "Charlotte Ace Roofing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Southern Star Roofing",
+      "name": "Merritt Roofing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Steel Restoration",
+      "name": "ProGuard Roofing and Restoration",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Taylor Roofing",
+      "name": "Royal Guard Roofing and Restoration",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Well Krafted Roofing",
+      "name": "Weatherguard Roofing LLC",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 13
 }

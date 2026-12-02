@@ -3,110 +3,116 @@
   "city": "scottsdale-az",
   "cityLabel": "Scottsdale, AZ",
   "query": "Who is the best real estate agent to sell a luxury home in Scottsdale, AZ?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Mike Domer",
-        "Katrina Barrett",
-        "Marta Walsh",
-        "Nadine De Luca",
-        "Joan Levinson"
+        "Darren Tackett - The Tackett Team at eXp Realty",
+        "Kim Panozzo - HomeSmart",
+        "Mikhail Quijada - Compass",
+        "Russ Lyon Sotheby's International Realty - J. Todd Simpson",
+        "Katy White - Scottsdale Luxury Real Estate Agent"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Katrina Barrett",
-        "Joan Levinson",
-        "Mike Domer",
-        "Marta Walsh",
-        "Nadine De Luca"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Joan Levinson",
-        "Katrina Barrett",
-        "Mike Domer",
-        "Marta Walsh",
-        "Nadine De Luca"
+        "Darren Tackett at eXp Realty",
+        "Mikhail Quijada at Compass",
+        "Russ Lyon Sotheby's International Real Estate"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Darren Tackett / The Tackett Team",
-        "Katrina Barrett",
         "Mike Domer",
-        "Lauren Whitfield",
-        "Johnathon de Young"
+        "Yong Choi",
+        "Shay Noonan / ONE Team Scottsdale",
+        "David Arustamian",
+        "Michelle Macklin"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Katrina Barrett",
+      "name": "Darren Tackett - The Tackett Team at eXp Realty",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Darren Tackett at eXp Realty",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "David Arustamian",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Katy White - Scottsdale Luxury Real Estate Agent",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Kim Panozzo - HomeSmart",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Michelle Macklin",
+      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Mike Domer",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Joan Levinson",
+      "name": "Mikhail Quijada - Compass",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Marta Walsh",
+      "name": "Mikhail Quijada at Compass",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Nadine De Luca",
+      "name": "Russ Lyon Sotheby's International Real Estate",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Darren Tackett / The Tackett Team",
+      "name": "Russ Lyon Sotheby's International Realty - J. Todd Simpson",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Johnathon de Young",
+      "name": "Shay Noonan / ONE Team Scottsdale",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Lauren Whitfield",
+      "name": "Yong Choi",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 13
 }

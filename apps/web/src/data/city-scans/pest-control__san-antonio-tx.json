@@ -3,102 +3,112 @@
   "city": "san-antonio-tx",
   "cityLabel": "San Antonio, TX",
   "query": "Best pest control company in San Antonio, TX for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Accurate Pest Control",
-        "Orkin",
-        "Truly Nolen",
-        "Moxie Pest Control",
-        "Massey Services"
+        "Beeline Pest Control",
+        "ABC Home & Commercial Services",
+        "Terminix",
+        "Ratheon Pest Systems",
+        "Xout Pest Control",
+        "HomeTeam Pest Defense"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Accurate Pest Control",
-        "Orkin",
-        "Moxie Pest Control",
-        "Truly Nolen"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Accurate Pest Control",
+        "Beeline Pest Control",
+        "Pro Defense Pest Control",
+        "ABC Home & Commercial Services",
         "Terminix",
-        "Truly Nolen Pest & Termite Control",
-        "Moxie Pest Control",
-        "Orkin"
+        "X Out Pest Services"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "ABC Home & Commercial Services",
+        "Stride Pest Control",
         "Terminix",
+        "HomeTeam Pest Defense",
+        "ABC Home & Commercial Services",
+        "Massey Services",
         "Orkin"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Orkin",
+      "name": "ABC Home & Commercial Services",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Accurate Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Moxie Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
       ]
     },
     {
       "name": "Terminix",
       "engines": [
-        "Gemini",
+        "ChatGPT",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Truly Nolen",
+      "name": "Beeline Pest Control",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "ABC Home & Commercial Services",
+      "name": "HomeTeam Pest Defense",
       "engines": [
+        "ChatGPT",
         "Perplexity"
       ]
     },
     {
       "name": "Massey Services",
       "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Orkin",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Pro Defense Pest Control",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Ratheon Pest Systems",
+      "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Truly Nolen Pest & Termite Control",
+      "name": "Stride Pest Control",
       "engines": [
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "X Out Pest Services",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Xout Pest Control",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],

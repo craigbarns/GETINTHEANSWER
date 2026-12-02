@@ -3,46 +3,40 @@
   "city": "scottsdale-az",
   "cityLabel": "Scottsdale, AZ",
   "query": "Best med spa in Scottsdale, AZ for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Perfect Dose",
+        "Inside Out Aesthetics",
+        "Ziva Wellness MD",
         "DHH Med Spa",
-        "DermaPrecision",
-        "KORA Aesthetics",
-        "Aesthetic IQ Clinic",
-        "Body Preserve"
+        "BabyFace"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Perfect Dose",
+        "Inside Out Aesthetics",
         "DHH Med Spa",
-        "DermaPrecision",
-        "Esthetic Finesse",
-        "Aesthetic IQ Clinic",
-        "Skin Savvy Aesthetics"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "DHH Med Spa",
-        "Aesthetic IQ Clinic",
-        "DermaPrecision",
-        "Esthetic Finesse"
+        "Adam & Eve Medical Aesthetics",
+        "Avinity Health",
+        "Ziva Wellness MD",
+        "Shapiro Aesthetic Plastic Surgery & Skin Klinic"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Adam & Eve Medical Aesthetics",
         "The Flawless Lab - Medspa",
-        "DHH Med Spa",
         "Inside Out Aesthetics",
-        "Haus of Confidence",
-        "SkinSpirit"
+        "Phoenix Skin Medical Surgical Group",
+        "Adam & Eve Medical Aesthetics",
+        "Ziva Wellness MD",
+        "Moderne Medical Aesthetics",
+        "DHH Med Spa"
       ]
     }
   ],
@@ -52,73 +46,67 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Aesthetic IQ Clinic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "DermaPrecision",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Esthetic Finesse",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Adam & Eve Medical Aesthetics",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Body Preserve",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Haus of Confidence",
-      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Inside Out Aesthetics",
       "engines": [
+        "ChatGPT",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "KORA Aesthetics",
+      "name": "Ziva Wellness MD",
       "engines": [
-        "ChatGPT"
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
       ]
     },
     {
-      "name": "Skin Savvy Aesthetics",
+      "name": "Adam & Eve Medical Aesthetics",
+      "engines": [
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Perfect Dose",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Avinity Health",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "SkinSpirit",
+      "name": "BabyFace",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Moderne Medical Aesthetics",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Phoenix Skin Medical Surgical Group",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Shapiro Aesthetic Plastic Surgery & Skin Klinic",
+      "engines": [
+        "Claude"
       ]
     },
     {
@@ -128,5 +116,5 @@
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 19
 }

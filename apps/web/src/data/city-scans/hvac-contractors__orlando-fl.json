@@ -3,153 +3,123 @@
   "city": "orlando-fl",
   "cityLabel": "Orlando, FL",
   "query": "Who offers 24/7 emergency AC repair near me in Orlando, FL?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Mechanical One",
         "ServiceOne Air Conditioning & Plumbing",
-        "Our Place Air",
-        "Clear Comfort Orlando",
-        "ProMag",
-        "Frank Gay HVAC Services"
+        "JPI Mechanical Services Inc",
+        "Action Air of Florida",
+        "Rinaldi's Air Conditioning & Heating"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Service One AC",
-        "Apple AC",
-        "Pro Mag Energy Group",
-        "My Infinity Air",
-        "Clear Comfort Orlando"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
+        "Mechanical One",
         "ServiceOne Air Conditioning & Plumbing",
-        "Infinity Air & Heat",
         "ProMag",
-        "Clear Comfort Orlando",
-        "Summit HVAC Orlando"
+        "Airborne Tech",
+        "Rinaldi's Air Conditioning & Heating"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Clear Comfort Orlando",
-        "Bob Heinmiller AC",
+        "Eco Air Orlando",
+        "Clear Comfort",
+        "Greens Energy",
+        "ServiceOne Air Conditioning & Plumbing",
+        "Smart Home Air & Heat",
         "United Air Temp",
-        "Our Place Air",
-        "Del-Air",
-        "Downtown Air and Heat",
-        "Frank Gay Services",
-        "1-AFA HVAC"
+        "Graham Heating & Air Conditioning",
+        "Aire Serv"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Clear Comfort Orlando",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Our Place Air",
-      "engines": [
-        "ChatGPT",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "ProMag",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
       "name": "ServiceOne Air Conditioning & Plumbing",
       "engines": [
         "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "1-AFA HVAC",
-      "engines": [
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Apple AC",
+      "name": "Mechanical One",
       "engines": [
+        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Bob Heinmiller AC",
+      "name": "Rinaldi's Air Conditioning & Heating",
       "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Del-Air",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Downtown Air and Heat",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Frank Gay HVAC Services",
+      "name": "Action Air of Florida",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Frank Gay Services",
+      "name": "Airborne Tech",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Aire Serv",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Infinity Air & Heat",
+      "name": "Clear Comfort",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "My Infinity Air",
+      "name": "Eco Air Orlando",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Graham Heating & Air Conditioning",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Greens Energy",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "JPI Mechanical Services Inc",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "ProMag",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Pro Mag Energy Group",
+      "name": "Smart Home Air & Heat",
       "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Service One AC",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Summit HVAC Orlando",
-      "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
@@ -159,5 +129,5 @@
       ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 18
 }

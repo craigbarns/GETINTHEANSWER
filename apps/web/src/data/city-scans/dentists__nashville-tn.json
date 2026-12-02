@@ -3,35 +3,26 @@
   "city": "nashville-tn",
   "cityLabel": "Nashville, TN",
   "query": "Best cosmetic dentist for porcelain veneers in Nashville, TN",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Dr. Thomas Nabors",
-        "Dr. David Wickness",
-        "Dr. Dennis Wells",
-        "Dr. Jody Jones",
-        "Beam Smile Design"
+        "David Wickness, DMD",
+        "Smile On Nashville",
+        "Clint Newman, DDS",
+        "Nashville Aesthetic Dentistry",
+        "Adam Cottrill, DMD"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Dr. Thomas Nabors, DDS",
-        "Dr. David Wickness, DMD",
-        "Dr. Clint Newman, DDS",
-        "Dr. Dennis Wells, DDS"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dr. Thomas Nabors",
-        "Dr. David Wickness",
-        "Dr. Dennis Wells",
-        "Dr. Clint Newman",
-        "Dr. Jody Jones"
+        "Smile On Nashville",
+        "David Wickness, DMD",
+        "Thomas Nabors, DDS",
+        "Nashville Aesthetic Dentistry",
+        "Clint Newman, DDS"
       ]
     },
     {
@@ -39,84 +30,69 @@
       "businesses": [
         "Dr. Thomas Nabors",
         "Dr. Clint Newman",
-        "Nations Dental Studio",
-        "Smile On Nashville",
-        "Gulch Dental Studio",
-        "Dennis J. Wells DDS"
+        "Dr. Steven Park",
+        "Dr. Jeff Trembley",
+        "Gulch Dental Studio"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Dr. Thomas Nabors",
+      "name": "Clint Newman, DDS",
       "engines": [
         "ChatGPT",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Dr. Clint Newman",
-      "engines": [
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dr. David Wickness",
+      "name": "David Wickness, DMD",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Dr. Dennis Wells",
+      "name": "Nashville Aesthetic Dentistry",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Dr. Jody Jones",
+      "name": "Smile On Nashville",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Beam Smile Design",
+      "name": "Adam Cottrill, DMD",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Dennis J. Wells DDS",
+      "name": "Dr. Clint Newman",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Dr. Clint Newman, DDS",
+      "name": "Dr. Jeff Trembley",
       "engines": [
-        "Claude"
+        "Perplexity"
       ]
     },
     {
-      "name": "Dr. David Wickness, DMD",
+      "name": "Dr. Steven Park",
       "engines": [
-        "Claude"
+        "Perplexity"
       ]
     },
     {
-      "name": "Dr. Dennis Wells, DDS",
+      "name": "Dr. Thomas Nabors",
       "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Dr. Thomas Nabors, DDS",
-      "engines": [
-        "Claude"
+        "Perplexity"
       ]
     },
     {
@@ -126,17 +102,11 @@
       ]
     },
     {
-      "name": "Nations Dental Studio",
+      "name": "Thomas Nabors, DDS",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Smile On Nashville",
-      "engines": [
-        "Perplexity"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 15
 }

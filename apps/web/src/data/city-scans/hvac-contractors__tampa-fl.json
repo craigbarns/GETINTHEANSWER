@@ -3,102 +3,75 @@
   "city": "tampa-fl",
   "cityLabel": "Tampa, FL",
   "query": "Who offers 24/7 emergency AC repair near me in Tampa, FL?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Hales AC",
-        "Protek HVAC",
-        "Bayonet Plumbing, Heating & Air Conditioning",
-        "Air Masters of Tampa Bay",
-        "Air Rescue"
+        "Mendoza Heating and Air",
+        "Air Rescue",
+        "Value Air & Heat",
+        "Air 24/7"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Hales AC",
-        "Protek HVAC",
-        "Peak HVAC Tampa",
-        "Air 24/7",
-        "Bayonet Plumbing, Heating & Air Conditioning"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Hales AC",
-        "Protek HVAC",
-        "Bayonet Plumbing, Heating & Air Conditioning",
-        "Air Masters of Tampa Bay",
-        "One Hour Air Conditioning & Heating of Tampa"
+        "Mendoza Heating and Air",
+        "Air Rescue Air Conditioning",
+        "Value Air & Heat",
+        "Air 24/7 Air Conditioning & Heating"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Air Masters of Tampa Bay",
-        "ACS Home Services",
-        "Gulf Coast Heating & Air",
-        "Del-Air",
-        "Home Therapist",
-        "Hawkins Service Company",
-        "One Hour Air Conditioning & Heating of Tampa",
-        "Cool Today"
+        "Protek",
+        "Air Strike Cooling",
+        "Cool Comfort Heating And Cooling",
+        "Polar Ice Air",
+        "Air 24/7 Air Conditioning & Heating",
+        "Bayonet",
+        "Tampa HVAC Repair",
+        "Del-Air"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Air Masters of Tampa Bay",
+      "name": "Air 24/7 Air Conditioning & Heating",
       "engines": [
-        "ChatGPT",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Bayonet Plumbing, Heating & Air Conditioning",
-      "engines": [
-        "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
       "name": "Hales AC",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Protek HVAC",
+      "name": "Mendoza Heating and Air",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "One Hour Air Conditioning & Heating of Tampa",
+      "name": "Value Air & Heat",
       "engines": [
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "ACS Home Services",
-      "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Air 24/7",
       "engines": [
-        "Claude"
+        "ChatGPT"
       ]
     },
     {
@@ -108,7 +81,25 @@
       ]
     },
     {
-      "name": "Cool Today",
+      "name": "Air Rescue Air Conditioning",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Air Strike Cooling",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Bayonet",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Cool Comfort Heating And Cooling",
       "engines": [
         "Perplexity"
       ]
@@ -120,29 +111,23 @@
       ]
     },
     {
-      "name": "Gulf Coast Heating & Air",
+      "name": "Polar Ice Air",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Hawkins Service Company",
+      "name": "Protek",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Home Therapist",
+      "name": "Tampa HVAC Repair",
       "engines": [
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Peak HVAC Tampa",
-      "engines": [
-        "Claude"
       ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 18
 }

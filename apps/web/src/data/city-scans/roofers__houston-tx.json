@@ -3,121 +3,108 @@
   "city": "houston-tx",
   "cityLabel": "Houston, TX",
   "query": "Who is the best roofing contractor in Houston, TX for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Achilles Roofing & Exterior",
-        "Integrity Storm Experts",
-        "Bustamante Roofing",
-        "Affluent Contractors",
-        "Blue Ribbon Roofing"
+        "Amstill Roofing",
+        "Priority Roofing",
+        "Ochoa Roofing",
+        "Black Label Roof Co",
+        "Wabo Roofing System"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Achilles Roofing & Exterior",
-        "Blue Ribbon Roofing",
-        "Bustamante Roofing",
-        "Integrity Storm Experts & Restoration"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Achilles Roofing & Exterior",
-        "Bustamante Roofing",
-        "Integrity Storm Experts",
-        "Blue Ribbon Roofing"
+        "Priority Roofing",
+        "Amstill Roofing",
+        "Clutch City Roofing & Siding",
+        "Southern Way Roofing & Construction",
+        "Certified Commercial Roofing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "EZ Roof and Construction",
-        "RAFTRx Roofing + Exteriors",
+        "1st Choice Roofing & Construction",
+        "FairClaims Roofing & Construction",
         "Amstill Roofing",
-        "Shultz Roofing & Construction",
-        "Onpoint Roofing"
+        "EZ Roof & Construction"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Achilles Roofing & Exterior",
+      "name": "Amstill Roofing",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Blue Ribbon Roofing",
+      "name": "Priority Roofing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Bustamante Roofing",
+      "name": "1st Choice Roofing & Construction",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Integrity Storm Experts",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Affluent Contractors",
+      "name": "Black Label Roof Co",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Amstill Roofing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "EZ Roof and Construction",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Integrity Storm Experts & Restoration",
+      "name": "Certified Commercial Roofing",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Onpoint Roofing",
+      "name": "Clutch City Roofing & Siding",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "EZ Roof & Construction",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "RAFTRx Roofing + Exteriors",
+      "name": "FairClaims Roofing & Construction",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Shultz Roofing & Construction",
+      "name": "Ochoa Roofing",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Southern Way Roofing & Construction",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Wabo Roofing System",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 14
 }

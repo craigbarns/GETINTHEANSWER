@@ -3,43 +3,37 @@
   "city": "scottsdale-az",
   "cityLabel": "Scottsdale, AZ",
   "query": "Best independent auto repair shop in Scottsdale, AZ for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Scottsdale European Service",
+        "Arizona Bimmer Motor Werks",
         "Scottsdale ProTech",
-        "Tech Plus Automotive",
-        "EuroExpert",
-        "Bridwell Automotive Center"
+        "Beck's European",
+        "Exotic Motorwerks"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Scottsdale European Service",
-        "EuroExpert",
-        "Tech Plus Automotive",
-        "Bridwell Automotive Center"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Tech Plus Automotive",
-        "Scottsdale European Service",
-        "EuroExpert",
-        "Bridwell Automotive Center",
-        "Scottsdale ProTech"
+        "Arizona Bimmer Motor Werks",
+        "Vinson/Haas Automotive, Inc",
+        "Beck's European",
+        "Exotic Motorwerks",
+        "Goody's Automotive"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Beck’s European",
         "Scottsdale ProTech",
         "Scottsdale European Service",
+        "Scottsdale Speed",
+        "Scottsdale Car Care",
+        "Tech Plus Automotive",
         "Autohaus of North Scottsdale"
       ]
     }
@@ -50,40 +44,35 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Bridwell Automotive Center",
+      "name": "Arizona Bimmer Motor Werks",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "EuroExpert",
+      "name": "Beck's European",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Exotic Motorwerks",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Scottsdale ProTech",
       "engines": [
         "ChatGPT",
-        "Gemini",
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Tech Plus Automotive",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
       ]
     },
     {
@@ -93,11 +82,35 @@
       ]
     },
     {
-      "name": "Beck’s European",
+      "name": "Goody's Automotive",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Scottsdale Car Care",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Scottsdale Speed",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Tech Plus Automotive",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Vinson/Haas Automotive, Inc",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 17
 }

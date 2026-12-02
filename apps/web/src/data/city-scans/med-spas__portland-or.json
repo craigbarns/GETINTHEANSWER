@@ -3,59 +3,41 @@
   "city": "portland-or",
   "cityLabel": "Portland, OR",
   "query": "Best med spa in Portland, OR for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Fresh Faces RX Med Spa",
-        "Cosmetiq Medicine",
+        "Cosmetiq Med Spa",
         "Aura Aesthetics",
-        "Rivière Med Spa",
-        "SkinSpirit"
+        "Fresh Faces Rx",
+        "Prime MedSpa PDX",
+        "The Skin Suite Medical Aesthetics"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Fresh Faces RX",
-        "Cosmetiq Medicine",
         "Aura Aesthetics",
-        "Aluma Aesthetic Medicine"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Fresh Faces RX Med Spa",
+        "Fresh Faces Rx",
         "Cosmetiq Medicine",
-        "Aluma Aesthetic Medicine",
-        "SkinSpirit",
-        "Rivière Med Spa & Lasers"
+        "Prime MedSpa PDX"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Rivière Med Spa",
-        "Cosmetiq Medicine",
-        "SkinSpirit",
         "Aura Aesthetics",
-        "MD Beauty Lab",
-        "Love Medical Spa"
+        "Refreshed M.D",
+        "Aluma Aesthetic Medicine",
+        "Fresh Faces Rx",
+        "Cosmetiq Med Spa",
+        "Plush Botox Bar",
+        "SkinSpirit Portland"
       ]
     }
   ],
   "businesses": [
-    {
-      "name": "Cosmetiq Medicine",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
     {
       "name": "Aura Aesthetics",
       "engines": [
@@ -65,58 +47,63 @@
       ]
     },
     {
-      "name": "SkinSpirit",
+      "name": "Fresh Faces Rx",
       "engines": [
         "ChatGPT",
-        "Gemini",
+        "Claude",
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Cosmetiq Med Spa",
+      "engines": [
+        "ChatGPT",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Prime MedSpa PDX",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Aluma Aesthetic Medicine",
       "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Fresh Faces RX Med Spa",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Rivière Med Spa",
-      "engines": [
-        "ChatGPT",
         "Perplexity"
       ]
     },
     {
-      "name": "Fresh Faces RX",
+      "name": "Cosmetiq Medicine",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Love Medical Spa",
+      "name": "Plush Botox Bar",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "MD Beauty Lab",
+      "name": "Refreshed M.D",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Rivière Med Spa & Lasers",
+      "name": "SkinSpirit Portland",
       "engines": [
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "The Skin Suite Medical Aesthetics",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 16
 }

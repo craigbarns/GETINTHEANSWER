@@ -3,94 +3,89 @@
   "city": "san-antonio-tx",
   "cityLabel": "San Antonio, TX",
   "query": "Best med spa in San Antonio, TX for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "My Best Face Forward Med Spa (MYBFF Med Spa)",
-        "Jovem Med Spa",
-        "Skin by Design Dermatology",
-        "Stadia Med Spa",
-        "Med Spa of San Antonio"
+        "Parkhurst Luxe Medical Spa",
+        "Injector Artist Aesthetics",
+        "Toxins at Tiffany's Med Spa",
+        "4Ever Young Med Spa & Wellness Center",
+        "The Heights Plastic Surgery Med Spa",
+        "DaVida Medical & Aesthetics"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "My Best Face Forward Med Spa (MYBFF Med Spa)",
-        "Skin by Design Dermatology",
-        "Jovem Med Spa",
-        "Medspa of San Antonio",
-        "The Injection Room"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Skin by Design Dermatology",
-        "Stadia Med Spa",
-        "My Best Face Forward Med Spa (MYBFF Med Spa)",
-        "Jovem Med Spa",
-        "Medspa of San Antonio"
+        "Parkhurst Luxe Medical Spa",
+        "Injector Artist Aesthetics",
+        "Toxins at Tiffany's Med Spa",
+        "4Ever Young Med Spa & Wellness Center",
+        "Nova Aesthetics",
+        "Edan's Med Spa",
+        "The Injection Room - South Flores",
+        "Beverly Hills Rejuvenation Center"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "The Lotus Aesthetics And Wellness",
         "Jules Aesthetics & Wellness",
-        "Magnolia Medical & Aesthetics",
-        "My Best Face Forward Med Spa",
-        "The Injection Room"
+        "NakedMD Med Spa San Antonio",
+        "San Antonio Med Spa",
+        "Toxins at Tiffany’s Med Spa",
+        "Radiant Heights Med Spa"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Jovem Med Spa",
+      "name": "Toxins at Tiffany's Med Spa",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Med Spa of San Antonio",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "My Best Face Forward Med Spa (MYBFF Med Spa)",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Skin by Design Dermatology",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Stadia Med Spa",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "The Injection Room",
-      "engines": [
         "Claude",
         "Perplexity"
+      ]
+    },
+    {
+      "name": "4Ever Young Med Spa & Wellness Center",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Injector Artist Aesthetics",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Parkhurst Luxe Medical Spa",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Beverly Hills Rejuvenation Center",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "DaVida Medical & Aesthetics",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Edan's Med Spa",
+      "engines": [
+        "Claude"
       ]
     },
     {
@@ -100,23 +95,41 @@
       ]
     },
     {
-      "name": "Magnolia Medical & Aesthetics",
+      "name": "NakedMD Med Spa San Antonio",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "My Best Face Forward Med Spa",
+      "name": "Nova Aesthetics",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Radiant Heights Med Spa",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "The Lotus Aesthetics And Wellness",
+      "name": "San Antonio Med Spa",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "The Heights Plastic Surgery Med Spa",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "The Injection Room - South Flores",
+      "engines": [
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 19
 }

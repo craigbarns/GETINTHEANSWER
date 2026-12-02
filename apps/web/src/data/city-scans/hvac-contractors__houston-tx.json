@@ -3,93 +3,86 @@
   "city": "houston-tx",
   "cityLabel": "Houston, TX",
   "query": "Who offers 24/7 emergency AC repair near me in Houston, TX?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "75 Degree AC",
-        "Service Experts Houston",
-        "One Hour Air Conditioning & Heating® of Houston",
-        "Titan HVAC Houston",
-        "House Pro Air Conditioning"
+        "Alief Ultra Mechanical",
+        "Pilo's A/C & Heating",
+        "One Hour Air Conditioning & Heating",
+        "Luke's Plumbing & Air Conditioning",
+        "Mission AC"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "75 Degree AC",
-        "Titan HVAC",
-        "Service Experts",
-        "One Hour Heat and Air",
-        "House Pro AC"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "75 Degree AC",
-        "Service Experts Houston",
-        "One Hour Air Conditioning & Heating® of Houston",
-        "Titan HVAC Houston",
-        "House Pro Air Conditioning"
+        "Alief Ultra Mechanical",
+        "Pilo's A/C & Heating",
+        "One Hour Air Conditioning & Heating",
+        "Luke's Plumbing & Air Conditioning",
+        "Mission AC"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "House Pro",
+        "HVAC247PRO",
+        "Glacial Air Systems",
+        "ACS Absolute Comfort",
         "Adams Air",
-        "Service Experts Houston",
-        "Abacus Plumbing, Air Conditioning & Electrical",
-        "Aire Serv of Houston Northwest",
-        "Louii’s AC",
-        "75 Degree AC",
-        "Horizon Air Solutions",
-        "Houston HVAC Repair"
+        "Topnotch Air Systems",
+        "Air Star Now",
+        "Ace Comfort Air Conditioning & Heating"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "75 Degree AC",
+      "name": "Alief Ultra Mechanical",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Luke's Plumbing & Air Conditioning",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Mission AC",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "One Hour Air Conditioning & Heating",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Pilo's A/C & Heating",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "ACS Absolute Comfort",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Service Experts Houston",
-      "engines": [
-        "ChatGPT",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "House Pro Air Conditioning",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "One Hour Air Conditioning & Heating® of Houston",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Titan HVAC Houston",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Abacus Plumbing, Air Conditioning & Electrical",
+      "name": "Ace Comfort Air Conditioning & Heating",
       "engines": [
         "Perplexity"
       ]
@@ -101,53 +94,35 @@
       ]
     },
     {
-      "name": "Aire Serv of Houston Northwest",
+      "name": "Air Star Now",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Horizon Air Solutions",
+      "name": "Glacial Air Systems",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "House Pro AC",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Houston HVAC Repair",
+      "name": "HVAC247PRO",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Louii’s AC",
+      "name": "House Pro",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "One Hour Heat and Air",
+      "name": "Topnotch Air Systems",
       "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Service Experts",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Titan HVAC",
-      "engines": [
-        "Claude"
+        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 18
 }

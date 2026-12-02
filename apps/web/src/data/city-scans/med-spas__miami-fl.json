@@ -3,88 +3,73 @@
   "city": "miami-fl",
   "cityLabel": "Miami, FL",
   "query": "Best med spa in Miami, FL for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Miami Skin + Vein",
-        "Med Aesthetics Miami",
-        "Elite Styles Salon and Med Spa",
-        "Monaco Medical Spa",
-        "Medilight Aesthetic Clinic"
+        "Monaco MedSpa",
+        "Aviva Medical Spa",
+        "NuYou Medical Aesthetics",
+        "Deluxe Med Spa Beauty",
+        "Designer Aesthetics by Dr. Jarrett Schanzer",
+        "No Filter Medical Spa"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Miami Skin + Vein",
-        "Miami Dermatology and Surgery",
-        "Med Aesthetics Miami",
-        "Medilight Aesthetic Clinic"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "4Beauty Medspa",
-        "Miami Skin + Vein",
-        "Med Aesthetics Miami",
-        "Medilight Aesthetic Clinic",
-        "Monaco Medical Spa"
+        "Monaco MedSpa",
+        "NuYou Medical Aesthetics",
+        "Designer Aesthetics by Dr. Jarrett Schanzer",
+        "Aviva Medical Spa"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Miami Skin Spa",
-        "NuYou Medical Aesthetics",
-        "VIIV Wellness Haus",
         "LUX MedSpa Brickell",
-        "The Aesthetics MD & Wellness"
+        "NuYou Medical Aesthetics",
+        "Monaco MedSpa",
+        "VIP Aesthetic Center",
+        "Aviva Medical Spa"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Med Aesthetics Miami",
+      "name": "Aviva Medical Spa",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Medilight Aesthetic Clinic",
+      "name": "Monaco MedSpa",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Miami Skin + Vein",
+      "name": "NuYou Medical Aesthetics",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Monaco Medical Spa",
+      "name": "Designer Aesthetics by Dr. Jarrett Schanzer",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "4Beauty Medspa",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Elite Styles Salon and Med Spa",
+      "name": "Deluxe Med Spa Beauty",
       "engines": [
         "ChatGPT"
       ]
@@ -96,35 +81,17 @@
       ]
     },
     {
-      "name": "Miami Dermatology and Surgery",
+      "name": "No Filter Medical Spa",
       "engines": [
-        "Claude"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Miami Skin Spa",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "NuYou Medical Aesthetics",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "The Aesthetics MD & Wellness",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "VIIV Wellness Haus",
+      "name": "VIP Aesthetic Center",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 15
 }

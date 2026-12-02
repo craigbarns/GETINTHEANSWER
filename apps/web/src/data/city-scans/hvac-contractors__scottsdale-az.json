@@ -3,111 +3,96 @@
   "city": "scottsdale-az",
   "cityLabel": "Scottsdale, AZ",
   "query": "Who offers 24/7 emergency AC repair near me in Scottsdale, AZ?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Worlock Air Conditioning & Heating",
-        "Action Mechanical Services",
-        "One Hour Air Conditioning & Heating",
-        "ACE Cooling, Heating, Plumbing and Electrical",
-        "Mountainside Air"
+        "Day & Night Air Conditioning, Heating, and Plumbing",
+        "Diamond AC and Heating",
+        "Mountainside Air",
+        "Great American Air Conditioning",
+        "One Hour Air Conditioning & Heating"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Action Mechanical Services",
-        "One Hour Air Conditioning & Heating®",
+        "Day & Night Air",
+        "Diamond AC and Heating",
+        "Champion Air",
         "Mountainside Air",
-        "ACE Cooling, Heating, Plumbing and Electrical",
-        "Worlock Air Conditioning & Heating"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Worlock Air Conditioning & Heating",
-        "One Hour Air Conditioning & Heating® of Scottsdale",
-        "Action Mechanical Services",
-        "ACE Cooling, Heating, Plumbing and Electrical",
-        "Mountainside Air"
+        "Great American Air Conditioning"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Scottsdale AC Pros",
-        "Arcadia Air",
-        "Desert Comfort Mechanical",
-        "Scottsdale HVAC Pros",
-        "Arizona AC & Heating"
+        "Day & Night Air",
+        "Worlock Air Conditioning & Heating",
+        "Absolute Air AZ",
+        "One Hour Air Conditioning & Heating® of Scottsdale"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "ACE Cooling, Heating, Plumbing and Electrical",
+      "name": "Day & Night Air",
       "engines": [
-        "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Action Mechanical Services",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Mountainside Air",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Worlock Air Conditioning & Heating",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "One Hour Air Conditioning & Heating",
+      "name": "Diamond AC and Heating",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Arcadia Air",
+      "name": "Great American Air Conditioning",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Mountainside Air",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Absolute Air AZ",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Arizona AC & Heating",
+      "name": "Champion Air",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Desert Comfort Mechanical",
+      "name": "Day & Night Air Conditioning, Heating, and Plumbing",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "One Hour Air Conditioning & Heating",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
       "name": "One Hour Air Conditioning & Heating® of Scottsdale",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
@@ -117,11 +102,11 @@
       ]
     },
     {
-      "name": "Scottsdale HVAC Pros",
+      "name": "Worlock Air Conditioning & Heating",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 15
 }

@@ -3,95 +3,104 @@
   "city": "atlanta-ga",
   "cityLabel": "Atlanta, GA",
   "query": "Best independent auto repair shop in Atlanta, GA for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Freed Performance",
-        "Eurofed Automotive",
+        "FREED Performance",
+        "Autohaus Social",
+        "European and Domestic Auto Care",
         "Autobahn Performance",
-        "European Automotive Inc",
-        "Buckhead Imports"
+        "Bavarian Motor Cars"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Freed Performance",
-        "Autobahn Performance",
-        "Eurofed Automotive",
-        "European Automotive Inc",
-        "Buckhead Imports"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Eurofed Automotive",
-        "Autobahn Performance",
-        "FREED Performance",
+        "Autohaus Social",
+        "European and Domestic Auto Care",
+        "CZ Motorwerks",
+        "Solo Motorsports – Atlanta",
+        "European Service Center",
         "Buckhead Imports",
-        "European Automotive Inc"
+        "Autobahn Performance"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Solo Motorsports",
+        "FREED Performance",
+        "TRUE Automotive",
+        "European Automotive Inc",
         "Eurofed Automotive",
-        "European Automotive Specialists (EAS Atlanta)",
-        "Autobahn Performance",
-        "European Service Center",
-        "Goldcrest Motorsport"
+        "Braxton Automotive Howell Mill / Main Street Auto",
+        "Autohaus Social"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Autobahn Performance",
+      "name": "Autohaus Social",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Eurofed Automotive",
+      "name": "Autobahn Performance",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
+        "Claude"
+      ]
+    },
+    {
+      "name": "European and Domestic Auto Care",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "FREED Performance",
+      "engines": [
+        "ChatGPT",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Bavarian Motor Cars",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Braxton Automotive Howell Mill / Main Street Auto",
+      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Buckhead Imports",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "CZ Motorwerks",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Eurofed Automotive",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
       "name": "European Automotive Inc",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Freed Performance",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "European Automotive Specialists (EAS Atlanta)",
       "engines": [
         "Perplexity"
       ]
@@ -99,21 +108,21 @@
     {
       "name": "European Service Center",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Goldcrest Motorsport",
+      "name": "Solo Motorsports – Atlanta",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Solo Motorsports",
+      "name": "TRUE Automotive",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 18
 }

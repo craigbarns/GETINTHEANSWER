@@ -3,109 +3,91 @@
   "city": "phoenix-az",
   "cityLabel": "Phoenix, AZ",
   "query": "Best cosmetic dentist for porcelain veneers in Phoenix, AZ",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Dentique",
-        "Innovative Dentistry Biltmore",
-        "Phoenix Dental Studio",
-        "Biltmore Commons Dental Care",
-        "Atrium Dental"
+        "Kokopelli Family and Cosmetic Dentistry",
+        "PHX Smile Studio",
+        "Dr. Jennifer Ebner at Innovative Dentistry Biltmore",
+        "Dentique by Dr. B",
+        "Brosh Dentistry"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Dentique by Dr. Rashmi Bhatnagar",
+        "Brett Dameron DDS",
+        "PHX Smile Studio",
+        "The Smile Studio",
+        "Smile 24 Dentistry: Milen Vitanov, DMD",
         "Innovative Dentistry Biltmore - Dr. Jennifer Ebner",
-        "Biltmore Commons Dental Care",
-        "Phoenix Dental Studio - Dr. Aaron Verbarg",
-        "Zapata Dental - Dr. Rick Zapata"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dentique by Dr. B",
-        "Innovative Dentistry Biltmore",
-        "Phoenix Dental Studio",
-        "Zapata Dental"
+        "Zapata Dental - Dr. Ricardo Zapata",
+        "Harris Dental - Dr. Lacey Willman"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Dentique by Dr. Craig S. Spodak",
-        "Biltmore Innovative Dentistry",
-        "Harris Dental",
-        "Scottsdale Smile Center"
+        "Dentique by Dr. B",
+        "Studio B Smiles",
+        "Biltmore Cosmetic & Restorative Dentistry",
+        "Central Valley Dentistry",
+        "Brosh Dentistry"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Biltmore Commons Dental Care",
+      "name": "Brosh Dentistry",
       "engines": [
         "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Innovative Dentistry Biltmore",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Phoenix Dental Studio",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Atrium Dental",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Biltmore Innovative Dentistry",
-      "engines": [
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Dentique",
-      "engines": [
-        "ChatGPT"
       ]
     },
     {
       "name": "Dentique by Dr. B",
       "engines": [
-        "Gemini"
+        "ChatGPT",
+        "Perplexity"
       ]
     },
     {
-      "name": "Dentique by Dr. Craig S. Spodak",
+      "name": "PHX Smile Studio",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Biltmore Cosmetic & Restorative Dentistry",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Dentique by Dr. Rashmi Bhatnagar",
+      "name": "Brett Dameron DDS",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Harris Dental",
+      "name": "Central Valley Dentistry",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Jennifer Ebner at Innovative Dentistry Biltmore",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Harris Dental - Dr. Lacey Willman",
+      "engines": [
+        "Claude"
       ]
     },
     {
@@ -115,29 +97,35 @@
       ]
     },
     {
-      "name": "Phoenix Dental Studio - Dr. Aaron Verbarg",
+      "name": "Kokopelli Family and Cosmetic Dentistry",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Smile 24 Dentistry: Milen Vitanov, DMD",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Scottsdale Smile Center",
+      "name": "Studio B Smiles",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Zapata Dental",
+      "name": "The Smile Studio",
       "engines": [
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Zapata Dental - Dr. Rick Zapata",
+      "name": "Zapata Dental - Dr. Ricardo Zapata",
       "engines": [
         "Claude"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 17
 }

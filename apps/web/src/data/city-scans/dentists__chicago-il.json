@@ -3,141 +3,113 @@
   "city": "chicago-il",
   "cityLabel": "Chicago, IL",
   "query": "Best cosmetic dentist for porcelain veneers in Chicago, IL",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Chicago Aesthetic Dentistry",
-        "Mitchell Dental Spa",
-        "EVER Dental Studio",
-        "Wentworth Dental Clinic",
-        "Smile Chicago"
+        "Dr. Bianca Clark",
+        "Gentle Dentistry: Senegal Michael DDS",
+        "Advanced Cosmetic & Implant Dentistry",
+        "Chicago Style Smiles",
+        "Mitchell Dental Spa"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Dr. Brittany Dickinson - Chicago Aesthetic Dentistry",
-        "Mitchell Dental Spa - Dr. Margaret Mitchell",
-        "EVER Dental Studio - Dr. Renee Alhakim",
-        "Smile Chicago",
-        "Chicago Dental Arts"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Chicago Aesthetic Dentistry",
-        "EVER Dental Studio",
-        "Dr. Bianca Clark"
+        "Advanced Cosmetic & Implant Dentistry",
+        "The Magnificent Smile",
+        "Smile Chicago Cosmetic, General Dentistry",
+        "Advanced Dentistry of Chicago | Stuart Schelkopf DDS, MS, FACP",
+        "Dr. Brittany Dickinson — Chicago Aesthetic Dentistry",
+        "Crowe Dental Associates"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Dr. Margaret Mitchell / Mitchell Dental Spa",
-        "Dr. Brittany Dickinson at Chicago Aesthetic Dentistry",
-        "Dr. Kevin Landers at Cosmetic Dentist Chicago",
-        "Dr. Nechama Brand at Premier Dentistry Chicago",
-        "Chicago Loop Dentistry with Dr. Jessica Mehta"
+        "Mitchell Dental Spa",
+        "The Chicago Dental Studio",
+        "Dr. Brittany Dickinson"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Chicago Aesthetic Dentistry",
+      "name": "Advanced Cosmetic & Implant Dentistry",
       "engines": [
         "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "EVER Dental Studio",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Smile Chicago",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Chicago Dental Arts",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Chicago Loop Dentistry with Dr. Jessica Mehta",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dr. Bianca Clark",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Dr. Brittany Dickinson - Chicago Aesthetic Dentistry",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Dr. Brittany Dickinson at Chicago Aesthetic Dentistry",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dr. Kevin Landers at Cosmetic Dentist Chicago",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dr. Margaret Mitchell / Mitchell Dental Spa",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dr. Nechama Brand at Premier Dentistry Chicago",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "EVER Dental Studio - Dr. Renee Alhakim",
-      "engines": [
         "Claude"
       ]
     },
     {
       "name": "Mitchell Dental Spa",
       "engines": [
-        "ChatGPT"
+        "ChatGPT",
+        "Perplexity"
       ]
     },
     {
-      "name": "Mitchell Dental Spa - Dr. Margaret Mitchell",
+      "name": "Advanced Dentistry of Chicago | Stuart Schelkopf DDS, MS, FACP",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Wentworth Dental Clinic",
+      "name": "Chicago Style Smiles",
       "engines": [
         "ChatGPT"
       ]
+    },
+    {
+      "name": "Crowe Dental Associates",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dr. Bianca Clark",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Dr. Brittany Dickinson",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Brittany Dickinson — Chicago Aesthetic Dentistry",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Gentle Dentistry: Senegal Michael DDS",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Smile Chicago Cosmetic, General Dentistry",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "The Chicago Dental Studio",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "The Magnificent Smile",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 14
 }

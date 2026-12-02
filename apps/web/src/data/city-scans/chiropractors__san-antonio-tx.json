@@ -3,102 +3,110 @@
   "city": "san-antonio-tx",
   "cityLabel": "San Antonio, TX",
   "query": "Best chiropractor in San Antonio, TX for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Authority Chiropractic",
-        "Pura Vida Chiropractic",
-        "Peterson Chiropractic",
-        "Ambition Chiropractic"
+        "Moore Chiropractic",
+        "Texas Spine Clinic",
+        "Electric Chiropractic and Performance",
+        "Comprehensive Chiropractic & Osteopathy"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Authority Chiropractic",
-        "Pura Vida Chiropractic",
-        "Peterson Chiropractic"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Authority Chiropractic",
-        "Pura Vida Chiropractic",
         "Peterson Chiropractic",
-        "Ambition Chiropractic"
+        "Comprehensive Chiropractic & Osteopathy",
+        "Stratton Sport & Spine",
+        "Authority Chiropractic",
+        "Texas Spine Clinic",
+        "Moore Chiropractic"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "The Golab Center",
-        "Alamo Heights Chiropractic Health Center",
-        "Authority Chiropractic",
-        "Barrows Chiropractic & Wellness Clinic",
-        "Chiropractic Centers of Texas"
+        "Huebner Chiropractic",
+        "San Antonio Family Chiropractic",
+        "TSAOG Chiropractic Care Center",
+        "Moore Chiropractic San Antonio",
+        "Peterson Chiropractic"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Authority Chiropractic",
+      "name": "Comprehensive Chiropractic & Osteopathy",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Moore Chiropractic",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Peterson Chiropractic",
       "engines": [
-        "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Pura Vida Chiropractic",
+      "name": "Texas Spine Clinic",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Ambition Chiropractic",
+      "name": "Authority Chiropractic",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Alamo Heights Chiropractic Health Center",
+      "name": "Electric Chiropractic and Performance",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Barrows Chiropractic & Wellness Clinic",
+      "name": "Huebner Chiropractic",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Chiropractic Centers of Texas",
+      "name": "Moore Chiropractic San Antonio",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "The Golab Center",
+      "name": "San Antonio Family Chiropractic",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Stratton Sport & Spine",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "TSAOG Chiropractic Care Center",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 15
 }

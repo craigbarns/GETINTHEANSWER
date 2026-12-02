@@ -3,46 +3,35 @@
   "city": "las-vegas-nv",
   "cityLabel": "Las Vegas, NV",
   "query": "Who is the most reliable emergency plumber in Las Vegas, NV for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Impact Plumbing",
+        "DMS Plumbing LLC",
+        "Hips Plumbing",
         "Active Plumbing",
-        "Kingdom Plumbing",
-        "Monkey Wrench Plumbing",
-        "On Time Service Plumbing"
+        "Larkin Plumbing & Heating, Inc"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Impact Plumbing",
+        "Hips Plumbing",
+        "City Wide Plumbing",
+        "DMS Plumbing LLC",
         "Active Plumbing",
-        "Kingdom Plumbing",
-        "On Time Service Plumbing",
-        "Mike's Drain"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Active Plumbing",
-        "Impact Plumbing",
-        "Kingdom Plumbing",
-        "On Time Service Plumbing",
-        "Mike's Drain"
+        "Roto-Rooter"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "On Time Service Plumbing",
+        "Kingdom Plumbing",
+        "Fast Plumbing Inc",
         "Pure Plumbing & Air",
-        "Vegas Valley Plumbing",
-        "Active Plumbing",
-        "Hawthorne Plumbing, Heating & Cooling",
-        "Roto-Rooter Las Vegas"
+        "Hawthorne Plumbing, Heating & Cooling"
       ]
     }
   ],
@@ -51,40 +40,33 @@
       "name": "Active Plumbing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
+        "Claude"
+      ]
+    },
+    {
+      "name": "DMS Plumbing LLC",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Hips Plumbing",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "City Wide Plumbing",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Fast Plumbing Inc",
+      "engines": [
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Impact Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Kingdom Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "On Time Service Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Mike's Drain",
-      "engines": [
-        "Claude",
-        "Gemini"
       ]
     },
     {
@@ -94,9 +76,21 @@
       ]
     },
     {
-      "name": "Monkey Wrench Plumbing",
+      "name": "Kingdom Plumbing",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Larkin Plumbing & Heating, Inc",
       "engines": [
         "ChatGPT"
+      ]
+    },
+    {
+      "name": "On Time Service Plumbing",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
@@ -106,17 +100,11 @@
       ]
     },
     {
-      "name": "Roto-Rooter Las Vegas",
+      "name": "Roto-Rooter",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Vegas Valley Plumbing",
-      "engines": [
-        "Perplexity"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 14
 }

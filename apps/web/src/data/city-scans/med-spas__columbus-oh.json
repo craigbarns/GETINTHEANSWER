@@ -3,83 +3,70 @@
   "city": "columbus-oh",
   "cityLabel": "Columbus, OH",
   "query": "Best med spa in Columbus, OH for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "The Luxe MedSpa",
-        "Gold Bar Aesthetics",
-        "Muse Med Spa",
         "ALFA Med Spa",
-        "Reverse Aesthetics"
+        "Gold Bar Aesthetics Med Spa",
+        "Monarch Aesthetic Medicine",
+        "Self Beauty",
+        "Juvly Aesthetics"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Muse Med Spa",
-        "Gold Bar Aesthetics",
-        "The Luxe MedSpa",
-        "Reverse Aesthetics"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Nina Deep, MD Aesthetics",
-        "The Luxe MedSpa",
-        "Gold Bar Aesthetics",
-        "Muse Med Spa",
-        "Medspa of Columbus"
+        "ALFA Med Spa",
+        "Gold Bar Aesthetics Med Spa",
+        "Monarch Aesthetic Medicine",
+        "The Luxe MedSpa"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "Novirra",
+        "The Skin Center",
         "Jiva Med Spa Columbus",
-        "Strok’D By Adonis LLC",
-        "The Luxe MedSpa"
+        "CAPS (Columbus Aesthetic & Plastic Surgery)",
+        "BB Aesthetic & Wellness"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "The Luxe MedSpa",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Gold Bar Aesthetics",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Muse Med Spa",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Reverse Aesthetics",
+      "name": "ALFA Med Spa",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "ALFA Med Spa",
+      "name": "Gold Bar Aesthetics Med Spa",
       "engines": [
-        "ChatGPT"
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Monarch Aesthetic Medicine",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "BB Aesthetic & Wellness",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "CAPS (Columbus Aesthetic & Plastic Surgery)",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
@@ -89,23 +76,35 @@
       ]
     },
     {
-      "name": "Medspa of Columbus",
+      "name": "Juvly Aesthetics",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Nina Deep, MD Aesthetics",
+      "name": "Novirra",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Strok’D By Adonis LLC",
+      "name": "Self Beauty",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "The Luxe MedSpa",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "The Skin Center",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 14
 }

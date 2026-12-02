@@ -3,44 +3,31 @@
   "city": "los-angeles-ca",
   "cityLabel": "Los Angeles, CA",
   "query": "Who is the best real estate agent to sell a luxury home in Los Angeles, CA?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Aaron Kirman",
-        "Jade Mills",
-        "Drew Fenton",
-        "Ben Bacal"
+        "Christie’s International Real Estate Southern California",
+        "Westside Estate Agency"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Jade Mills",
         "Aaron Kirman",
-        "Drew Fenton",
-        "Ben Bacal"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Aaron Kirman - Christie's International Real Estate | Southern California",
-        "Jade Mills - Coldwell Banker",
-        "Drew Fenton - Carolwood",
-        "Ben Bacal"
+        "Kurt Rappaport",
+        "The Altman Brothers Team"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Kurt Rappaport",
         "Aaron Kirman",
-        "Jade Mills",
-        "Blair Chang",
-        "Josh Flagg",
-        "Sally Forster Jones"
+        "Jason Oppenheim",
+        "Myra Nourmand",
+        "Juliette Hohnen",
+        "Joy Denton"
       ]
     }
   ],
@@ -48,60 +35,30 @@
     {
       "name": "Aaron Kirman",
       "engines": [
-        "ChatGPT",
         "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Ben Bacal",
+      "name": "Christie’s International Real Estate Southern California",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Jade Mills",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Drew Fenton",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Aaron Kirman - Christie's International Real Estate | Southern California",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Blair Chang",
+      "name": "Jason Oppenheim",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Drew Fenton - Carolwood",
+      "name": "Joy Denton",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Jade Mills - Coldwell Banker",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Josh Flagg",
+      "name": "Juliette Hohnen",
       "engines": [
         "Perplexity"
       ]
@@ -109,15 +66,27 @@
     {
       "name": "Kurt Rappaport",
       "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Myra Nourmand",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Sally Forster Jones",
+      "name": "The Altman Brothers Team",
       "engines": [
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Westside Estate Agency",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 10
 }

@@ -3,48 +3,39 @@
   "city": "atlanta-ga",
   "cityLabel": "Atlanta, GA",
   "query": "Who offers 24/7 emergency AC repair near me in Atlanta, GA?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Cool Air Mechanical",
-        "Pure Air Atlanta",
-        "Full Speed Heating & Air",
-        "R.S. Andrews"
+        "Bardi Heating, Cooling, Plumbing, Electrical",
+        "Byrd's Heating & Cooling",
+        "R.S. Andrews",
+        "Staton Heating & Air"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Cool Air Mechanical",
-        "Pure Air Atlanta",
-        "Full Speed Heating & Air",
-        "Indoor Experts Heating & Air Conditioning",
-        "R.S. Andrews"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Cool Air Mechanical",
-        "Pure Air Atlanta",
-        "Full Speed Heating & Air",
-        "Indoor Experts Heating & Air Conditioning",
-        "R.S. Andrews"
+        "Bardi Heating, Cooling, Plumbing, Electrical",
+        "Byrd's Heating & Cooling",
+        "R.S. Andrews",
+        "Staton Heating & Air"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "United Air Temp",
+        "R.S. Andrews",
         "Cool Air Mechanical",
-        "Peachtree Service Experts",
-        "Aire Serv",
-        "Shumate Heating & Air",
+        "Bardi",
+        "Service Experts",
+        "MR. HVAC",
+        "Atlanta AC Pros",
         "Atlanta AC Rescue",
-        "Precision Heating & Air",
-        "MR. HVAC"
+        "Aire Serv"
       ]
     }
   ],
@@ -54,24 +45,7 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Full Speed Heating & Air",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Pure Air Atlanta",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
       ]
     },
     {
@@ -79,18 +53,38 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Indoor Experts Heating & Air Conditioning",
+      "name": "Bardi Heating, Cooling, Plumbing, Electrical",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Byrd's Heating & Cooling",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Staton Heating & Air",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Aire Serv",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Atlanta AC Pros",
       "engines": [
         "Perplexity"
       ]
@@ -102,35 +96,23 @@
       ]
     },
     {
+      "name": "Bardi",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
       "name": "MR. HVAC",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Peachtree Service Experts",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Precision Heating & Air",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Shumate Heating & Air",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "United Air Temp",
+      "name": "Service Experts",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 22
+  "totalNamed": 18
 }

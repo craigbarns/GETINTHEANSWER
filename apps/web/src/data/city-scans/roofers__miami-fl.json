@@ -3,84 +3,57 @@
   "city": "miami-fl",
   "cityLabel": "Miami, FL",
   "query": "Who is the best roofing contractor in Miami, FL for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Extreme Roofing Inc",
-        "Art's Roofing & Construction",
-        "Dr. Roofing FL",
-        "Bessard Roofing",
-        "DR Construction & Roofing"
+        "Quality Miami FL Roofing",
+        "ROOFING FIRST CLASS, INC",
+        "Sunrise Pro Roofing Repair And Replacement INC",
+        "Miami Roof-Tech",
+        "Bayfront Roofing LLC",
+        "Ranger Roofing of South Florida"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Dr. Roofing FL",
-        "Art's Roofing & Construction",
-        "Extreme Roofing Inc"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dr. Roofing FL",
-        "Bessard Roofing",
-        "Art's Roofing & Construction",
+        "Ranger Roofing of South Florida",
+        "Global Contractors",
         "Extreme Roofing Inc",
-        "DR Construction & Roofing"
+        "Art's Roofing & Construction",
+        "Dynasty Roofing LLC",
+        "Top Hat Roofing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Perkins Roofing",
-        "Salomon Roofing & Waterproofing",
         "City Roofing",
-        "Top Florida Roofing",
-        "Vizcaya Roofing"
+        "T&S Roofing Systems",
+        "Miami Superior Commercial Roofing"
       ]
     }
   ],
   "businesses": [
     {
+      "name": "Ranger Roofing of South Florida",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
       "name": "Art's Roofing & Construction",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Dr. Roofing FL",
+      "name": "Bayfront Roofing LLC",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Extreme Roofing Inc",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Bessard Roofing",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "DR Construction & Roofing",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
@@ -90,29 +63,65 @@
       ]
     },
     {
-      "name": "Perkins Roofing",
+      "name": "Dynasty Roofing LLC",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Extreme Roofing Inc",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Global Contractors",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Miami Roof-Tech",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Miami Superior Commercial Roofing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Salomon Roofing & Waterproofing",
+      "name": "Quality Miami FL Roofing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "ROOFING FIRST CLASS, INC",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Sunrise Pro Roofing Repair And Replacement INC",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "T&S Roofing Systems",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Top Florida Roofing",
+      "name": "Top Hat Roofing",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Vizcaya Roofing",
-      "engines": [
-        "Perplexity"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 15
 }

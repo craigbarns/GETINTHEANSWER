@@ -3,110 +3,64 @@
   "city": "columbus-oh",
   "cityLabel": "Columbus, OH",
   "query": "Who is the best roofing contractor in Columbus, OH for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Dynasty Roofing and Restoration",
-        "Muth & Company Roofing",
-        "FairWeather Roofing",
-        "Mid Ohio Roofing",
-        "Brazen Roofing"
+        "JF Baker Roofing Company",
+        "Newman Roofing, LLC",
+        "Ascent Roofing Solutions",
+        "Ace Roofing",
+        "Highmark Renovations Roofing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Dynasty Roofing and Restoration",
-        "FairWeather Roofing Columbus",
-        "Mid Ohio Roofing",
-        "Precision 1 Roofing",
-        "Brazen Roofing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dynasty Roofing and Restoration",
-        "FairWeather Roofing Columbus",
-        "Mid Ohio Roofing",
-        "Precision 1 Roofing",
-        "Muth & Company Roofing"
+        "Newman Roofing, LLC",
+        "Ascent Roofing Solutions",
+        "JF Baker Roofing Company",
+        "Ace Roofing",
+        "Feazel Inc"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Feazel",
-        "Roof King & Restoration",
-        "Home Value Renovation",
-        "Coldstream Exteriors",
-        "Ascent Roofing"
+        "Lifetime Quality Roofing",
+        "Mills Siding & Roofing",
+        "Feazel"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Dynasty Roofing and Restoration",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Mid Ohio Roofing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Brazen Roofing",
+      "name": "Ace Roofing",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "FairWeather Roofing Columbus",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Muth & Company Roofing",
+      "name": "Ascent Roofing Solutions",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Precision 1 Roofing",
+      "name": "JF Baker Roofing Company",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Ascent Roofing",
+      "name": "Newman Roofing, LLC",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Coldstream Exteriors",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "FairWeather Roofing",
-      "engines": [
-        "ChatGPT"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
@@ -116,17 +70,29 @@
       ]
     },
     {
-      "name": "Home Value Renovation",
+      "name": "Feazel Inc",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Highmark Renovations Roofing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Lifetime Quality Roofing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Roof King & Restoration",
+      "name": "Mills Siding & Roofing",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 13
 }

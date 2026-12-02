@@ -3,44 +3,32 @@
   "city": "tampa-fl",
   "cityLabel": "Tampa, FL",
   "query": "Who is the best real estate agent to sell a luxury home in Tampa, FL?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Mary Kelly",
+        "Heidi Odio",
         "Jennifer Zales",
-        "Dania Perry",
-        "Nick Janovsky",
-        "Donna Miller",
-        "Mark Middleton"
+        "Stephen Gay",
+        "Margliano Team"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Jennifer Zales",
-        "Dania Perry",
-        "Nick Janovsky",
-        "Donna Miller"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
         "Dania Perry",
         "Jennifer Zales",
-        "Nick Janovsky",
-        "Donna Miller"
+        "Mary Kelly",
+        "Stephen Gay"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Jennifer Zales",
-        "Smith & Associates Real Estate",
-        "Kelli Welch",
-        "Greg Margliano",
-        "The Sails Team"
+        "Rothfuss Team Realty"
       ]
     }
   ],
@@ -50,64 +38,47 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Mary Kelly",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Stephen Gay",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Dania Perry",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Donna Miller",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Nick Janovsky",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Greg Margliano",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Kelli Welch",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Mark Middleton",
+      "name": "Heidi Odio",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Smith & Associates Real Estate",
+      "name": "Margliano Team",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "The Sails Team",
+      "name": "Rothfuss Team Realty",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 11
 }

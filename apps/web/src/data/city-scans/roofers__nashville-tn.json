@@ -3,42 +3,37 @@
   "city": "nashville-tn",
   "cityLabel": "Nashville, TN",
   "query": "Who is the best roofing contractor in Nashville, TN for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Jewell Roofing & Exteriors",
+        "Bill Ragan Roofing",
+        "Storm Guard Roofing",
         "Tim Leeper Roofing",
-        "Music City Roofers",
-        "MidSouth Construction"
+        "Quality Exteriors",
+        "MidSouth Construction",
+        "Terminus Roofing and Restoration"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Jewell Roofing & Exteriors",
-        "MidSouth Construction",
-        "Music City Roofers",
-        "Tim Leeper Roofing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "MidSouth Construction",
-        "Jewell Roofing & Exteriors",
-        "Tim Leeper Roofing",
-        "Music City Roofers"
+        "Storm Guard Roofing",
+        "Bill Ragan Roofing",
+        "Don Kennedy Roofing",
+        "Quality Exteriors",
+        "MidSouth Construction"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Phoenix Roofing and Renovations",
+        "Storm Guard Roofing & Construction of Nashville",
         "MidSouth Construction",
         "Don Kennedy Roofing",
-        "Southern Roofing Co"
+        "Nashville Roofing Company",
+        "Music City Roofers"
       ]
     }
   ],
@@ -48,50 +43,65 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Jewell Roofing & Exteriors",
+      "name": "Bill Ragan Roofing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Music City Roofers",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Tim Leeper Roofing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Don Kennedy Roofing",
       "engines": [
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Phoenix Roofing and Renovations",
+      "name": "Quality Exteriors",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Storm Guard Roofing",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Music City Roofers",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Southern Roofing Co",
+      "name": "Nashville Roofing Company",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Storm Guard Roofing & Construction of Nashville",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Terminus Roofing and Restoration",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Tim Leeper Roofing",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],

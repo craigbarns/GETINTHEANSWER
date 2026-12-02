@@ -3,75 +3,83 @@
   "city": "san-diego-ca",
   "cityLabel": "San Diego, CA",
   "query": "Best chiropractor in San Diego, CA for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "San Diego Spine Care",
-        "San Diego Integrative Spine Center",
-        "Spence Chiropractic Center",
-        "Intouch Chiropractic",
-        "Acru Health"
+        "Paul Marsh Chiropractic Inc",
+        "Mission Valley Back Pain Relief Chiropractic - Dr. Michael Solis, DC",
+        "Element Wellness Center",
+        "Dr. Jason Morrison Chiropractic",
+        "Spence Chiropractic Center"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Intouch Chiropractic San Diego",
-        "Dr. Jordan Loewenstein - SD Spine Care",
+        "Paul Marsh Chiropractic Inc",
+        "Rise Chiropractic",
+        "Dr. Jordan Loewenstein, D.C",
+        "Mission Valley Back Pain Relief Chiropractic - Dr. Michael Solis, DC",
+        "Taylor Duncan Chiropractic Inc",
         "Spence Chiropractic Center",
-        "San Diego Integrative Spine Center"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "SDSpineCare",
-        "Spence Chiropractic Center",
-        "San Diego Integrative Spine Center",
-        "Acru Health"
+        "North Park Chiropractic"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Element Wellness Center",
-        "San Diego Sports and Spine",
-        "San Diego Integrative Spine Center",
-        "Spence Chiropractic Center",
-        "Rise Chiropractic"
+        "Back Pain Relief Chiropractic",
+        "Life Within Chiropractic",
+        "Acru Health",
+        "Spence Chiropractic Center"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "San Diego Integrative Spine Center",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
       "name": "Spence Chiropractic Center",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Mission Valley Back Pain Relief Chiropractic - Dr. Michael Solis, DC",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Paul Marsh Chiropractic Inc",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Acru Health",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Dr. Jordan Loewenstein - SD Spine Care",
+      "name": "Back Pain Relief Chiropractic",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Jason Morrison Chiropractic",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Dr. Jordan Loewenstein, D.C",
       "engines": [
         "Claude"
       ]
@@ -79,17 +87,17 @@
     {
       "name": "Element Wellness Center",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Intouch Chiropractic",
-      "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Intouch Chiropractic San Diego",
+      "name": "Life Within Chiropractic",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "North Park Chiropractic",
       "engines": [
         "Claude"
       ]
@@ -97,27 +105,15 @@
     {
       "name": "Rise Chiropractic",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "SDSpineCare",
+      "name": "Taylor Duncan Chiropractic Inc",
       "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "San Diego Spine Care",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "San Diego Sports and Spine",
-      "engines": [
-        "Perplexity"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 16
 }

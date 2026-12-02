@@ -3,115 +3,108 @@
   "city": "san-antonio-tx",
   "cityLabel": "San Antonio, TX",
   "query": "Top personal injury lawyer in San Antonio, TX with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Pat Maloney: Accident & Injury Attorney",
-        "Fid Rodriguez Law",
-        "Cowen Law"
+        "Crosley Law",
+        "Pat Maloney, Jr",
+        "Byrd Davis Alden & Henrichson, LLP",
+        "The Law Offices Of J. Robert Davis, P.C",
+        "The Herrera Law Firm"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Pat Maloney: Accident & Injury Attorney",
-        "Trevino Injury Law",
-        "Fidel Rodriguez, Jr",
-        "Sonia Rodriguez - Cowen Law"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Pat Maloney: Accident & Injury Attorney",
-        "Hill Law Firm Accident and Injury Lawyers",
-        "Fidel Rodriguez, Jr",
-        "Sonia Rodriguez (Cowen Law)"
+        "Crosley Law",
+        "Pat Maloney, Jr. - Pat Maloney: Accident & Injury Attorney",
+        "The Law Offices of J. Robert Davis, P.C",
+        "The Herrera Law Firm"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Thomas J. Henry",
-        "Justin Hill (Hill Law Firm)",
-        "The Warrior Law Firm",
-        "Carabin Shaw"
+        "Janicek Law",
+        "The Law Offices of Tyler & Peery",
+        "Alex Aguirre / The Aguirre Law Firm",
+        "Thomas J. Henry Law",
+        "George Salinas Injury Lawyers"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Pat Maloney: Accident & Injury Attorney",
+      "name": "Crosley Law",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Fidel Rodriguez, Jr",
+      "name": "The Herrera Law Firm",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Sonia Rodriguez - Cowen Law",
+      "name": "The Law Offices Of J. Robert Davis, P.C",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Carabin Shaw",
+      "name": "Alex Aguirre / The Aguirre Law Firm",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Cowen Law",
+      "name": "Byrd Davis Alden & Henrichson, LLP",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Fid Rodriguez Law",
+      "name": "George Salinas Injury Lawyers",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Janicek Law",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Pat Maloney, Jr",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Hill Law Firm Accident and Injury Lawyers",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Justin Hill (Hill Law Firm)",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "The Warrior Law Firm",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Thomas J. Henry",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Trevino Injury Law",
+      "name": "Pat Maloney, Jr. - Pat Maloney: Accident & Injury Attorney",
       "engines": [
         "Claude"
       ]
+    },
+    {
+      "name": "The Law Offices of Tyler & Peery",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Thomas J. Henry Law",
+      "engines": [
+        "Perplexity"
+      ]
     }
   ],
-  "totalNamed": 15
+  "totalNamed": 14
 }

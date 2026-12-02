@@ -3,88 +3,73 @@
   "city": "chicago-il",
   "cityLabel": "Chicago, IL",
   "query": "Who is the best real estate agent to sell a luxury home in Chicago, IL?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Chezi Rafaeli",
-        "Carrie McCormick",
-        "Nancy Tassone"
+        "Emily Sachs Wong",
+        "Carrie McCormick"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Carrie McCormick",
-        "Nancy Tassone",
-        "Chezi Rafaeli",
-        "Brant Booker"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Carrie McCormick",
-        "Nancy Tassone",
-        "Chezi Rafaeli",
-        "Rafael Murillo"
+        "Emily Sachs Wong",
+        "@properties Christie's International Real Estate"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Emily Sachs Wong",
         "Carrie McCormick",
-        "Rafael Murillo"
+        "Emily Sachs Wong",
+        "Nancy Tassone",
+        "Debra Dobbs",
+        "Crystal Tran Team"
       ]
     }
   ],
   "businesses": [
     {
+      "name": "Emily Sachs Wong",
+      "engines": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
       "name": "Carrie McCormick",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Chezi Rafaeli",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Nancy Tassone",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Rafael Murillo",
-      "engines": [
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Brant Booker",
+      "name": "@properties Christie's International Real Estate",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Emily Sachs Wong",
+      "name": "Crystal Tran Team",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Debra Dobbs",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Nancy Tassone",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 14
+  "totalNamed": 9
 }

@@ -3,102 +3,117 @@
   "city": "austin-tx",
   "cityLabel": "Austin, TX",
   "query": "Best med spa in Austin, TX for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Austin Med Spa",
-        "InjectCo",
-        "BEAUX MedSpa",
-        "Austin Plastic Surgery Institute (APSI)",
-        "SkinSpirit"
+        "Austin Cosmetic Medspa",
+        "Transform Austin Med Spa",
+        "Pure MedSpa",
+        "Austin Aesthetic Atelier",
+        "NakedMD Med Spa Austin",
+        "The Injection Room",
+        "Aesthetica Med Spa",
+        "Sarah Viebrock, Nurse Injector, RN"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "BEAUX MedSpa",
-        "Austin Plastic Surgery Institute (APSI)",
-        "InjectCo",
-        "SkinSpirit",
-        "Austin Med Spa"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Austin Med Spa",
-        "InjectCo",
-        "BEAUX MedSpa",
-        "Austin Plastic Surgery Institute (APSI)",
-        "SkinSpirit"
+        "Austin Cosmetic Medspa",
+        "Transform Austin Med Spa",
+        "Pure MedSpa",
+        "Austin Aesthetic Atelier",
+        "Rejuvenate Austin",
+        "Refine Aesthetics",
+        "Aesthetica Med Spa"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "SkinSpirit",
         "Viva Day Spa + Med Spa",
-        "Austin Med Spa",
-        "Secret Med Spa",
-        "Eburnean Med Spa"
+        "Aesthetica Med Spa",
+        "Austin Cosmetic Medspa",
+        "Pure MedSpa",
+        "Banyan & Bamboo"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Austin Med Spa",
+      "name": "Aesthetica Med Spa",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "SkinSpirit",
+      "name": "Austin Cosmetic Medspa",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Austin Plastic Surgery Institute (APSI)",
+      "name": "Pure MedSpa",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "BEAUX MedSpa",
+      "name": "Austin Aesthetic Atelier",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "InjectCo",
+      "name": "Transform Austin Med Spa",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Eburnean Med Spa",
+      "name": "Banyan & Bamboo",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Secret Med Spa",
+      "name": "NakedMD Med Spa Austin",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Refine Aesthetics",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Rejuvenate Austin",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Sarah Viebrock, Nurse Injector, RN",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "The Injection Room",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {

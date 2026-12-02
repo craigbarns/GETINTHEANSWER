@@ -3,92 +3,91 @@
   "city": "phoenix-az",
   "cityLabel": "Phoenix, AZ",
   "query": "Best romantic Italian restaurant with outdoor seating in Phoenix, AZ",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "L'Amore Restaurant",
-        "Tutti Santi"
+        "L'amore Italian Restaurant",
+        "Tratto",
+        "Natalino Italian Restaurant",
+        "Va Bene Italian Restaurant and Wine Bar",
+        "Adela's Italian Restaurant"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "L'Amore Restaurant",
-        "Tutti Santi"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "L'Amore",
-        "Tutti Santi",
-        "Marino's Italian Kitchen & Bar",
-        "Christo's Ristorante"
+        "L'Amore Italian Restaurant",
+        "Tratto",
+        "Adela's Italian Restaurant",
+        "Natalino Italian Restaurant"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Cibo",
-        "L’Amore Italian Restaurant",
+        "L’Amore Italian",
+        "Sogno Toscano - Arcadia",
+        "Cibo Pizzeria",
         "Tratto"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Tutti Santi",
+      "name": "Tratto",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "L'Amore Restaurant",
+      "name": "Adela's Italian Restaurant",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Christo's Ristorante",
+      "name": "L'amore Italian Restaurant",
       "engines": [
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Cibo",
+      "name": "Natalino Italian Restaurant",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Cibo Pizzeria",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "L'Amore",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "L’Amore Italian Restaurant",
+      "name": "L’Amore Italian",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Marino's Italian Kitchen & Bar",
+      "name": "Sogno Toscano - Arcadia",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Tratto",
+      "name": "Va Bene Italian Restaurant and Wine Bar",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 11
+  "totalNamed": 13
 }

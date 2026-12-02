@@ -3,35 +3,26 @@
   "city": "columbus-oh",
   "cityLabel": "Columbus, OH",
   "query": "Best chiropractor in Columbus, OH for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Potent Chiropractic",
-        "Mission Chiropractic",
-        "Osborn Chiropractic Orthopedics",
-        "Dr. Scot Chiropractic",
-        "Northtowne Chiropractic"
+        "First Choice Chiropractic",
+        "Meyer Sports Therapy",
+        "Inner Health Chiropractic",
+        "The Joint Chiropractic",
+        "Spine & Sports Chiropractic"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Potent Chiropractic",
+        "First Choice Chiropractic",
+        "Meyer Sports Therapy",
+        "Inner Health Chiropractic",
+        "The Joint Chiropractic",
         "Mission Chiropractic",
-        "Osborn Chiropractic Orthopedics",
-        "Northtowne Chiropractic",
-        "Dr. Scot Chiropractic"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Mission Chiropractic",
-        "Potent Chiropractic",
-        "Dr. Scot Chiropractic",
-        "Osborn Chiropractic Orthopedics",
         "Northtowne Chiropractic"
       ]
     },
@@ -39,51 +30,40 @@
       "engine": "Perplexity",
       "businesses": [
         "Capital City Chiropractic",
-        "Graceland Chiropractic",
-        "Inner Health Chiropractic",
-        "Spine & Sports Family Chiropractic"
+        "Proactive Health and Wellness",
+        "The Joint Chiropractic – Bethel Road",
+        "Inner Health Chiropractic"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Dr. Scot Chiropractic",
+      "name": "Inner Health Chiropractic",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Mission Chiropractic",
+      "name": "First Choice Chiropractic",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Northtowne Chiropractic",
+      "name": "Meyer Sports Therapy",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Osborn Chiropractic Orthopedics",
+      "name": "The Joint Chiropractic",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Potent Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
@@ -93,23 +73,35 @@
       ]
     },
     {
-      "name": "Graceland Chiropractic",
+      "name": "Mission Chiropractic",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Northtowne Chiropractic",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Proactive Health and Wellness",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Inner Health Chiropractic",
+      "name": "Spine & Sports Chiropractic",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Spine & Sports Family Chiropractic",
+      "name": "The Joint Chiropractic – Bethel Road",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 15
 }

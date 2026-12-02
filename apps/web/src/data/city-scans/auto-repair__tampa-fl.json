@@ -3,46 +3,37 @@
   "city": "tampa-fl",
   "cityLabel": "Tampa, FL",
   "query": "Best independent auto repair shop in Tampa, FL for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Fox Motors Bimmer Specialists",
+        "Palicar",
         "Heights Auto Imports",
-        "Fox Motors",
-        "EuroStar Motors",
-        "Rennen Imports",
-        "European Autohaus"
+        "Just German Automotive",
+        "Rennen Imports"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Fox Motors BMW & Porsche Service",
-        "Heights Auto Imports",
-        "Rennen Imports",
-        "EuroStar Motors"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
+        "Palicar",
         "Heights Auto Imports",
         "Fox Motors Bimmer Specialists",
         "Rennen Imports",
         "Just German Automotive",
-        "EuroStar Motors"
+        "European Performance"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Heights Auto Imports",
-        "DAS Autowerks",
-        "Euro Car Service",
         "Rennen Imports",
-        "Ludek’s European Auto",
-        "German Auto Service"
+        "AutoWorks of Tampa",
+        "EuroStar Motors",
+        "European Performance"
       ]
     }
   ],
@@ -52,7 +43,6 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
@@ -61,72 +51,49 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "European Performance",
+      "engines": [
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Fox Motors Bimmer Specialists",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Just German Automotive",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Palicar",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "AutoWorks of Tampa",
+      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "EuroStar Motors",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "DAS Autowerks",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Euro Car Service",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "European Autohaus",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Fox Motors",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Fox Motors BMW & Porsche Service",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Fox Motors Bimmer Specialists",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "German Auto Service",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Just German Automotive",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Ludek’s European Auto",
-      "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 16
 }

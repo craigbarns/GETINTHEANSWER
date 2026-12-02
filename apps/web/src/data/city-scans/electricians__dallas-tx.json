@@ -3,43 +3,37 @@
   "city": "dallas-tx",
   "cityLabel": "Dallas, TX",
   "query": "Who is the best licensed electrician in Dallas, TX for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Electrician On Call",
         "ElectricMan",
-        "Habit 24 Hour Electrician",
-        "Kellogg Electric",
-        "Mister Sparky DFW"
+        "Caddell Electric",
+        "Mr. Electric of Dallas",
+        "Bright Way Electrical Contracting"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Habit 24 Hour Electrician",
-        "Mister Sparky DFW",
-        "Kellogg Electric",
-        "Lakewood Electrical"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
+        "Electrician On Call",
+        "Mr. Electric of Dallas",
         "ElectricMan",
-        "Habit 24 Hour Electrician",
-        "Kellogg Electric",
-        "Lakewood Electrical",
-        "Mister Sparky"
+        "Caddell Electric",
+        "Iron Gate Electric",
+        "Mister Sparky of Dallas Fort Worth"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "ElectricMan",
         "Mister Sparky DFW",
-        "W3 Electric",
-        "Berkeys",
-        "ElectricMan"
+        "Swan",
+        "Adis Electric",
+        "Keiser Electric"
       ]
     }
   ],
@@ -48,59 +42,73 @@
       "name": "ElectricMan",
       "engines": [
         "ChatGPT",
-        "Gemini",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Habit 24 Hour Electrician",
+      "name": "Caddell Electric",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Kellogg Electric",
+      "name": "Electrician On Call",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Mr. Electric of Dallas",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Adis Electric",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Bright Way Electrical Contracting",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Iron Gate Electric",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Keiser Electric",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
       "name": "Mister Sparky DFW",
       "engines": [
-        "ChatGPT",
-        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Lakewood Electrical",
+      "name": "Mister Sparky of Dallas Fort Worth",
       "engines": [
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Berkeys",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Mister Sparky",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "W3 Electric",
+      "name": "Swan",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 16
 }

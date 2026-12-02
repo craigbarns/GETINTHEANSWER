@@ -3,96 +3,51 @@
   "city": "san-diego-ca",
   "cityLabel": "San Diego, CA",
   "query": "Who is the most reliable emergency plumber in San Diego, CA for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Bill Howe Plumbing",
-        "ASI Heating & Air",
-        "Anderson Plumbing Heating & Air",
-        "HomePro Plumbing and Drains"
+        "American Plumbing Co",
+        "Core Plumbing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Bill Howe",
-        "ASI Heating & Air",
-        "HomePro Plumbing and Drains"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Bill Howe Plumbing, Heating & Air",
-        "ASI Heating & Air",
-        "HomePro Plumbing and Drains",
-        "Anderson Plumbing, Heating & Air",
-        "Roto-Rooter"
+        "American Plumbing Co",
+        "Core Plumbing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "American Plumbing Co",
-        "Bill Howe",
-        "Anderson Plumbing Heating & Air",
-        "Roto-Rooter San Diego",
+        "Bill Howe Plumbing",
+        "John Padilla Plumbing",
         "Black Mountain Plumbing",
-        "ASI Heating & Air"
+        "Blue Planet Plumbing"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "ASI Heating & Air",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Anderson Plumbing Heating & Air",
-      "engines": [
-        "ChatGPT",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "HomePro Plumbing and Drains",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Bill Howe",
-      "engines": [
-        "Claude",
-        "Perplexity"
-      ]
-    },
-    {
       "name": "American Plumbing Co",
       "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Core Plumbing",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Bill Howe Plumbing",
       "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Bill Howe Plumbing, Heating & Air",
-      "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
@@ -102,17 +57,17 @@
       ]
     },
     {
-      "name": "Roto-Rooter",
+      "name": "Blue Planet Plumbing",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Roto-Rooter San Diego",
+      "name": "John Padilla Plumbing",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 8
 }

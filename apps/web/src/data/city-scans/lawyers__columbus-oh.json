@@ -3,73 +3,59 @@
   "city": "columbus-oh",
   "cityLabel": "Columbus, OH",
   "query": "Top personal injury lawyer in Columbus, OH with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "The Fitch Law Firm",
-        "Law Offices of Mitchell Alter LLC",
-        "Brian G. Miller Co., LLC",
+        "Cooper Elliott",
+        "Rourke & Blumenthal",
         "Donahey Law Firm",
-        "Schiff & Associates"
+        "Abramson & O’Connell, LLC"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Cooper Elliott",
         "The Fitch Law Firm",
-        "Brian G. Miller Co., LLC",
-        "Law Offices of Mitchell Alter LLC",
-        "Schiff & Associates"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "The Fitch Law Firm LLC",
-        "Law Offices of Mitchell Alter LLC",
-        "Oliver Law Office",
-        "Brian G. Miller Co., LLC"
+        "Rourke & Blumenthal",
+        "Abramson & O'Connell",
+        "Donahey Law Firm"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Emery Brett Ledger",
-        "Mike Christensen",
-        "Schiff Law",
-        "Oliver Law Office",
-        "GB Law / Protecting Ohio"
+        "Jami S. Oliver",
+        "Joseph Paulozzi",
+        "Gerald Leeseberg",
+        "Gregory A. Wetzel",
+        "Brian G. Miller",
+        "Mitchell J. Alter",
+        "Charles H. Bendig III",
+        "J. Scott Bowman"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Brian G. Miller Co., LLC",
+      "name": "Cooper Elliott",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Law Offices of Mitchell Alter LLC",
+      "name": "Donahey Law Firm",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Oliver Law Office",
-      "engines": [
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Schiff & Associates",
+      "name": "Rourke & Blumenthal",
       "engines": [
         "ChatGPT",
         "Claude"
@@ -83,39 +69,63 @@
       ]
     },
     {
-      "name": "Donahey Law Firm",
+      "name": "Abramson & O'Connell",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Abramson & O’Connell, LLC",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Emery Brett Ledger",
+      "name": "Brian G. Miller",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "GB Law / Protecting Ohio",
+      "name": "Charles H. Bendig III",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Mike Christensen",
+      "name": "Gerald Leeseberg",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Schiff Law",
+      "name": "Gregory A. Wetzel",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "The Fitch Law Firm LLC",
+      "name": "J. Scott Bowman",
       "engines": [
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Jami S. Oliver",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Joseph Paulozzi",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Mitchell J. Alter",
+      "engines": [
+        "Perplexity"
       ]
     }
   ],

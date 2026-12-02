@@ -3,113 +3,97 @@
   "city": "san-diego-ca",
   "cityLabel": "San Diego, CA",
   "query": "Who offers 24/7 emergency AC repair near me in San Diego, CA?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Same Day Heating & Air",
-        "ASI Heating and Air",
-        "Anderson Plumbing, Heating & Air",
-        "Bill Howe",
-        "Elite HVAC San Diego"
+        "Bill Howe Plumbing, Heating & Air",
+        "Same Day Heating & Cooling",
+        "THA Heating, Air & Plumbing",
+        "Smith & Sons Heating and Air",
+        "Bob Jenson Air Conditioning, Heating & Plumbing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Same Day Heating & Air",
-        "ASI",
-        "Anderson Plumbing, Heating & Air",
         "Bill Howe",
-        "Elite HVAC San Diego"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
         "Same Day Heating & Air",
-        "ASI",
-        "Elite HVAC San Diego",
-        "Anderson Plumbing, Heating & Air",
-        "United Plumbing Heating Air & Electric"
+        "THA Heating, Air & Plumbing",
+        "Smith & Sons Heating and Air",
+        "Bob Jenson Air Conditioning, Heating & Plumbing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Mauzy Heating, Air & Solar",
+        "Emergency AC San Diego",
         "Bill Howe",
-        "Anderson Plumbing, Heating & Air",
-        "Ruiz Air Conditioning & Heating",
+        "THA Heating, Air & Plumbing",
         "Progressive Heating & Air",
-        "Sky Clean Air",
-        "Elite HVAC San Diego / Elite Heating & Air Conditioning",
-        "JPM Heating & Air"
+        "Anderson Plumbing, Heating & Air",
+        "Mauzy",
+        "One Hour Heating & Air Conditioning of San Diego"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Anderson Plumbing, Heating & Air",
+      "name": "THA Heating, Air & Plumbing",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
       "name": "Bill Howe",
       "engines": [
-        "ChatGPT",
         "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Elite HVAC San Diego",
+      "name": "Bob Jenson Air Conditioning, Heating & Plumbing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Same Day Heating & Air",
+      "name": "Smith & Sons Heating and Air",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "ASI",
+      "name": "Anderson Plumbing, Heating & Air",
       "engines": [
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "ASI Heating and Air",
+      "name": "Bill Howe Plumbing, Heating & Air",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Elite HVAC San Diego / Elite Heating & Air Conditioning",
+      "name": "Emergency AC San Diego",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "JPM Heating & Air",
+      "name": "Mauzy",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Mauzy Heating, Air & Solar",
+      "name": "One Hour Heating & Air Conditioning of San Diego",
       "engines": [
         "Perplexity"
       ]
@@ -121,23 +105,17 @@
       ]
     },
     {
-      "name": "Ruiz Air Conditioning & Heating",
+      "name": "Same Day Heating & Air",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Sky Clean Air",
+      "name": "Same Day Heating & Cooling",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "United Plumbing Heating Air & Electric",
-      "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 17
 }

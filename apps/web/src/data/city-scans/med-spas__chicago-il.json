@@ -3,100 +3,125 @@
   "city": "chicago-il",
   "cityLabel": "Chicago, IL",
   "query": "Best med spa in Chicago, IL for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "ImageLab Med Spa",
-        "Better Med Spa & Wellness",
-        "PURE Medical Spa",
-        "Refine by Tulsi"
+        "The Confidence Bar",
+        "Defined Medical Aesthetics by Dr. Daryl McKee",
+        "Linz Aesthetics Clinic",
+        "Cadella Medical Spa & Wellness Center",
+        "All Care Clinical Services, LLC",
+        "Illari Aesthetics"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Better Med Spa & Wellness",
-        "PURE Medical Spa",
-        "ImageLab Med Spa",
-        "Refine by Tulsi"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Better Med Spa & Wellness",
-        "ImageLab Med Spa",
-        "PURE Medical Spa",
-        "Refine by Tulsi",
-        "SpaDerma Medspa"
+        "The Confidence Bar",
+        "Refine by Tulsi Med Spa",
+        "Cadella Aesthetics",
+        "Defined Medical Aesthetics by Dr. Daryl McKee",
+        "Peachy Gold Coast"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "The Confidence Bar",
-        "Essence Medspa & Wellness Center",
-        "PURE Medical Spa",
-        "Better Med Spa"
+        "SpaDerma",
+        "Chicago Cosmetic Surgery & Dermatology",
+        "Old Town Med Spa",
+        "Elysium Aesthetics + Longevity",
+        "Dvida Spa",
+        "The Confidence Bar"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "PURE Medical Spa",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Better Med Spa & Wellness",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "ImageLab Med Spa",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Refine by Tulsi",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Better Med Spa",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Essence Medspa & Wellness Center",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "SpaDerma Medspa",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
       "name": "The Confidence Bar",
+      "engines": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Defined Medical Aesthetics by Dr. Daryl McKee",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "All Care Clinical Services, LLC",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Cadella Aesthetics",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Cadella Medical Spa & Wellness Center",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Chicago Cosmetic Surgery & Dermatology",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dvida Spa",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Elysium Aesthetics + Longevity",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Illari Aesthetics",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Linz Aesthetics Clinic",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Old Town Med Spa",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Peachy Gold Coast",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Refine by Tulsi Med Spa",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "SpaDerma",
       "engines": [
         "Perplexity"
       ]

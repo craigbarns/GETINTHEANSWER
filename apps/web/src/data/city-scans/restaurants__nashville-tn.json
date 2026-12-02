@@ -3,58 +3,44 @@
   "city": "nashville-tn",
   "cityLabel": "Nashville, TN",
   "query": "Best romantic Italian restaurant with outdoor seating in Nashville, TN",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Trattoria Il Mulino",
         "Valentino's Ristorante",
-        "Bella Napoli",
-        "IL Forno"
+        "Iggy's",
+        "Moto"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Bella Napoli",
         "Valentino's Ristorante",
-        "IL Forno"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Valentino's Ristorante",
-        "Bella Napoli",
-        "IL Forno",
-        "Slice of Italy"
+        "Trattoria Il Mulino",
+        "Bella Napoli Pizzeria"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Pelato",
-        "Caffé Nonna",
-        "Luogo",
-        "Ella’s on 2nd"
+        "Valentino’s Ristorante",
+        "Frankies 925 Spuntino",
+        "Bacco",
+        "Bella Napoli",
+        "Trattoria Il Mulino",
+        "North Italia"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Bella Napoli",
+      "name": "Trattoria Il Mulino",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "IL Forno",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
@@ -62,39 +48,51 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Caffé Nonna",
+      "name": "Bacco",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Ella’s on 2nd",
+      "name": "Bella Napoli",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Luogo",
+      "name": "Bella Napoli Pizzeria",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Frankies 925 Spuntino",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Pelato",
+      "name": "Iggy's",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Slice of Italy",
+      "name": "Moto",
       "engines": [
-        "Gemini"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "North Italia",
+      "engines": [
+        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 14
+  "totalNamed": 13
 }

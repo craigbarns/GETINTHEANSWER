@@ -3,107 +3,92 @@
   "city": "dallas-tx",
   "cityLabel": "Dallas, TX",
   "query": "Best romantic Italian restaurant with outdoor seating in Dallas, TX",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Dolce Riviera",
-        "Avanti Restaurant",
-        "Eataly Dallas - Terra",
-        "La Stella Cucina Verace",
-        "Bugatti Ristorante"
+        "il Bracco",
+        "Zio Cecio",
+        "Roma's Pizza & Italian Restaurant",
+        "Sweet Basil Restaurant"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Avanti Restaurant",
-        "Dolce Riviera",
-        "Sassetta"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dolce Riviera",
-        "Avanti Restaurant",
-        "Ravenna Italian Grille & Bar",
-        "Sassetta",
-        "Bugatti Ristorante"
+        "Zio Cecio",
+        "il Bracco"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Sassetta",
-        "Lucia",
-        "Terilli’s Restaurant & Bar"
+        "La Stella Cucina Verace",
+        "Terra at Eataly Dallas",
+        "Dolce Riviera",
+        "Princi Italia",
+        "Antonio Ristorante"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Avanti Restaurant",
+      "name": "Zio Cecio",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "il Bracco",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Antonio Ristorante",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
       "name": "Dolce Riviera",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Sassetta",
-      "engines": [
-        "Claude",
-        "Gemini",
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Bugatti Ristorante",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Eataly Dallas - Terra",
-      "engines": [
-        "ChatGPT"
       ]
     },
     {
       "name": "La Stella Cucina Verace",
       "engines": [
-        "ChatGPT"
+        "Perplexity"
       ]
     },
     {
-      "name": "Lucia",
+      "name": "Princi Italia",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Ravenna Italian Grille & Bar",
+      "name": "Roma's Pizza & Italian Restaurant",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Terilli’s Restaurant & Bar",
+      "name": "Sweet Basil Restaurant",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Terra at Eataly Dallas",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 11
 }

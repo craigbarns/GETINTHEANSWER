@@ -3,118 +3,119 @@
   "city": "seattle-wa",
   "cityLabel": "Seattle, WA",
   "query": "Best pest control company in Seattle, WA for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Moxie Pest Control",
-        "Orkin",
-        "Redi National Pest Eliminators",
+        "Home Street Pest Control, LLC",
+        "Eastside Exterminators",
+        "Cascade Pest Control",
+        "Terminix",
         "Bulwark Exterminating",
-        "Western Exterminator"
+        "Western Exterminator Company"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Redi National Pest",
-        "Moxie Pest Control",
-        "Orkin"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Moxie Pest Control",
-        "Orkin",
-        "Redi National Pest Eliminators",
-        "Western Exterminator",
-        "Bulwark Exterminating"
+        "Insight Pest Control - Seattle",
+        "Cascade Pest Control",
+        "PURCOR Pest Solutions",
+        "Pro Pest Control Exterminators",
+        "Eastside Exterminators",
+        "Terminix"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "United Pest Solutions",
         "Cascade Pest Control",
-        "Moxie Pest Control",
-        "Alta Pest Control",
         "Terminix",
-        "Eastside Exterminators",
-        "Bulwark Exterminating"
+        "Pest Fighter LLC",
+        "AMPM Exterminators"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Moxie Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Bulwark Exterminating",
-      "engines": [
-        "ChatGPT",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Orkin",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Redi National Pest Eliminators",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Western Exterminator",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Alta Pest Control",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
       "name": "Cascade Pest Control",
       "engines": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Terminix",
+      "engines": [
+        "ChatGPT",
+        "Claude",
         "Perplexity"
       ]
     },
     {
       "name": "Eastside Exterminators",
       "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "AMPM Exterminators",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Redi National Pest",
+      "name": "Bulwark Exterminating",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Home Street Pest Control, LLC",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Insight Pest Control - Seattle",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Terminix",
+      "name": "PURCOR Pest Solutions",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Pest Fighter LLC",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Pro Pest Control Exterminators",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "United Pest Solutions",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Western Exterminator Company",
+      "engines": [
+        "ChatGPT"
+      ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 17
 }

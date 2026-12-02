@@ -3,93 +3,106 @@
   "city": "phoenix-az",
   "cityLabel": "Phoenix, AZ",
   "query": "Who is the best roofing contractor in Phoenix, AZ for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Canyon State Roofing & Consulting",
+        "Multi-Pro Roof Solutions",
+        "Asher's Fast Roofers",
+        "STARLIGHT ROOFING",
+        "Arizona Roofing and Restoration",
         "Phoenix Roofing & Repair",
-        "Four Peaks Roofing",
-        "Mikku & Sons",
-        "Avid Roofing Solutions",
-        "Everguard Roofing & Repair"
+        "Roofing All Stars"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Phoenix Roofing & Repair",
-        "Four Peaks Roofing",
-        "Mikku & Sons",
-        "Avid Roofing Solutions"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Four Peaks Roofing",
-        "Phoenix Roofing & Repair",
-        "Mikku & Sons"
+        "McMillan Brothers Painting & Roofing",
+        "AZ Shingle Pros",
+        "Roofing All Stars",
+        "Canyon State Roofing & Consulting",
+        "STARLIGHT ROOFING",
+        "Arizona Roofing and Restoration",
+        "Vizcom Contracting"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "Infinity Roofing & Siding",
+        "Phoenix Roofing & Repair",
         "Power Peak Roofing",
-        "Pinnacle Roofing",
-        "Thomas Roofing",
-        "Overson Roofing"
+        "Restoration X"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Four Peaks Roofing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Mikku & Sons",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Phoenix Roofing & Repair",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Avid Roofing Solutions",
+      "name": "Arizona Roofing and Restoration",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Everguard Roofing & Repair",
+      "name": "Canyon State Roofing & Consulting",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Phoenix Roofing & Repair",
+      "engines": [
+        "ChatGPT",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Roofing All Stars",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "STARLIGHT ROOFING",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "AZ Shingle Pros",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Asher's Fast Roofers",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Overson Roofing",
+      "name": "Infinity Roofing & Siding",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Pinnacle Roofing",
+      "name": "McMillan Brothers Painting & Roofing",
       "engines": [
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Multi-Pro Roof Solutions",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
@@ -99,11 +112,17 @@
       ]
     },
     {
-      "name": "Thomas Roofing",
+      "name": "Restoration X",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Vizcom Contracting",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 18
 }

@@ -3,116 +3,96 @@
   "city": "portland-or",
   "cityLabel": "Portland, OR",
   "query": "Who is the best licensed electrician in Portland, OR for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Pokorski Electric",
-        "Electric Avenue LLC",
-        "Portland Metro Electric",
-        "Cloud City Electric",
-        "Emergency Electrician Portland"
+        "Mr. Electric of Portland",
+        "Unity Electrical Service Portland",
+        "King of the Circuits",
+        "Coy Electric",
+        "Smiley Electric"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Pokorski Electric",
-        "Portland Metro Electric",
-        "Electric Avenue LLC",
-        "Cloud City Electric"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
+        "Smiley Electric",
         "Coy Electric",
-        "Pokorski Electric",
-        "Portland Metro Electric",
-        "PMT Electric",
-        "Cloud City Electric"
+        "Electric Avenue PNW",
+        "Power Professor LLC"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Electric Avenue PNW",
         "Smiley Electric",
-        "Coy Electric",
-        "Mr. Electric of Portland"
+        "Portland Metro Electric",
+        "Mr. Electric of Portland",
+        "Paramount/PMT Electric"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Cloud City Electric",
+      "name": "Smiley Electric",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Pokorski Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Portland Metro Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Coy Electric",
-      "engines": [
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Electric Avenue LLC",
+      "name": "Coy Electric",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Electric Avenue PNW",
+      "name": "Mr. Electric of Portland",
       "engines": [
+        "ChatGPT",
         "Perplexity"
       ]
     },
     {
-      "name": "Emergency Electrician Portland",
+      "name": "Electric Avenue PNW",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "King of the Circuits",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Mr. Electric of Portland",
+      "name": "Paramount/PMT Electric",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "PMT Electric",
+      "name": "Portland Metro Electric",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Smiley Electric",
+      "name": "Power Professor LLC",
       "engines": [
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Unity Electrical Service Portland",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 13
 }

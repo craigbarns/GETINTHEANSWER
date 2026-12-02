@@ -3,134 +3,114 @@
   "city": "houston-tx",
   "cityLabel": "Houston, TX",
   "query": "Best independent auto repair shop in Houston, TX for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Texas German Autohaus",
-        "Bemer Motor Cars",
-        "European Service Center",
-        "Lucas Auto Care",
-        "E1 Garage"
+        "Alpine Motorworks",
+        "European Auto Techniks",
+        "Euro Logik",
+        "TMJ Bimmers",
+        "DMW Motor Cars"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Texas German Autohaus",
-        "Bemer Motor Cars",
-        "Orion Auto Service",
-        "The Garagisti"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Bemer Motor Cars",
-        "Texas German Autohaus",
-        "Orion Auto Service",
-        "Optimum European Auto Repair",
-        "The Garagisti"
+        "European Motor Gruppe",
+        "AXIS Auto",
+        "M.K. Autowerkstatt, LLC",
+        "European Auto Techniks",
+        "Euro Logik",
+        "Alpine Motorworks",
+        "TMJ Bimmers"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Texas German Autohaus",
-        "Alpine Motorworks",
-        "The Garagisti",
-        "European Service Center",
-        "Bemer Motor Cars",
-        "J&T Automotive",
-        "TMJ Bimmers",
-        "DMW Motor Cars"
+        "Today's European Cars",
+        "Texas International Motors",
+        "Eurocar Werk",
+        "Euro Logik",
+        "Alpine Motorworks"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Bemer Motor Cars",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Texas German Autohaus",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "The Garagisti",
-      "engines": [
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "European Service Center",
-      "engines": [
-        "ChatGPT",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Orion Auto Service",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
       "name": "Alpine Motorworks",
       "engines": [
+        "ChatGPT",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "DMW Motor Cars",
+      "name": "Euro Logik",
       "engines": [
+        "ChatGPT",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "E1 Garage",
+      "name": "European Auto Techniks",
       "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "J&T Automotive",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Lucas Auto Care",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Optimum European Auto Repair",
-      "engines": [
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "TMJ Bimmers",
       "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "AXIS Auto",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "DMW Motor Cars",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Eurocar Werk",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "European Motor Gruppe",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "M.K. Autowerkstatt, LLC",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Texas International Motors",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Today's European Cars",
+      "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 22
+  "totalNamed": 17
 }

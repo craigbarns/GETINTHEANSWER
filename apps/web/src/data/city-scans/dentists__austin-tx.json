@@ -3,130 +3,115 @@
   "city": "austin-tx",
   "cityLabel": "Austin, TX",
   "query": "Best cosmetic dentist for porcelain veneers in Austin, TX",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "The Cosmetic Dentists of Austin",
-        "Contemporary Cosmetic Dentistry",
-        "Austin Dental Spa - Dr. Mark Sweeney",
-        "Austin Cosmetic Dentistry - Dr. Tejas Patel",
-        "Austin City Dental - Dr. Steve Cook and Dr. Melissa Hernandez"
+        "Austin Cosmetic Dentistry by Tejas Patel, DDS",
+        "Veneer Lounge Austin TX",
+        "Austin Elite Smiles",
+        "Daren W. Evans DDS Family and Cosmetic Dentistry",
+        "Sola Smile Co"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Austin Dental Spa",
-        "Contemporary Cosmetic Dentistry",
-        "Austin Artistic Dental",
-        "Austin Cosmetic Dentistry"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Austin Dental Spa",
-        "Austin Cosmetic Dentistry",
-        "Contemporary Cosmetic Dentistry",
-        "Austin Prosthodontics",
-        "Austin City Dental"
+        "Austin Cosmetic Dentistry by Tejas Patel, DDS",
+        "Veneer Lounge Austin TX",
+        "Austin Elite Smiles",
+        "Austin Institute of Dental Medicine"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Austin Cosmetic Dentistry",
-        "The Cosmetic Dentists of Austin",
-        "Austin Dental Spa",
-        "BridgeView Dental",
-        "Austin City Dental",
-        "Walden Dental"
+        "Austin Cosmetic Dentistry with Dr. Tejas Patel",
+        "Austin Artistic Dental / Dr. Jarett Hulse",
+        "Smile 360 / Dr. Vincent Ip",
+        "Contemporary Cosmetic Dentistry / Dr. John Schmid",
+        "Austin Cosmetic Dentistry / Dr. Glen Wainwright",
+        "Austin Dental Spa / Dr. Mark Sweeney"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Austin Cosmetic Dentistry",
-      "engines": [
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Austin Dental Spa",
-      "engines": [
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Contemporary Cosmetic Dentistry",
+      "name": "Austin Cosmetic Dentistry by Tejas Patel, DDS",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Austin City Dental",
-      "engines": [
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "The Cosmetic Dentists of Austin",
+      "name": "Austin Elite Smiles",
       "engines": [
         "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Veneer Lounge Austin TX",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Austin Artistic Dental / Dr. Jarett Hulse",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Austin Artistic Dental",
+      "name": "Austin Cosmetic Dentistry / Dr. Glen Wainwright",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Austin Cosmetic Dentistry with Dr. Tejas Patel",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Austin Dental Spa / Dr. Mark Sweeney",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Austin Institute of Dental Medicine",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Austin City Dental - Dr. Steve Cook and Dr. Melissa Hernandez",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Austin Cosmetic Dentistry - Dr. Tejas Patel",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Austin Dental Spa - Dr. Mark Sweeney",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Austin Prosthodontics",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "BridgeView Dental",
+      "name": "Contemporary Cosmetic Dentistry / Dr. John Schmid",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Walden Dental",
+      "name": "Daren W. Evans DDS Family and Cosmetic Dentistry",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Smile 360 / Dr. Vincent Ip",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Sola Smile Co",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 15
 }

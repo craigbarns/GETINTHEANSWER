@@ -3,45 +3,36 @@
   "city": "charlotte-nc",
   "cityLabel": "Charlotte, NC",
   "query": "Best cosmetic dentist for porcelain veneers in Charlotte, NC",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Advanced Dentistry of Blakeney",
-        "Charlotte Dental Arts",
+        "Charlotte Center for Cosmetic Dentistry",
         "Porter Dental Group",
-        "Dentistry on Monroe",
-        "Cosmetic Dentistry of the Carolinas"
+        "Winning Smiles Family & Cosmetic Dentistry",
+        "Smile Savvy Cosmetic Dentistry",
+        "Advanced Dentistry of Blakeney"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Charlotte Center for Cosmetic Dentistry",
         "Advanced Dentistry of Blakeney",
-        "Porter Dental Group",
-        "Charlotte Dental Arts",
-        "Dentistry on Monroe"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Advanced Dentistry of Blakeney",
-        "Porter Dental Group",
-        "Charlotte Dental Arts",
-        "Cosmetic Dentistry of the Carolinas",
-        "Dentistry on Monroe"
+        "Porter Dental Group"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Ballantyne Center for Dentistry",
-        "Pearl Charlotte",
+        "Charlotte Dental Arts / Dr. Charles Porter",
+        "Pearl Dentistry / Dr. Jenny Gandhi",
+        "East Blvd Dentistry / Dr. Kevin Jalali",
         "Advanced Dentistry of Blakeney",
-        "Charlotte Dental Arts",
-        "Inspired Dentistry of Charlotte"
+        "SouthView Cosmetic Dentistry",
+        "Porter Dental Group",
+        "Aspire Dental Wellness"
       ]
     }
   ],
@@ -51,25 +42,7 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Charlotte Dental Arts",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dentistry on Monroe",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
       ]
     },
     {
@@ -77,34 +50,58 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Cosmetic Dentistry of the Carolinas",
+      "name": "Charlotte Center for Cosmetic Dentistry",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Ballantyne Center for Dentistry",
+      "name": "Aspire Dental Wellness",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Inspired Dentistry of Charlotte",
+      "name": "Charlotte Dental Arts / Dr. Charles Porter",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Pearl Charlotte",
+      "name": "East Blvd Dentistry / Dr. Kevin Jalali",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Pearl Dentistry / Dr. Jenny Gandhi",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Smile Savvy Cosmetic Dentistry",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "SouthView Cosmetic Dentistry",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Winning Smiles Family & Cosmetic Dentistry",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 15
 }

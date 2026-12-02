@@ -3,156 +3,136 @@
   "city": "austin-tx",
   "cityLabel": "Austin, TX",
   "query": "Who offers 24/7 emergency AC repair near me in Austin, TX?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Austin Air Conditioning",
-        "ABC Austin Service Express",
-        "Texas Air Repair",
-        "Air Motions Heating & Air Conditioning",
-        "All Pro HVAC Austin"
+        "Efficient Texas",
+        "Abacus Plumbing, Air Conditioning & Electrical",
+        "Grande Air Solutions",
+        "Goettl Air Conditioning and Plumbing",
+        "ABA Heating & Cooling"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Austin Air Conditioning",
-        "ABC Austin AC and Heating",
-        "Texas Air Repair",
-        "Air Motion HVAC",
-        "All Pro HVAC Austin"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "ABC Austin Service Express",
-        "Texas Air Repair",
-        "Austin Air Conditioning",
-        "All Pro HVAC Austin",
-        "Air Motions Heating & Air Conditioning of Central Texas"
+        "Efficient Texas",
+        "Abacus Plumbing",
+        "Goettl",
+        "Grande Air Solutions",
+        "Christianson Company"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Abacus Plumbing, Air Conditioning & Electrical",
+        "Unbelievable Air",
+        "Emergency AC Repair Austin",
         "Efficient Texas",
-        "Infinity AC",
-        "Livinon Mechanical",
-        "ABC Home & Commercial Services",
-        "Goettl / Hill Country Cooling Pros",
-        "Fox Service Company",
-        "Precision Heating & Air"
+        "ABA Heating and Cooling",
+        "Austin Emergency HVAC",
+        "Livin’ On Mechanical",
+        "Strand Brothers Service Experts",
+        "ABC Austin Service Express"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "All Pro HVAC Austin",
+      "name": "Efficient Texas",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Austin Air Conditioning",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Texas Air Repair",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "ABC Austin Service Express",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "ABC Austin AC and Heating",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "ABC Home & Commercial Services",
-      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Abacus Plumbing, Air Conditioning & Electrical",
+      "name": "Grande Air Solutions",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Air Motion HVAC",
-      "engines": [
+        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Air Motions Heating & Air Conditioning",
+      "name": "ABA Heating & Cooling",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Air Motions Heating & Air Conditioning of Central Texas",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Efficient Texas",
+      "name": "ABA Heating and Cooling",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Fox Service Company",
+      "name": "ABC Austin Service Express",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Goettl / Hill Country Cooling Pros",
+      "name": "Abacus Plumbing",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Abacus Plumbing, Air Conditioning & Electrical",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Austin Emergency HVAC",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Infinity AC",
+      "name": "Christianson Company",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Emergency AC Repair Austin",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Livinon Mechanical",
+      "name": "Goettl",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Goettl Air Conditioning and Plumbing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Livin’ On Mechanical",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Precision Heating & Air",
+      "name": "Strand Brothers Service Experts",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Unbelievable Air",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 18
 }

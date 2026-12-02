@@ -3,115 +3,133 @@
   "city": "dallas-tx",
   "cityLabel": "Dallas, TX",
   "query": "Best med spa in Dallas, TX for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Sanjiva Med Spa",
-        "Mara's Med Spa",
+        "Modern Medical Spa",
+        "MD Aesthetics",
         "Just Injected Medical Spa",
-        "Viva Day Spa + Med Spa",
-        "Rejuve Med Spa"
+        "MANOR Aesthetics",
+        "InjectCo MedSpa Dallas",
+        "Sanjiva Medical Spa",
+        "Highland Park Aesthetics",
+        "Lisse Aesthetics"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "MD Aesthetics",
+        "InjectCo MedSpa Dallas",
+        "Highland Park Aesthetics",
+        "Reflections Medical Spa",
         "Just Injected Medical Spa",
-        "Mara's Med Spa",
-        "Rejuve Med-Spa",
-        "Lily Medical Aesthetics & Wellness",
-        "Viva Day Spa + Med Spa"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
         "Sanjiva Medical Spa",
-        "Lily Medical Aesthetics & Wellness",
-        "Just Injected Medical Spa",
-        "Mara's Med Spa",
-        "Viva Day Spa + Med Spa"
+        "Privé Aesthetics"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Sanjiva Med Spa",
-        "Injectco",
-        "Rejuve Med Spa",
-        "AestheticSelect",
-        "Mara’s Med Spa"
+        "Viva Day Spa + Med Spa",
+        "The Science of Beauty",
+        "Just Injected",
+        "Dallas Center for Dermatology and Aesthetics"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Mara's Med Spa",
+      "name": "Highland Park Aesthetics",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "InjectCo MedSpa Dallas",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Just Injected Medical Spa",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Rejuve Med Spa",
+      "name": "MD Aesthetics",
       "engines": [
         "ChatGPT",
-        "Claude",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Sanjiva Medical Spa",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dallas Center for Dermatology and Aesthetics",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Just Injected",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Lisse Aesthetics",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "MANOR Aesthetics",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Modern Medical Spa",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Privé Aesthetics",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Reflections Medical Spa",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "The Science of Beauty",
+      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Viva Day Spa + Med Spa",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Lily Medical Aesthetics & Wellness",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Sanjiva Med Spa",
-      "engines": [
-        "ChatGPT",
         "Perplexity"
-      ]
-    },
-    {
-      "name": "AestheticSelect",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Injectco",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Sanjiva Medical Spa",
-      "engines": [
-        "Gemini"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 19
 }

@@ -3,45 +3,37 @@
   "city": "seattle-wa",
   "cityLabel": "Seattle, WA",
   "query": "Best independent auto repair shop in Seattle, WA for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Precision Motorworks",
-        "EuroCar Service",
-        "Finesse Auto",
-        "Scanwest Autosport",
-        "Car Tender"
+        "Stone's German Garage",
+        "Swedish Automotive",
+        "Motortechnik Inc",
+        "Foreign Car Workshop of West Seattle",
+        "Daisywagen Foreign Car Service",
+        "Arrows Automotive"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Precision Motorworks",
+        "Stone's German Garage",
+        "Foreign Car Workshop of West Seattle",
+        "Swedish Automotive",
         "EuroCar Service",
-        "Finesse Auto",
-        "Scanwest Autosport"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Precision Motorworks",
-        "EuroCar Service",
-        "Finesse Auto",
-        "Scanwest Autosport Seattle",
-        "Autowerkstatt German Auto Repair"
+        "Scanwest Autosport Seattle"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Precision Motorworks",
+        "Euro Auto Group",
         "EuroCar Service",
         "Scanwest Autosport",
-        "Pacific Rim Automotive",
-        "Swedish Automotive"
+        "Best Service & Repair"
       ]
     }
   ],
@@ -49,51 +41,69 @@
     {
       "name": "EuroCar Service",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Precision Motorworks",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Finesse Auto",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Scanwest Autosport",
-      "engines": [
-        "ChatGPT",
         "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Autowerkstatt German Auto Repair",
+      "name": "Foreign Car Workshop of West Seattle",
       "engines": [
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Car Tender",
+      "name": "Stone's German Garage",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Swedish Automotive",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Arrows Automotive",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Pacific Rim Automotive",
+      "name": "Best Service & Repair",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Daisywagen Foreign Car Service",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Euro Auto Group",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Motortechnik Inc",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Precision Motorworks",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Scanwest Autosport",
       "engines": [
         "Perplexity"
       ]
@@ -101,15 +111,9 @@
     {
       "name": "Scanwest Autosport Seattle",
       "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Swedish Automotive",
-      "engines": [
-        "Perplexity"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 16
 }

@@ -3,109 +3,93 @@
   "city": "las-vegas-nv",
   "cityLabel": "Las Vegas, NV",
   "query": "Best independent auto repair shop in Las Vegas, NV for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "German Motors",
         "Frank's European Service",
-        "BiTurbo Auto Repair",
-        "Desert Oasis European Auto Service",
-        "Euro Master Tek",
-        "European House for Imports"
+        "Desert Oasis European Auto Service & Repair",
+        "BiTurbo Auto Repair"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "BiTurbo Auto Repair",
-        "European Motor Cars (EMC)",
-        "Desert Oasis European Auto Service & Repair"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "BiTurbo Auto Repair",
-        "European Motor Cars",
+        "Frank's European Service",
         "Desert Oasis European Auto Service & Repair",
-        "Euro Master Tek",
-        "European House for Imports"
+        "German Motors"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "German Motors",
         "European Motor Cars",
-        "Desert Oasis European Auto Service & Repair",
+        "European House for Imports",
         "Frank’s European Service",
-        "German Motors"
+        "Paladin Automotive",
+        "BiTurbo Auto Repair",
+        "CARS"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "BiTurbo Auto Repair",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Desert Oasis European Auto Service & Repair",
-      "engines": [
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Euro Master Tek",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "European House for Imports",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "European Motor Cars",
-      "engines": [
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
       "name": "Frank's European Service",
       "engines": [
         "ChatGPT",
+        "Claude",
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Desert Oasis European Auto Service",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "European Motor Cars (EMC)",
-      "engines": [
-        "Claude"
       ]
     },
     {
       "name": "German Motors",
       "engines": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "BiTurbo Auto Repair",
+      "engines": [
+        "ChatGPT",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Desert Oasis European Auto Service & Repair",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "CARS",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "European House for Imports",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "European Motor Cars",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Paladin Automotive",
+      "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 14
 }

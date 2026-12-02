@@ -3,102 +3,103 @@
   "city": "orlando-fl",
   "cityLabel": "Orlando, FL",
   "query": "Who is the best roofing contractor in Orlando, FL for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Revildor",
-        "Thomas Roofing and Repair, Inc",
-        "One World Roofing",
-        "Rhyne Roofing",
-        "Central Florida Equity Builders"
+        "Schick Roofing",
+        "Advantage Roofing Inc",
+        "Peet Roofing",
+        "Icon Roofing Group",
+        "Empire Roofing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Thomas Roofing and Repair, Inc",
-        "One World Roofing",
-        "Revildor"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Thomas Roofing and Repair, Inc",
-        "Revildor",
-        "One World Roofing",
-        "Central Florida Equity Builders",
-        "Orlando Roof Co"
+        "Schick Roofing",
+        "Advantage Roofing Inc",
+        "Peet Roofing",
+        "Johnson Roofing Orlando"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Bynum Roofing",
-        "Revildor",
-        "APC Roofing"
+        "Schick Roofing",
+        "Thomas Roofing and Repair",
+        "Topline Roofing",
+        "JA Edwards of America",
+        "Storm Contracting"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Revildor",
+      "name": "Schick Roofing",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "One World Roofing",
+      "name": "Advantage Roofing Inc",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Thomas Roofing and Repair, Inc",
+      "name": "Peet Roofing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Central Florida Equity Builders",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "APC Roofing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Bynum Roofing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Orlando Roof Co",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Rhyne Roofing",
+      "name": "Empire Roofing",
       "engines": [
         "ChatGPT"
       ]
+    },
+    {
+      "name": "Icon Roofing Group",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "JA Edwards of America",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Johnson Roofing Orlando",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Storm Contracting",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Thomas Roofing and Repair",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Topline Roofing",
+      "engines": [
+        "Perplexity"
+      ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 14
 }

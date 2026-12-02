@@ -3,46 +3,38 @@
   "city": "seattle-wa",
   "cityLabel": "Seattle, WA",
   "query": "Best chiropractor in Seattle, WA for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Emerald City Spinal Care",
         "Fremont Spine + Wellness",
-        "Seattle Chiropractic Spine & Injury Center",
-        "Evergreen Chiropractic",
-        "Chiro One"
+        "Eastlake Chiropractic and Massage Center",
+        "Brodie I. Klenk, DC",
+        "Ideal Motion Spine and Sports Therapy"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Fremont Spine + Wellness",
-        "Seattle Chiropractic Spine & Injury Center",
-        "Chiro One - Belltown",
-        "Glacier Chiropractic - Ballard",
-        "Evergreen Chiropractic"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Seattle Chiropractic Spine & Injury Center",
-        "Chiro One",
-        "Fremont Spine + Wellness"
+        "Emerald City Spinal Care",
+        "Tangelo Health",
+        "Flourish Chiropractic Spa",
+        "Beacon Hill Chiropractic",
+        "Seattle Chiropractic Life Center",
+        "Back and Neck Pain Centers"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Seattle Chiropractic Spine & Injury Center",
-        "Evergreen Chiropractic",
+        "Ballard Chiropractic Clinic",
+        "Dr. Lawrence Clayman, DC",
         "Fremont Spine + Wellness",
-        "Body Smith Chiropractic",
-        "Seattle Chiropractic and Wellness Group",
-        "Chiro Seattle",
-        "Capitol Hill Chiropractic",
-        "Green Lake Chiropractor / Tangelo Health"
+        "Seattle Chiropractic Spine & Injury Center",
+        "Flourish Chiropractic Spa"
       ]
     }
   ],
@@ -52,76 +44,83 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Emerald City Spinal Care",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Flourish Chiropractic Spa",
+      "engines": [
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Back and Neck Pain Centers",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Ballard Chiropractic Clinic",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Beacon Hill Chiropractic",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Brodie I. Klenk, DC",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Dr. Lawrence Clayman, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Eastlake Chiropractic and Massage Center",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Ideal Motion Spine and Sports Therapy",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Seattle Chiropractic Life Center",
+      "engines": [
+        "Claude"
       ]
     },
     {
       "name": "Seattle Chiropractic Spine & Injury Center",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Evergreen Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Chiro One",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Body Smith Chiropractic",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Capitol Hill Chiropractic",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Chiro One - Belltown",
+      "name": "Tangelo Health",
       "engines": [
         "Claude"
-      ]
-    },
-    {
-      "name": "Chiro Seattle",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Glacier Chiropractic - Ballard",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Green Lake Chiropractor / Tangelo Health",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Seattle Chiropractic and Wellness Group",
-      "engines": [
-        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 17
 }

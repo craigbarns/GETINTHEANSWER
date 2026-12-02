@@ -3,63 +3,44 @@
   "city": "phoenix-az",
   "cityLabel": "Phoenix, AZ",
   "query": "Who is the most reliable emergency plumber in Phoenix, AZ for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Benjamin Franklin Plumbing",
         "Goettl",
+        "Simon's Plumbing",
         "Lawson Family Plumbing",
-        "Parker & Sons"
+        "Benjamin Franklin Plumbing",
+        "Rooter Hero Plumbing of Phoenix"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Benjamin Franklin Plumbing",
-        "George Brazil Plumbing & Electrical",
-        "Lawson Family Plumbing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Benjamin Franklin Plumbing® of Phoenix",
         "Goettl",
-        "Parker & Sons"
+        "Simon's Plumbing",
+        "Lawson Family Plumbing",
+        "ASAP Plumbing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Roto-Rooter Plumbing & Water Cleanup",
         "Parker & Sons",
-        "Mr. Rooter Plumbing of Phoenix"
+        "Target Plumbing",
+        "Reliant Plumbing & Rooter",
+        "Mr. Rooter Plumbing",
+        "Roto-Rooter"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Parker & Sons",
-      "engines": [
-        "ChatGPT",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Benjamin Franklin Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
       "name": "Goettl",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
@@ -70,29 +51,60 @@
       ]
     },
     {
-      "name": "Benjamin Franklin Plumbing® of Phoenix",
+      "name": "Simon's Plumbing",
       "engines": [
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "George Brazil Plumbing & Electrical",
+      "name": "ASAP Plumbing",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Mr. Rooter Plumbing of Phoenix",
+      "name": "Benjamin Franklin Plumbing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Mr. Rooter Plumbing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "name": "Parker & Sons",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Reliant Plumbing & Rooter",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Rooter Hero Plumbing of Phoenix",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Roto-Rooter",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Target Plumbing",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 13
+  "totalNamed": 14
 }

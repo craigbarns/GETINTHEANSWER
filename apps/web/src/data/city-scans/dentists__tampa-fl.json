@@ -3,130 +3,127 @@
   "city": "tampa-fl",
   "cityLabel": "Tampa, FL",
   "query": "Best cosmetic dentist for porcelain veneers in Tampa, FL",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Dr. Eric Arias, DDS",
-        "Dr. Christine Grant",
-        "Upshaw Dental Studio",
-        "Dr. Larry Saylor",
-        "North Pointe Dental"
+        "Adel Dentistry",
+        "Tomlinson Dental",
+        "Advanced Dental Associates of Tampa Palms",
+        "Dr. Richard Kernagis DMD",
+        "Dr. Charles Martin"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Dr. Eric Arias, DDS",
-        "Dr. Christine Grant, DMD",
-        "Upshaw Dental Studio",
-        "Dr. Larry Saylor",
-        "North Pointe Dental"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dr. Eric Arias (Eric Arias, DDS)",
-        "Dr. Christine Grant (The Hyde Park Center for Aesthetic Dentistry)",
-        "Dr. Rebecca Benedict (Historic Hyde Park Dentistry)",
-        "Dr. Larry Saylor"
+        "Dr. Neeraja Jasthi, DMD",
+        "Tampa Bay Smile Makers",
+        "Weninger Dentistry, PLLC",
+        "LAF Dental Studio",
+        "Eric Arias, DDS - AACD Accredited",
+        "Adel Dentistry",
+        "Dr. Charles Martin, DDS"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Tampa Smile Clinic",
-        "Historic Hyde Park Dentistry",
-        "Bauer Dentistry",
+        "Eric Arias, DDS",
+        "Optum Dental Arts",
+        "Adel Dentistry",
         "Wang and Cortes Dental",
-        "Tampa Dental Wellness"
+        "Designing Smiles",
+        "Carrollwood Smiles"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Dr. Larry Saylor",
+      "name": "Adel Dentistry",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Dr. Eric Arias, DDS",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "North Pointe Dental",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Upshaw Dental Studio",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Bauer Dentistry",
-      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Dr. Christine Grant",
+      "name": "Advanced Dental Associates of Tampa Palms",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Dr. Christine Grant (The Hyde Park Center for Aesthetic Dentistry)",
+      "name": "Carrollwood Smiles",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Dr. Christine Grant, DMD",
+      "name": "Designing Smiles",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Charles Martin",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Dr. Charles Martin, DDS",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Dr. Eric Arias (Eric Arias, DDS)",
+      "name": "Dr. Neeraja Jasthi, DMD",
       "engines": [
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Dr. Rebecca Benedict (Historic Hyde Park Dentistry)",
+      "name": "Dr. Richard Kernagis DMD",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Historic Hyde Park Dentistry",
+      "name": "Eric Arias, DDS",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Tampa Dental Wellness",
+      "name": "Eric Arias, DDS - AACD Accredited",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "LAF Dental Studio",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Optum Dental Arts",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Tampa Smile Clinic",
+      "name": "Tampa Bay Smile Makers",
       "engines": [
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Tomlinson Dental",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
@@ -134,7 +131,13 @@
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Weninger Dentistry, PLLC",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 18
 }

@@ -3,96 +3,101 @@
   "city": "chicago-il",
   "cityLabel": "Chicago, IL",
   "query": "Best pest control company in Chicago, IL for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "A-1 Pest Master Exterminating Company Inc",
         "Terminix",
-        "Moxie Pest Control",
-        "Orkin",
-        "A1 Pest Master",
-        "Chicago Termite"
+        "Crow Pest Control Inc",
+        "Smithereen Pest Management Services",
+        "Rose Pest Solutions",
+        "Hawx Pest Control"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "A1 Pest Master",
-        "Terminix",
-        "Orkin",
-        "Moxie Pest Control"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "A1 Pest Master",
-        "Terminix",
-        "Orkin",
-        "Moxie Pest Control",
-        "Chicago Termite"
+        "Pointe Pest Control",
+        "ABC Humane Wildlife Control & Landmark Pest Mgt",
+        "Guardian Pest Control",
+        "Terminix"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Orkin",
         "Terminix",
-        "Chicago Termite",
-        "Eco Tech Pest Control"
+        "Orkin",
+        "Rose Pest Solutions"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Orkin",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
       "name": "Terminix",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "A1 Pest Master",
+      "name": "Rose Pest Solutions",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Chicago Termite",
-      "engines": [
-        "ChatGPT",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Moxie Pest Control",
+      "name": "A-1 Pest Master Exterminating Company Inc",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Eco Tech Pest Control",
+      "name": "ABC Humane Wildlife Control & Landmark Pest Mgt",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Crow Pest Control Inc",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Guardian Pest Control",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Hawx Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Orkin",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Pointe Pest Control",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Smithereen Pest Management Services",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 13
 }

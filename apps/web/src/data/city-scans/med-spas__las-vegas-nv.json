@@ -3,89 +3,77 @@
   "city": "las-vegas-nv",
   "cityLabel": "Las Vegas, NV",
   "query": "Best med spa in Las Vegas, NV for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Estevez Aesthetics",
-        "White Coat Aesthetics",
-        "Dr. K Beauty",
-        "Center for Aesthetic Medicine",
-        "Boca Med Spa"
+        "Advanced Aesthetics",
+        "LuxeFactor Aesthetics",
+        "Beauty Goals LV",
+        "Medspa LV",
+        "Beautiful Med Spa",
+        "The Look Med Spa"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Medspa LV",
+        "LuxeFactor Aesthetics",
+        "Boca Med Spa & Wellness",
+        "Divine Aesthetics Med Spa",
+        "Musa Med Spa",
         "The Look Med Spa",
-        "Center for Aesthetic Medicine",
-        "Estevez Aesthetics",
-        "White Coat Aesthetics"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
         "Advanced Aesthetics",
-        "Estevez Aesthetics",
-        "Beauty Goals LV",
-        "Boca Med Spa",
-        "Dr. K Beauty"
+        "Center for Aesthetic Medicine and Human Performance"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "Advanced Aesthetics",
+        "The Look Med Spa",
         "Beauty Factory Medspa",
-        "LuxeFactor Aesthetics",
-        "Medspa LV",
-        "Flawless MedSpa",
         "Chic la Vie Med Spa"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Estevez Aesthetics",
+      "name": "Advanced Aesthetics",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Boca Med Spa",
+      "name": "The Look Med Spa",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude",
+        "Perplexity"
       ]
     },
     {
-      "name": "Center for Aesthetic Medicine",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Dr. K Beauty",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "White Coat Aesthetics",
+      "name": "LuxeFactor Aesthetics",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Advanced Aesthetics",
+      "name": "Medspa LV",
       "engines": [
-        "Gemini"
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Beautiful Med Spa",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
@@ -97,7 +85,19 @@
     {
       "name": "Beauty Goals LV",
       "engines": [
-        "Gemini"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Boca Med Spa & Wellness",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Center for Aesthetic Medicine and Human Performance",
+      "engines": [
+        "Claude"
       ]
     },
     {
@@ -107,29 +107,17 @@
       ]
     },
     {
-      "name": "Flawless MedSpa",
+      "name": "Divine Aesthetics Med Spa",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "LuxeFactor Aesthetics",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Medspa LV",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "The Look Med Spa",
+      "name": "Musa Med Spa",
       "engines": [
         "Claude"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 18
 }

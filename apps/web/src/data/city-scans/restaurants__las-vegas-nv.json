@@ -3,124 +3,104 @@
   "city": "las-vegas-nv",
   "cityLabel": "Las Vegas, NV",
   "query": "Best romantic Italian restaurant with outdoor seating in Las Vegas, NV",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Ai Pazzi",
-        "Locale Italian Kitchen + Craft Cocktails",
-        "LAVO Italian Restaurant",
-        "Brio Italian Grille"
+        "Canaletto",
+        "Scarpetta",
+        "Lago by Julian Serrano"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "ai PAZZI",
-        "Locale Italian Kitchen + Craft Cocktails",
-        "Maggiano's"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Ai Pazzi",
-        "Locale Italian Kitchen + Craft Cocktails",
-        "Basilico Ristorante Italiano",
-        "Maggiano's - Las Vegas",
-        "Brio Italian Grille - Las Vegas - Town Square"
+        "Canaletto at The Venetian",
+        "Scarpetta at The Cosmopolitan",
+        "LAVO Italian Restaurant at The Palazzo"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "LAVO Italian Restaurant",
+        "Ferraro’s Ristorante",
         "Canaletto",
-        "Nora’s Cuisine",
-        "Casa Di Amore",
-        "Carmella Italian Restaurant and Lounge"
+        "LAVO Italian Restaurant",
+        "Brezza",
+        "Lago",
+        "Casa di Amore"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Ai Pazzi",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Locale Italian Kitchen + Craft Cocktails",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "LAVO Italian Restaurant",
-      "engines": [
-        "ChatGPT",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Basilico Ristorante Italiano",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Brio Italian Grille",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Brio Italian Grille - Las Vegas - Town Square",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
       "name": "Canaletto",
       "engines": [
+        "ChatGPT",
         "Perplexity"
       ]
     },
     {
-      "name": "Carmella Italian Restaurant and Lounge",
+      "name": "Brezza",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Casa Di Amore",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Maggiano's",
+      "name": "Canaletto at The Venetian",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Maggiano's - Las Vegas",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Nora’s Cuisine",
+      "name": "Casa di Amore",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Ferraro’s Ristorante",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "LAVO Italian Restaurant",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "LAVO Italian Restaurant at The Palazzo",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Lago",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Lago by Julian Serrano",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Scarpetta",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Scarpetta at The Cosmopolitan",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 12
 }

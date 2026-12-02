@@ -3,91 +3,107 @@
   "city": "scottsdale-az",
   "cityLabel": "Scottsdale, AZ",
   "query": "Who is the best roofing contractor in Scottsdale, AZ for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Lyons Roofing",
-        "XRP Roofing",
-        "Zona Roofing",
-        "All Storm Roofing"
+        "Apex Roofing Systems",
+        "Noble Contracting Group",
+        "Circle G Roofing",
+        "Hailco Roofing",
+        "Kore Roofing",
+        "Power Peak Roofing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "HailCo Roofing",
-        "XRP Roofing",
-        "Lyons Roofing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "XRP Roofing",
-        "All Storm Roofing",
-        "Zona Roofing"
+        "Power Peak Roofing",
+        "Apex Roofing Systems",
+        "Scottsdale Roofing and Gutters",
+        "Circle G Roofing",
+        "DRR (Disaster Recovery Restoration)",
+        "Infinity Roofing & Siding"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Canyon State Roofing & Consulting",
+        "Arizona Roofers",
+        "Roof Pros",
         "Phoenix Roofing & Repair",
-        "Behmer Roofing",
-        "Triumph Roofing",
-        "Hailco Roofing"
+        "Circle G Roofing",
+        "All Storm Roofing",
+        "Right Way Roofing",
+        "Power Peak Roofing"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "XRP Roofing",
+      "name": "Circle G Roofing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "All Storm Roofing",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "HailCo Roofing",
-      "engines": [
         "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Lyons Roofing",
+      "name": "Power Peak Roofing",
+      "engines": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Apex Roofing Systems",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Zona Roofing",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Behmer Roofing",
+      "name": "All Storm Roofing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Canyon State Roofing & Consulting",
+      "name": "Arizona Roofers",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "DRR (Disaster Recovery Restoration)",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Hailco Roofing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Infinity Roofing & Siding",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Kore Roofing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Noble Contracting Group",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
@@ -97,11 +113,23 @@
       ]
     },
     {
-      "name": "Triumph Roofing",
+      "name": "Right Way Roofing",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Roof Pros",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Scottsdale Roofing and Gutters",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 15
+  "totalNamed": 19
 }

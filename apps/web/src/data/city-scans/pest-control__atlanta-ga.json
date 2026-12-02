@@ -3,75 +3,70 @@
   "city": "atlanta-ga",
   "cityLabel": "Atlanta, GA",
   "query": "Best pest control company in Atlanta, GA for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Brooks Pest Solutions",
-        "Smart Solutions Pest Control",
-        "Massey Services",
-        "Monitor Pest Control",
-        "Great American Pest Solutions"
+        "Forsyth Exterminating",
+        "Coyne Pest Control LLC",
+        "Alexander Termite & Pest Control",
+        "Healthy Home Termite & Pest Control, Inc",
+        "Breda Pest Management",
+        "Aggressive Pest Management"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Massey Services",
+        "EcoShield Pest Solutions",
+        "Forsyth Exterminating",
+        "Coyne Pest Control LLC",
+        "Last Call Pest Services",
         "Orkin",
-        "Brooks Pest Solutions",
-        "Smart Solutions Pest Control",
-        "Moxie Pest Control"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Monitor Pest Control",
-        "Massey Services",
-        "Smart Solutions Pest Control"
+        "Arrow Exterminators",
+        "Bigham Pest Services"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "North Fulton Pest Solutions",
-        "Orkin",
         "Terminix",
-        "Breda Pest Management"
+        "Orkin",
+        "Breda Pest Management",
+        "North Fulton Pest Solutions",
+        "RIDD Pest Control",
+        "EcoShield Pest Solutions"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Massey Services",
+      "name": "Breda Pest Management",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Smart Solutions Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Brooks Pest Solutions",
+      "name": "Coyne Pest Control LLC",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Monitor Pest Control",
+      "name": "EcoShield Pest Solutions",
+      "engines": [
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Forsyth Exterminating",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
@@ -82,19 +77,37 @@
       ]
     },
     {
-      "name": "Breda Pest Management",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Great American Pest Solutions",
+      "name": "Aggressive Pest Management",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Moxie Pest Control",
+      "name": "Alexander Termite & Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Arrow Exterminators",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Bigham Pest Services",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Healthy Home Termite & Pest Control, Inc",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Last Call Pest Services",
       "engines": [
         "Claude"
       ]
@@ -106,11 +119,17 @@
       ]
     },
     {
+      "name": "RIDD Pest Control",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
       "name": "Terminix",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 19
 }

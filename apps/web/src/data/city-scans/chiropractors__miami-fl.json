@@ -3,100 +3,101 @@
   "city": "miami-fl",
   "cityLabel": "Miami, FL",
   "query": "Best chiropractor in Miami, FL for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Loucil Chiropractic",
-        "Coral Way Disc Center",
-        "Aventura Wellness & Rehab Center",
-        "Dynamic Chiropractic Center",
-        "Disc Relief Center of Kendall"
+        "Miami Chiropractic & Wellness",
+        "Dr. Courtney E. Dixon, Chiropractor",
+        "Back 2 Being",
+        "Chirofit Miami",
+        "Well Adjusted Chiropractic Miami"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Loucil Chiropractic",
-        "Coral Way Disc Center",
-        "Aventura Wellness & Rehab Center",
-        "Disc Relief Center of Kendall"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Loucil Chiropractic",
-        "Coral Way Disc Center",
-        "Aventura Wellness & Rehab Center"
+        "Well Adjusted Chiropractic Miami",
+        "Coconut Grove Chiropractic",
+        "Miami Chiropractic & Wellness",
+        "Chirofit Miami"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Shin Wellness",
-        "Cafe of Life Chiropractic",
-        "Trujillo Chiropractic Center"
+        "Miami Spine Clinic",
+        "Dr. Maan Dhanjal",
+        "Dr. Sandra Gomez",
+        "Dr. Guillermo Bello"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Aventura Wellness & Rehab Center",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Coral Way Disc Center",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Loucil Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Disc Relief Center of Kendall",
+      "name": "Chirofit Miami",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Cafe of Life Chiropractic",
+      "name": "Miami Chiropractic & Wellness",
       "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Dynamic Chiropractic Center",
+      "name": "Well Adjusted Chiropractic Miami",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Back 2 Being",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Shin Wellness",
+      "name": "Coconut Grove Chiropractic",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dr. Courtney E. Dixon, Chiropractor",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Dr. Guillermo Bello",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Trujillo Chiropractic Center",
+      "name": "Dr. Maan Dhanjal",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Sandra Gomez",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Miami Spine Clinic",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 15
+  "totalNamed": 13
 }

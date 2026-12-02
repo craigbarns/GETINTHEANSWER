@@ -3,156 +3,104 @@
   "city": "orlando-fl",
   "cityLabel": "Orlando, FL",
   "query": "Who is the best real estate agent to sell a luxury home in Orlando, FL?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Linda O'Grady at Premier Sotheby's International Realty",
+        "Kyle Madorin, Upwell Realty",
+        "Anne-Marie Wurzel",
         "Eileen Winfrey",
-        "Jules Soapes at Compass",
-        "Ken Pozek at REAL BROKER, LLC",
-        "Rob Stack at SERHANT"
+        "Sean & Barb, Premier Sotheby's",
+        "Christensen Team"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Premier Sotheby's International Realty",
-        "Eileen Sells Orlando",
-        "The Orlando Luxury Homes Team at Compass",
-        "REAL BROKER, LLC",
-        "SERHANT"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Eileen Winfrey (Eileen Sells Orlando)",
-        "Linda O'Grady (Premier Sotheby's International Realty)",
-        "Jules Soapes (Compass - Orlando Luxury Homes Team)",
-        "Ken Pozek (REAL BROKER, LLC)",
-        "Rob Stack (SERHANT.)"
+        "Berkshire Hathaway HomeServices Results Realty",
+        "The Purdie Group"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Chris Creegan (Creegan Group)",
-        "Jennifer Wemert",
-        "Matt Davies"
+        "Ken Pozek / the Pozek Group",
+        "Crystal Adams",
+        "Carol Medeiros",
+        "Tiffany Pantozzi",
+        "Eileen Winfrey"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Chris Creegan (Creegan Group)",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Eileen Sells Orlando",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
       "name": "Eileen Winfrey",
       "engines": [
+        "ChatGPT",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Anne-Marie Wurzel",
+      "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Eileen Winfrey (Eileen Sells Orlando)",
+      "name": "Berkshire Hathaway HomeServices Results Realty",
       "engines": [
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Jennifer Wemert",
+      "name": "Carol Medeiros",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Jules Soapes (Compass - Orlando Luxury Homes Team)",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Jules Soapes at Compass",
+      "name": "Christensen Team",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Ken Pozek (REAL BROKER, LLC)",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Ken Pozek at REAL BROKER, LLC",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Linda O'Grady (Premier Sotheby's International Realty)",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Linda O'Grady at Premier Sotheby's International Realty",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Matt Davies",
+      "name": "Crystal Adams",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Premier Sotheby's International Realty",
+      "name": "Ken Pozek / the Pozek Group",
       "engines": [
-        "Claude"
+        "Perplexity"
       ]
     },
     {
-      "name": "REAL BROKER, LLC",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Rob Stack (SERHANT.)",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Rob Stack at SERHANT",
+      "name": "Kyle Madorin, Upwell Realty",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "SERHANT",
+      "name": "Sean & Barb, Premier Sotheby's",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "The Purdie Group",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "The Orlando Luxury Homes Team at Compass",
+      "name": "Tiffany Pantozzi",
       "engines": [
-        "Claude"
+        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 12
 }

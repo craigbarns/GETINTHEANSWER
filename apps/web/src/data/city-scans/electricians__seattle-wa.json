@@ -3,118 +3,94 @@
   "city": "seattle-wa",
   "cityLabel": "Seattle, WA",
   "query": "Who is the best licensed electrician in Seattle, WA for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Pokorski Electric",
-        "Konsker Electric",
-        "Outstanding Electric",
-        "Larry's Electric",
-        "Fischer Electric"
+        "As You Wish Electric, Plumbing, Heating & Air",
+        "Mr. Electric of Greater Seattle",
+        "Seattle Electricians Today",
+        "Galaxy Electric"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Pokorski Electric",
-        "Konsker Electric",
-        "Outstanding Electric",
-        "Larry's Electric",
-        "Fischer Electric"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Pokorski Electric",
-        "Konsker Electric",
-        "Outstanding Electric",
-        "Fischer Electric",
-        "Live Wire Electric"
+        "As You Wish Electric, Plumbing, Heating & Air",
+        "Galaxy Electric",
+        "In-House Electric",
+        "Bolt Electric LLC"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "As You Wish Electric",
         "In-House Electric",
-        "Compliance Electric LLC",
-        "LT Electric"
+        "Custom Electrical Services",
+        "Beacon Plumbing",
+        "JCS Electrical"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Fischer Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Konsker Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Outstanding Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Pokorski Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Larry's Electric",
+      "name": "As You Wish Electric, Plumbing, Heating & Air",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "As You Wish Electric",
+      "name": "Galaxy Electric",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Compliance Electric LLC",
-      "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "In-House Electric",
       "engines": [
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "LT Electric",
+      "name": "Beacon Plumbing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Live Wire Electric",
+      "name": "Bolt Electric LLC",
       "engines": [
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Custom Electrical Services",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "JCS Electrical",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Mr. Electric of Greater Seattle",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Seattle Electricians Today",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 12
 }

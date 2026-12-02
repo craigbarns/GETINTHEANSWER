@@ -3,125 +3,102 @@
   "city": "los-angeles-ca",
   "cityLabel": "Los Angeles, CA",
   "query": "Who is the best roofing contractor in Los Angeles, CA for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Guardian Roofs",
-        "True Price Roofing",
-        "Samuel Roofing",
-        "Immaculate Roofing Inc",
-        "Ark Roofing & Construction"
+        "Evo Roof Repair Los Angeles",
+        "Benefit Roofing",
+        "Dryforce Water Damage & Roofing Los Angeles",
+        "Quick Fix Roof & Gutter",
+        "Power Roofing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Samuel Roofing",
+        "LA Roof Toppers",
         "True Price Roofing",
-        "Ark Roofing & Construction",
-        "Guardian Roofs",
-        "Immaculate Roofing Inc"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Samuel Roofing",
-        "True Price Roofing of Los Angeles",
-        "Immaculate Roofing Inc",
-        "Best LA Roofing",
-        "Ark Roofing & Construction"
+        "True Guard Roofing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "LionRidge Roofing & Roof Repair",
-        "J & J Roofing",
-        "Guardian Roofs",
-        "Overhead Roofing",
-        "Best Rate Roofing"
+        "Clear View Roofing & Construction",
+        "California First Roofing",
+        "The Best West Roofing"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Ark Roofing & Construction",
+      "name": "Benefit Roofing",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Guardian Roofs",
+      "name": "California First Roofing",
       "engines": [
-        "ChatGPT",
-        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Immaculate Roofing Inc",
+      "name": "Clear View Roofing & Construction",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Samuel Roofing",
+      "name": "Dryforce Water Damage & Roofing Los Angeles",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Evo Roof Repair Los Angeles",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "LA Roof Toppers",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Power Roofing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Quick Fix Roof & Gutter",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "The Best West Roofing",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "True Guard Roofing",
+      "engines": [
+        "Claude"
       ]
     },
     {
       "name": "True Price Roofing",
       "engines": [
-        "ChatGPT",
         "Claude"
-      ]
-    },
-    {
-      "name": "Best LA Roofing",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Best Rate Roofing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "J & J Roofing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "LionRidge Roofing & Roof Repair",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Overhead Roofing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "True Price Roofing of Los Angeles",
-      "engines": [
-        "Gemini"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 11
 }

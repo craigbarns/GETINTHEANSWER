@@ -3,97 +3,102 @@
   "city": "denver-co",
   "cityLabel": "Denver, CO",
   "query": "Best romantic Italian restaurant with outdoor seating in Denver, CO",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Venice Ristorante & Wine Bar",
-        "Cattivella",
-        "Tavernetta",
-        "Bruno's Italian Bistro",
-        "DiCicco's"
+        "North Italia",
+        "Acova",
+        "Barolo Grill",
+        "Postino LoHi",
+        "Quality Italian"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Osteria Marco",
-        "Cattivella"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Cattivella",
-        "Osteria Marco",
-        "Bruno's Italian Bistro",
-        "Venice Ristorante",
-        "Tavernetta"
+        "Barolo Grill",
+        "Postino LoHi",
+        "Quality Italian- Denver",
+        "North Italia",
+        "La Vietta",
+        "Acova"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Tavernetta",
-        "Odyssey Italian Restaurant",
-        "Quality Italian",
-        "Venice Ristorante"
+        "Venice Ristorante & Wine Bar",
+        "Quality Italian – Denver",
+        "Gattara",
+        "Cattivella"
       ]
     }
   ],
   "businesses": [
     {
+      "name": "Acova",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Barolo Grill",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "North Italia",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Postino LoHi",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Quality Italian- Denver",
+      "engines": [
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
       "name": "Cattivella",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Tavernetta",
-      "engines": [
-        "ChatGPT",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Bruno's Italian Bistro",
+      "name": "Gattara",
       "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Osteria Marco",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Venice Ristorante",
-      "engines": [
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "DiCicco's",
+      "name": "La Vietta",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Quality Italian",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Odyssey Italian Restaurant",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Quality Italian",
+      "name": "Tavernetta",
       "engines": [
         "Perplexity"
       ]
@@ -101,7 +106,7 @@
     {
       "name": "Venice Ristorante & Wine Bar",
       "engines": [
-        "ChatGPT"
+        "Perplexity"
       ]
     }
   ],

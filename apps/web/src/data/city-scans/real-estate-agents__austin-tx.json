@@ -3,44 +3,32 @@
   "city": "austin-tx",
   "cityLabel": "Austin, TX",
   "query": "Who is the best real estate agent to sell a luxury home in Austin, TX?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Gary & Michelle Dolch - Austin Luxury Group at Compass",
         "Kumara Wilcoxon",
-        "Lisa Copeland",
-        "Eric Moreland",
-        "Leah Petri",
-        "Keith Trigaci"
+        "Wendi Slaton Anderson - ROOTS Residential Group at Compass"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Austin Luxury Group - Gary & Michelle Dolch",
         "Kumara Wilcoxon",
-        "Lisa Copeland",
-        "Eric Moreland",
+        "Beth Carter",
+        "Anna Morrison Lee",
         "Leah Petri"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Kumara Wilcoxon",
-        "Lisa Copeland",
-        "Eric Moreland",
-        "Leah Petri",
-        "Keith Trigaci"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Kumara Wilcoxon",
-        "The Keenan Group",
-        "Johnny Ronca",
-        "Kathryn Scarborough"
+        "Kathryn Scarborough",
+        "Keenan Group"
       ]
     }
   ],
@@ -50,45 +38,31 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Eric Moreland",
+      "name": "Anna Morrison Lee",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Leah Petri",
+      "name": "Austin Luxury Group - Gary & Michelle Dolch",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Lisa Copeland",
+      "name": "Beth Carter",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Keith Trigaci",
+      "name": "Gary & Michelle Dolch - Austin Luxury Group at Compass",
       "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Johnny Ronca",
-      "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
@@ -98,11 +72,23 @@
       ]
     },
     {
-      "name": "The Keenan Group",
+      "name": "Keenan Group",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Leah Petri",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Wendi Slaton Anderson - ROOTS Residential Group at Compass",
+      "engines": [
+        "ChatGPT"
+      ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 11
 }

@@ -3,47 +3,36 @@
   "city": "san-diego-ca",
   "cityLabel": "San Diego, CA",
   "query": "Top personal injury lawyer in San Diego, CA with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Mission Personal Injury Lawyers",
+        "McClellan Law Firm",
+        "Hulburt Law Firm",
         "Singleton Schreiber",
-        "McClellan Law",
-        "Gomez Trial Attorneys",
-        "Hulburt Law",
-        "Mission Personal Injury Lawyers"
+        "Gomez Trial Attorneys"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Singleton Schreiber",
-        "The Gomez Firm",
+        "Hulburt Law Firm",
+        "Mission Personal Injury Lawyers",
         "McClellan Law",
-        "Hulburt Law",
-        "Mission Legal Center"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Singleton Schreiber",
-        "McClellan Law",
-        "Gomez Trial Attorneys",
-        "The Hulburt Law Firm",
-        "Mission Personal Injury Lawyers"
+        "Gomez Trial Attorneys"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "HHJ Trial Attorneys",
-        "The McClellan Law Firm",
-        "Gomez Trial Attorneys",
-        "Pines Salomon Personal Injury Lawyers",
-        "Mission Personal Injury Lawyers",
-        "Jurewitz Law Group"
+        "John H. Gomez of Gomez Trial Attorneys",
+        "David S. Casey Jr",
+        "Ross A. Jurewitz",
+        "Cynthia Chihak",
+        "Steven M. Sweat"
       ]
     }
   ],
@@ -52,83 +41,72 @@
       "name": "Gomez Trial Attorneys",
       "engines": [
         "ChatGPT",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "McClellan Law",
+      "name": "Hulburt Law Firm",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Mission Personal Injury Lawyers",
       "engines": [
         "ChatGPT",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
       "name": "Singleton Schreiber",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Hulburt Law",
-      "engines": [
-        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "HHJ Trial Attorneys",
+      "name": "Cynthia Chihak",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Jurewitz Law Group",
+      "name": "David S. Casey Jr",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Mission Legal Center",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Pines Salomon Personal Injury Lawyers",
+      "name": "John H. Gomez of Gomez Trial Attorneys",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "The Gomez Firm",
+      "name": "McClellan Law",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "The Hulburt Law Firm",
+      "name": "McClellan Law Firm",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "The McClellan Law Firm",
+      "name": "Ross A. Jurewitz",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Steven M. Sweat",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 15
 }

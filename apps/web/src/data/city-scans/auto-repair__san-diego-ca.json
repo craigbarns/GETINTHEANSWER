@@ -3,35 +3,29 @@
   "city": "san-diego-ca",
   "cityLabel": "San Diego, CA",
   "query": "Best independent auto repair shop in San Diego, CA for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Independent Motorcars",
+        "Driven SD Independent BMW Service",
+        "Select German Car Service",
+        "Meister Werks",
+        "Wolf's Foreign Car Services Inc",
+        "B and B Autohaus",
+        "Minsky Mercedes & BMW",
         "German Autoworks",
-        "August European",
-        "Dieter’s Motorsports",
-        "Minsky Mercedes & BMW"
+        "Dieter’s Motorsports"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Independent Motorcars",
-        "August European",
+        "B and B Autohaus",
+        "Select German Car Service",
+        "Driven SD Independent BMW Service",
+        "Dieter's Porsche & BMW Service",
         "German Autoworks",
-        "Dieter's",
-        "Minsky Mercedes & BMW"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Independent Motorcars",
-        "German Autoworks",
-        "August European",
-        "Dieter's Motorsports",
         "Minsky Mercedes & BMW"
       ]
     },
@@ -40,78 +34,97 @@
       "businesses": [
         "Independent Motorcars",
         "August European",
-        "Baron’s Foreign Car Service",
-        "European Autocare",
-        "Minsky Mercedes And BMW"
+        "Dieter’s",
+        "Minsky Mercedes & BMW",
+        "European Coach Inc"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "August European",
+      "name": "Minsky Mercedes & BMW",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Independent Motorcars",
+      "name": "B and B Autohaus",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Driven SD Independent BMW Service",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "German Autoworks",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Minsky Mercedes & BMW",
+      "name": "Select German Car Service",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Dieter’s Motorsports",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Baron’s Foreign Car Service",
+      "name": "August European",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Dieter's",
+      "name": "Dieter's Porsche & BMW Service",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "European Autocare",
+      "name": "Dieter’s",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Minsky Mercedes And BMW",
+      "name": "Dieter’s Motorsports",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "European Coach Inc",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Independent Motorcars",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Meister Werks",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Wolf's Foreign Car Services Inc",
+      "engines": [
+        "ChatGPT"
+      ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 19
 }

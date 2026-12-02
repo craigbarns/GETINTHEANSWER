@@ -3,113 +3,64 @@
   "city": "portland-or",
   "cityLabel": "Portland, OR",
   "query": "Top personal injury lawyer in Portland, OR with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Kaplan Law, LLC",
-        "Tim Jones PC",
         "Paulson Coletti",
-        "Mandekor Law Firm"
+        "Eder Sturm"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Matthew D. Kaplan",
         "Paulson Coletti Trial Attorneys",
-        "Tim Jones PC",
-        "Mandekor Law Firm"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dr. Aaron DeShaw, Esq. P.C",
-        "Paulson Coletti Trial Attorneys PC",
-        "Kaplan Law",
-        "Tim Jones PC",
-        "Gregory Zeuthen Law Office"
+        "Kaplan Law, LLC",
+        "Eder Sturm"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Dr. Aaron DeShaw / DeShaw Law",
-        "Johnston Law Firm",
-        "Matthew D. Kaplan / Kaplan Law",
-        "Rosenbaum Law Group",
-        "Law Offices of Jon Friedman"
+        "Paulson Coletti Trial Attorneys",
+        "John Coletti",
+        "Tom D’Amore",
+        "Greg Kafoury"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Tim Jones PC",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Mandekor Law Firm",
+      "name": "Eder Sturm",
       "engines": [
         "ChatGPT",
         "Claude"
-      ]
-    },
-    {
-      "name": "Dr. Aaron DeShaw / DeShaw Law",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dr. Aaron DeShaw, Esq. P.C",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Gregory Zeuthen Law Office",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Johnston Law Firm",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Kaplan Law",
-      "engines": [
-        "Gemini"
       ]
     },
     {
       "name": "Kaplan Law, LLC",
       "engines": [
-        "ChatGPT"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Law Offices of Jon Friedman",
+      "name": "Paulson Coletti Trial Attorneys",
+      "engines": [
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Greg Kafoury",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Matthew D. Kaplan",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Matthew D. Kaplan / Kaplan Law",
+      "name": "John Coletti",
       "engines": [
         "Perplexity"
       ]
@@ -121,23 +72,11 @@
       ]
     },
     {
-      "name": "Paulson Coletti Trial Attorneys",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Paulson Coletti Trial Attorneys PC",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Rosenbaum Law Group",
+      "name": "Tom D’Amore",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 10
 }

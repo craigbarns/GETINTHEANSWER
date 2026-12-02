@@ -3,120 +3,121 @@
   "city": "atlanta-ga",
   "cityLabel": "Atlanta, GA",
   "query": "Who is the best roofing contractor in Atlanta, GA for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Dr. Roof",
-        "Mosaic Roofing",
-        "Peachtree Roofing and Exteriors",
-        "Atlanta Premier Roofing",
-        "Rosie's Roofing and Restoration"
+        "Outdoor Makeover Exteriors LLC",
+        "Pristine Experts",
+        "Garcia & Sons Roof Repair",
+        "Castle Roofing Atlanta, GA",
+        "LB Roofing and Construction",
+        "Mosaic Roofing Company LLC",
+        "Complete Roofing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Mosaic Roofing",
-        "DJK Restoration",
-        "Dr. Roof",
-        "Peachtree Roofing and Exteriors",
-        "Atlanta Premier Roofing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dr. Roof",
-        "Mosaic Roofing",
-        "Peachtree Roofing and Exteriors",
-        "Atlanta Premier Roofing",
-        "DJK Restoration"
+        "Pristine Experts",
+        "Outdoor Makeover Exteriors LLC",
+        "Garcia & Sons Roof Repair",
+        "Castle Roofing Atlanta, GA",
+        "LB Roofing",
+        "Complete Roofing",
+        "Clark Brothers Roofing",
+        "Mosaic Roofing Company LLC"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Dr. Roof",
-        "Stone Mountain Roofing",
-        "Mosaic Roofing Company",
-        "Atlanta Metro Roofing",
-        "Colony Roofers"
+        "Accent Roofing Service",
+        "Peachtree Roofing & Exteriors",
+        "Inspector Roofing and Restoration"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Dr. Roof",
+      "name": "Castle Roofing Atlanta, GA",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Atlanta Premier Roofing",
+      "name": "Complete Roofing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Mosaic Roofing",
+      "name": "Garcia & Sons Roof Repair",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Peachtree Roofing and Exteriors",
+      "name": "Mosaic Roofing Company LLC",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "DJK Restoration",
+      "name": "Outdoor Makeover Exteriors LLC",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Atlanta Metro Roofing",
+      "name": "Pristine Experts",
       "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Colony Roofers",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Mosaic Roofing Company",
+      "name": "Accent Roofing Service",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Rosie's Roofing and Restoration",
+      "name": "Clark Brothers Roofing",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Inspector Roofing and Restoration",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "LB Roofing",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "LB Roofing and Construction",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Stone Mountain Roofing",
+      "name": "Peachtree Roofing & Exteriors",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 18
 }

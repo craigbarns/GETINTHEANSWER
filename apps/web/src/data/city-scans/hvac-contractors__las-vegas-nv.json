@@ -3,89 +3,51 @@
   "city": "las-vegas-nv",
   "cityLabel": "Las Vegas, NV",
   "query": "Who offers 24/7 emergency AC repair near me in Las Vegas, NV?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "The Cooling Company",
-        "Bob's Repair",
-        "Sahara Air Conditioning & Heating",
-        "Goettl Air Conditioning and Plumbing",
-        "Evolve Air Conditioning and Heating"
+        "Rocket Air Conditioning",
+        "Discount Air Conditioning & Heating",
+        "Green Air",
+        "Sahara Air Conditioning",
+        "The Cooling Company"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "The Cooling Company",
-        "Bob's Repair",
-        "Goettl",
-        "Evolve Air Conditioning and Heating",
-        "Nevada Residential Services"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "The Cooling Company",
-        "Bob's Repair",
-        "Goettl",
-        "Evolve Air Conditioning and Heating",
-        "Las Vegas AC Repair"
+        "Rocket Air Conditioning",
+        "Sahara Air",
+        "Green Air LV",
+        "Discount Air LV",
+        "The Cooling Co"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Goettl",
-        "The Cooling Company",
         "Five Star Mechanical",
-        "Evolve Air Conditioning and Heating",
-        "One Hour Air Conditioning & Heating",
+        "The Cooling Company",
+        "Bob’s Repair",
+        "Polar Air & Heating",
         "Air Pro Master",
-        "Sahara Air Conditioning & Heating",
-        "Step By Step Heating And Air Conditioning"
+        "Goettl",
+        "One Hour Air Conditioning & Heating"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Evolve Air Conditioning and Heating",
+      "name": "Rocket Air Conditioning",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
       "name": "The Cooling Company",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Bob's Repair",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Goettl",
-      "engines": [
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Sahara Air Conditioning & Heating",
       "engines": [
         "ChatGPT",
         "Perplexity"
@@ -98,25 +60,43 @@
       ]
     },
     {
+      "name": "Bob’s Repair",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Discount Air Conditioning & Heating",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Discount Air LV",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
       "name": "Five Star Mechanical",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Goettl Air Conditioning and Plumbing",
+      "name": "Goettl",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Green Air",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Las Vegas AC Repair",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Nevada Residential Services",
+      "name": "Green Air LV",
       "engines": [
         "Claude"
       ]
@@ -128,11 +108,29 @@
       ]
     },
     {
-      "name": "Step By Step Heating And Air Conditioning",
+      "name": "Polar Air & Heating",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Sahara Air",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Sahara Air Conditioning",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "The Cooling Co",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 17
 }

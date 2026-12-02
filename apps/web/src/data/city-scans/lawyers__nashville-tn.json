@@ -3,40 +3,32 @@
   "city": "nashville-tn",
   "cityLabel": "Nashville, TN",
   "query": "Top personal injury lawyer in Nashville, TN with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Daniel L. Clayton",
         "Randall L. Kinnard",
-        "The Law Offices of John Day, P.C",
-        "Luvell L. Glanton",
-        "Keith Williams Law Group"
+        "David Weissman",
+        "Brian Cummings"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Randall L. Kinnard",
-        "Daniel L. Clayton"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Kinnard Law",
-        "Daniel Clayton Law"
+        "Daniel L. Clayton",
+        "David Weissman"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Kinnard Law",
         "Rocky McElhaney Law Firm",
-        "Ponce Law",
-        "John A. Day",
-        "Jim Higgins"
+        "Cummings Law Car Accident & Personal Injury Lawyers",
+        "Randall Kinnard / Kinnard Law",
+        "Keith Williams Law Group"
       ]
     }
   ],
@@ -49,10 +41,10 @@
       ]
     },
     {
-      "name": "Kinnard Law",
+      "name": "David Weissman",
       "engines": [
-        "Gemini",
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
@@ -63,19 +55,13 @@
       ]
     },
     {
-      "name": "Daniel Clayton Law",
+      "name": "Brian Cummings",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Jim Higgins",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "John A. Day",
+      "name": "Cummings Law Car Accident & Personal Injury Lawyers",
       "engines": [
         "Perplexity"
       ]
@@ -83,17 +69,11 @@
     {
       "name": "Keith Williams Law Group",
       "engines": [
-        "ChatGPT"
+        "Perplexity"
       ]
     },
     {
-      "name": "Luvell L. Glanton",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Ponce Law",
+      "name": "Randall Kinnard / Kinnard Law",
       "engines": [
         "Perplexity"
       ]
@@ -103,13 +83,7 @@
       "engines": [
         "Perplexity"
       ]
-    },
-    {
-      "name": "The Law Offices of John Day, P.C",
-      "engines": [
-        "ChatGPT"
-      ]
     }
   ],
-  "totalNamed": 14
+  "totalNamed": 11
 }

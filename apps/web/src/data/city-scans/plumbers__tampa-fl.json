@@ -3,109 +3,99 @@
   "city": "tampa-fl",
   "cityLabel": "Tampa, FL",
   "query": "Who is the most reliable emergency plumber in Tampa, FL for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Olin Plumbing Inc",
+        "Llona Plumbing",
         "All Hours Plumber",
-        "EVERYDAYPLUMBER.com"
+        "Fast Track Plumbing",
+        "Premium Plumbing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Olin Plumbing Inc",
-        "All Hours Plumber",
-        "EVERYDAYPLUMBER.com",
-        "Formula Plumbing South Tampa, FL",
-        "Fast Track Plumbing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Olin Plumbing Inc",
-        "Mr. Rooter Plumbing of Tampa",
-        "Premium Plumbing",
-        "Formula Plumbing South Tampa, FL",
-        "All Hours Plumber",
-        "EVERYDAYPLUMBER.com"
+        "Llona Plumbing",
+        "FloodGuard Plumbing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Roto-Rooter Plumbing & Water Cleanup Tampa",
-        "Olin Plumbing",
-        "EVERYDAYPLUMBER.com"
+        "The Clean Plumbers",
+        "Benjamin Franklin Plumbing of Tampa",
+        "Roto-Rooter Tampa",
+        "Strowbiz Plumbing"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "EVERYDAYPLUMBER.com",
+      "name": "Llona Plumbing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "All Hours Plumber",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Olin Plumbing Inc",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Formula Plumbing South Tampa, FL",
+      "name": "All Hours Plumber",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Benjamin Franklin Plumbing of Tampa",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
       "name": "Fast Track Plumbing",
       "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "FloodGuard Plumbing",
+      "engines": [
         "Claude"
-      ]
-    },
-    {
-      "name": "Mr. Rooter Plumbing of Tampa",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Olin Plumbing",
-      "engines": [
-        "Perplexity"
       ]
     },
     {
       "name": "Premium Plumbing",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Roto-Rooter Plumbing & Water Cleanup Tampa",
+      "name": "Roto-Rooter Tampa",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Strowbiz Plumbing",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "The Clean Plumbers",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 12
 }

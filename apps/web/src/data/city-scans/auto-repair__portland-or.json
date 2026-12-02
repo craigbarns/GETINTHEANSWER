@@ -3,105 +3,136 @@
   "city": "portland-or",
   "cityLabel": "Portland, OR",
   "query": "Best independent auto repair shop in Portland, OR for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Matrix Integrated",
-        "European Motor Werks",
-        "Hartmann Motors",
-        "Marque Motors",
-        "A & P Specialties"
+        "European Auto Centre",
+        "Boyd Motor Werks",
+        "Prestige Motor Works",
+        "Botta Motor Works",
+        "Portland Motor Works Inc"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Matrix Integrated",
-        "A & P Specialties",
-        "Hartmann Motors",
-        "European Motor Werks",
-        "Marque Motors"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Matrix Integrated",
-        "European Motor Werks",
-        "Hartmann Motors",
-        "Marque Motors",
-        "A & P Specialties"
+        "Prestige Motor Works",
+        "IMPORT Autoworks",
+        "Burback Motors Inc",
+        "Botta Motor Works",
+        "Trafton's Foreign Auto"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Matrix Integrated",
-        "Hartmann Motors",
+        "RHOM Auto",
+        "Marque Motors",
+        "Re-Born Automotive",
         "Botta Motor Works",
         "A & P Specialties",
-        "Heckmann & Thiemann Motors"
+        "MBI Motors",
+        "German Formula Auto Repair"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "A & P Specialties",
+      "name": "Botta Motor Works",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Hartmann Motors",
+      "name": "Prestige Motor Works",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
+        "Claude"
+      ]
+    },
+    {
+      "name": "A & P Specialties",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Boyd Motor Werks",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Burback Motors Inc",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "European Auto Centre",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "German Formula Auto Repair",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "IMPORT Autoworks",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "MBI Motors",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Marque Motors",
+      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Matrix Integrated",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "European Motor Werks",
+      "name": "Portland Motor Works Inc",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Marque Motors",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Botta Motor Works",
+      "name": "RHOM Auto",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Heckmann & Thiemann Motors",
+      "name": "Re-Born Automotive",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Trafton's Foreign Auto",
+      "engines": [
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 18
 }

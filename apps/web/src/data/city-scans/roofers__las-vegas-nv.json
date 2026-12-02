@@ -3,89 +3,117 @@
   "city": "las-vegas-nv",
   "cityLabel": "Las Vegas, NV",
   "query": "Who is the best roofing contractor in Las Vegas, NV for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Professional Roofing Services",
+        "Integrity Roofing LLC",
+        "Las Vegas Roofing Service",
         "Fortitude Roofing",
-        "Presto Roofing LV",
-        "DiSalvo Roofing"
+        "The Roof Doctor, LLC",
+        "Discount Roofing NV LLC"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Integrity Roofing LLC",
+        "STAR Roofing Service",
+        "Roofing Las Vegas",
+        "702 Roofing",
         "Fortitude Roofing",
-        "Professional Roofing Services",
-        "DISALVO ROOFING",
-        "Presto Roofing LV"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Professional Roofing Services",
-        "Fortitude Roofing",
-        "DISALVO ROOFING",
-        "Presto Roofing LV"
+        "DiSalvo Roofing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Bartlett Roofing",
-        "DiSalvo Roofing",
-        "Prestige Roofing",
-        "Fortitude Roofing",
-        "The Roof Doctor, LLC"
+        "Star City Roofing",
+        "AAAA Contractors and Roofing",
+        "Rooftech Roofing and Coatings",
+        "Disalvo Roofing LLC",
+        "Gurr Brothers Roofing and Construction of Las Vegas"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "DiSalvo Roofing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
       "name": "Fortitude Roofing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Presto Roofing LV",
+      "name": "Integrity Roofing LLC",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Professional Roofing Services",
+      "name": "702 Roofing",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Bartlett Roofing",
+      "name": "AAAA Contractors and Roofing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Prestige Roofing",
+      "name": "DiSalvo Roofing",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Disalvo Roofing LLC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Discount Roofing NV LLC",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Gurr Brothers Roofing and Construction of Las Vegas",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Las Vegas Roofing Service",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Roofing Las Vegas",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Rooftech Roofing and Coatings",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "STAR Roofing Service",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Star City Roofing",
       "engines": [
         "Perplexity"
       ]
@@ -93,9 +121,9 @@
     {
       "name": "The Roof Doctor, LLC",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 16
 }

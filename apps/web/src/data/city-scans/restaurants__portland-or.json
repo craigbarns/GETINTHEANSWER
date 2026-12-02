@@ -3,42 +3,35 @@
   "city": "portland-or",
   "cityLabel": "Portland, OR",
   "query": "Best romantic Italian restaurant with outdoor seating in Portland, OR",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Caro Amico Italian Cafe",
+        "Gallo Nero",
+        "Mucca Osteria",
         "Il Terrazzo",
-        "Tartuca",
-        "Artigiano",
-        "Piattino"
+        "Boccis Peace and Pasta"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Caro Amico Italian Cafe",
         "Il Terrazzo",
-        "Tartuca Restaurant",
-        "Piattino"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Il Terrazzo",
-        "Tartuca",
-        "Piattino",
-        "Portofino Cafe Italiano"
+        "Boccis Peace and Pasta",
+        "Allora"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Nostrana",
-        "Tartuca",
         "Il Terrazzo",
-        "Lucca",
-        "Piazza Italia"
+        "Brooklyn Trattoria",
+        "Fillmore Trattoria",
+        "Solo Italiano",
+        "Tartuca"
       ]
     }
   ],
@@ -48,62 +41,65 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Piattino",
+      "name": "Boccis Peace and Pasta",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Tartuca",
+      "name": "Caro Amico Italian Cafe",
       "engines": [
         "ChatGPT",
-        "Gemini",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Allora",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Brooklyn Trattoria",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Artigiano",
+      "name": "Fillmore Trattoria",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Gallo Nero",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Lucca",
+      "name": "Mucca Osteria",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Solo Italiano",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Nostrana",
+      "name": "Tartuca",
       "engines": [
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Piazza Italia",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Portofino Cafe Italiano",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Tartuca Restaurant",
-      "engines": [
-        "Claude"
       ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 14
 }

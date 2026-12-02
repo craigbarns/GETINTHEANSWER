@@ -3,130 +3,111 @@
   "city": "los-angeles-ca",
   "cityLabel": "Los Angeles, CA",
   "query": "Who offers 24/7 emergency AC repair near me in Los Angeles, CA?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "A Plus HVAC Los Angeles",
-        "Mike Diamond Plumbing & HVAC",
-        "AIRLA",
         "LC Heating & Air",
-        "Cloud Comfort"
+        "A Plus HVAC Los Angeles",
+        "Cool Breeze LA",
+        "Energy Control HVAC",
+        "Toto Air"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "A Plus HVAC Los Angeles",
-        "Upright Heating and Air Conditioning",
-        "Air LA",
-        "Mike Diamond Services",
-        "LA HVAC LLC"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "A Plus HVAC Los Angeles",
         "LC Heating & Air",
-        "Mike Diamond Plumbing & HVAC",
-        "Upright HVAC",
-        "AIRLA"
+        "A Plus HVAC Los Angeles",
+        "Cool Breeze LA",
+        "Energy Control HVAC",
+        "Toto Air"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Brody Pennell Heating & Air Conditioning",
+        "Brody Pennell",
+        "LA Heating & Air Conditioning",
+        "AC Los Angeles",
+        "Toto Air",
+        "Speedy Heating & Air Conditioning",
         "LC Heating & Air",
-        "Mike Diamond Plumbing & HVAC",
-        "Anison Air Master",
-        "United Heating and Cooling"
+        "Season Control HVAC",
+        "Energy Control HVAC"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "A Plus HVAC Los Angeles",
+      "name": "Energy Control HVAC",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "AIRLA",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
       "name": "LC Heating & Air",
       "engines": [
         "ChatGPT",
-        "Gemini",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Mike Diamond Plumbing & HVAC",
+      "name": "Toto Air",
       "engines": [
         "ChatGPT",
-        "Gemini",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Anison Air Master",
+      "name": "A Plus HVAC Los Angeles",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Brody Pennell Heating & Air Conditioning",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Cloud Comfort",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "LA HVAC LLC",
-      "engines": [
+        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Mike Diamond Services",
+      "name": "Cool Breeze LA",
       "engines": [
+        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "United Heating and Cooling",
+      "name": "AC Los Angeles",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Upright HVAC",
+      "name": "Brody Pennell",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Upright Heating and Air Conditioning",
+      "name": "LA Heating & Air Conditioning",
       "engines": [
-        "Claude"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Season Control HVAC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Speedy Heating & Air Conditioning",
+      "engines": [
+        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 18
 }

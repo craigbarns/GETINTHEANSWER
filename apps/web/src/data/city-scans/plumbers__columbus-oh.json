@@ -3,50 +3,35 @@
   "city": "columbus-oh",
   "cityLabel": "Columbus, OH",
   "query": "Who is the most reliable emergency plumber in Columbus, OH for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Roto-Rooter Plumbing & Water Cleanup",
-        "ResQ 24",
+        "Parson Plumbing and Drains",
         "DrainMaster",
-        "Safe Electric and Plumbing",
-        "Transit & Flow"
+        "The Waterworks Plumbing, Drain, Heating & Cooling",
+        "Mr. Rooter Plumbing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "ResQ 24",
         "Parson Plumbing and Drains",
-        "Royal",
-        "R & T Yoder Plumbing, Inc",
-        "DrainMaster",
-        "Roto-Rooter",
-        "Safe Electric and Plumbing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
         "Roto-Rooter Plumbing & Water Cleanup of Columbus",
-        "ResQ 24",
-        "Parson Plumbing and Drains",
-        "Safe Electric and Plumbing",
-        "West Jefferson Plumbing and Heating",
-        "Amanda Plumbing",
         "DrainMaster",
-        "Transit & Flow"
+        "The Waterworks Plumbing, Drain, Heating & Cooling"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Parson Plumbing and Drains",
-        "Buckeye Heating, Cooling, Plumbing & Electrical",
-        "Roto-Rooter Columbus",
-        "Service Experts Columbus"
+        "The Waterworks",
+        "Shorty’s Plumbing",
+        "Mr. Rooter of Columbus",
+        "Calhoun Plumbing",
+        "Roto-Rooter Columbus"
       ]
     }
   ],
@@ -55,63 +40,39 @@
       "name": "DrainMaster",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Parson Plumbing and Drains",
       "engines": [
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "ResQ 24",
+      "name": "The Waterworks Plumbing, Drain, Heating & Cooling",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Safe Electric and Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Transit & Flow",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Amanda Plumbing",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Buckeye Heating, Cooling, Plumbing & Electrical",
+      "name": "Calhoun Plumbing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "R & T Yoder Plumbing, Inc",
+      "name": "Mr. Rooter Plumbing",
       "engines": [
-        "Claude"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Roto-Rooter",
+      "name": "Mr. Rooter of Columbus",
       "engines": [
-        "Claude"
+        "Perplexity"
       ]
     },
     {
@@ -129,27 +90,21 @@
     {
       "name": "Roto-Rooter Plumbing & Water Cleanup of Columbus",
       "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Royal",
-      "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Service Experts Columbus",
+      "name": "Shorty’s Plumbing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "West Jefferson Plumbing and Heating",
+      "name": "The Waterworks",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 24
+  "totalNamed": 14
 }

@@ -3,118 +3,121 @@
   "city": "columbus-oh",
   "cityLabel": "Columbus, OH",
   "query": "Best pest control company in Columbus, OH for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "EarthRite Pest Control",
-        "Stryker Pest Control",
-        "Moxie Pest Control",
-        "Quality Pest Control",
-        "Champion Pest & Termite Control"
+        "Perfect Choice Pest Control",
+        "TORCO Termite and Pest Control Company",
+        "Turner Termite & Pest Control",
+        "Truly Nolen Pest & Termite Control Groveport",
+        "Scherzinger Pest Control",
+        "Choice Termite & Pest Management",
+        "1st Response Pest Management",
+        "Orkin"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Stryker Pest Control",
-        "EarthRite Pest Control",
-        "Quality Pest Control"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Stryker Pest Control",
-        "EarthRite Pest Control",
-        "Truly Nolen",
-        "Moxie Pest Control",
-        "Orkin"
+        "Perfect Choice Pest Control",
+        "Truly Nolen Pest & Termite Control Groveport",
+        "TORCO Termite and Pest Control Company",
+        "Orkin",
+        "Terminix",
+        "ScherZinger"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Terminix",
-        "TORCO Termite and Pest Control",
-        "Tri-City Termite and Pest Control LTD",
         "Champion Pest & Termite Control",
+        "Terminix",
         "Orkin",
-        "Stryker Pest Control"
+        "Ohio Exterminating Company"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Stryker Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "EarthRite Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Champion Pest & Termite Control",
-      "engines": [
-        "ChatGPT",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Moxie Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
       "name": "Orkin",
       "engines": [
-        "Gemini",
+        "ChatGPT",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Quality Pest Control",
+      "name": "Perfect Choice Pest Control",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "TORCO Termite and Pest Control",
+      "name": "TORCO Termite and Pest Control Company",
       "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Terminix",
       "engines": [
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Tri-City Termite and Pest Control LTD",
+      "name": "Truly Nolen Pest & Termite Control Groveport",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "1st Response Pest Management",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Champion Pest & Termite Control",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Truly Nolen",
+      "name": "Choice Termite & Pest Management",
       "engines": [
-        "Gemini"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Ohio Exterminating Company",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "ScherZinger",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Scherzinger Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Turner Termite & Pest Control",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 18
 }

@@ -3,114 +3,100 @@
   "city": "chicago-il",
   "cityLabel": "Chicago, IL",
   "query": "Who is the best roofing contractor in Chicago, IL for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "C&N Construction",
-        "Chicago Roofing Team",
-        "Green Roofing Chicago",
-        "American Premier Restoration & Remodeling"
+        "Horizon Restoration",
+        "C&N Construction (Chicago Storm Pros)",
+        "Garcia Family Roofing LLC",
+        "HighPoint Emergency Roof Repair",
+        "Reliable Roofing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "C&N Construction",
-        "Green Roofing Chicago",
-        "Chicago Roofing Team",
-        "Skyline Exteriors and Construction"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "C&N Construction",
-        "Green Roofing Chicago",
-        "Skyline Exteriors and Construction",
-        "Chicago Roofing Team"
+        "Horizon Restoration",
+        "Chicago Storm Pros (C&N Construction)",
+        "Garcia Family Roofing LLC",
+        "HighPoint Emergency Roof Repair",
+        "Reliable Roofing",
+        "Innovative Storm Restoration"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "Anchor Point Roofing",
         "Horizon Restoration",
-        "Champion Roofing",
-        "Expert Roofing",
-        "Showalter Roofing Service",
-        "Capital Roofing and Chicago Storm Restoration"
+        "Midwest Roofing",
+        "Chicago Storm Pros / C&N Construction"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "C&N Construction",
+      "name": "Horizon Restoration",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Chicago Roofing Team",
+      "name": "Chicago Storm Pros (C&N Construction)",
+      "engines": [
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Garcia Family Roofing LLC",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Green Roofing Chicago",
+      "name": "HighPoint Emergency Roof Repair",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Skyline Exteriors and Construction",
+      "name": "Reliable Roofing",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "American Premier Restoration & Remodeling",
+      "name": "Anchor Point Roofing",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "C&N Construction (Chicago Storm Pros)",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Capital Roofing and Chicago Storm Restoration",
+      "name": "Innovative Storm Restoration",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Champion Roofing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Expert Roofing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Horizon Restoration",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Showalter Roofing Service",
+      "name": "Midwest Roofing",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 15
 }

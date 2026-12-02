@@ -3,45 +3,36 @@
   "city": "phoenix-az",
   "cityLabel": "Phoenix, AZ",
   "query": "Who is the best licensed electrician in Phoenix, AZ for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Coppertown Electric LLC",
         "Mr. Electric of Phoenix Metro",
-        "Sparks by Rabbit LLC",
-        "RES Arizona",
-        "Kelley Electrical Services",
-        "Sharp Electric"
+        "US Electrical Services",
+        "Morton Brothers Electricians",
+        "Phoenix Electricians Today",
+        "B and D Electric"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "RES Arizona",
-        "Sparks by Rabbit LLC",
-        "George Brazil Plumbing & Electrical",
-        "Mr. Electric of Phoenix Metro"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
+        "Coppertown Electric LLC",
         "Mr. Electric of Phoenix Metro",
-        "Sparks by Rabbit LLC",
-        "George Brazil Plumbing & Electrical",
-        "Sharp Electric",
-        "Kellogg Electric"
+        "B and D Electric",
+        "US Electrical Services",
+        "AZ Dave's Electric"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Gideon Service Company",
-        "Phoenix Electric",
-        "Mr. Electric of Phoenix Metro",
-        "Parker & Sons",
-        "AZ State Electric"
+        "Gideon Electric",
+        "Bleuwave Electrical",
+        "George Brazil Plumbing & Electrical",
+        "Mr. Electric of Phoenix Metro"
       ]
     }
   ],
@@ -51,75 +42,66 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Sparks by Rabbit LLC",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "George Brazil Plumbing & Electrical",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "RES Arizona",
+      "name": "B and D Electric",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Sharp Electric",
+      "name": "Coppertown Electric LLC",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "AZ State Electric",
+      "name": "US Electrical Services",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "AZ Dave's Electric",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Bleuwave Electrical",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Gideon Service Company",
+      "name": "George Brazil Plumbing & Electrical",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Kelley Electrical Services",
+      "name": "Gideon Electric",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Morton Brothers Electricians",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Kellogg Electric",
+      "name": "Phoenix Electricians Today",
       "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Parker & Sons",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Phoenix Electric",
-      "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 15
 }

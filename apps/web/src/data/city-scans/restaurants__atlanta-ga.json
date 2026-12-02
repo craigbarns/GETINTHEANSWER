@@ -3,76 +3,71 @@
   "city": "atlanta-ga",
   "cityLabel": "Atlanta, GA",
   "query": "Best romantic Italian restaurant with outdoor seating in Atlanta, GA",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Forza Storico",
+        "La Tavola Trattoria",
         "La Grotta Ristorante Italiano",
-        "Amalfi Cucina + Mercato",
-        "Gianni & Mac’s Ristorante Piazza Nostra",
-        "Pendolino"
+        "Sotto Sotto",
+        "Pasta da Pulcinella"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "La Grotta Ristorante Italiano",
-        "Amalfi Cucina + Mercato",
-        "Valenza"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "La Grotta Ristorante Italiano",
-        "The Americano",
-        "Amalfi Cucina + Mercato / Buckhead",
-        "Pendolino"
+        "Forza Storico",
+        "Pasta da Pulcinella",
+        "a mano",
+        "La Tavola Trattoria"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Sotto Sotto",
-        "La Grotta Ristorante Italiano",
-        "Capolinea",
-        "Amore e Amore"
+        "La Grotta",
+        "Pasta da Pulcinella",
+        "Valenza",
+        "Amalfi Cucina + Mercato",
+        "Capolinea"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "La Grotta Ristorante Italiano",
+      "name": "Pasta da Pulcinella",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Amalfi Cucina + Mercato",
+      "name": "Forza Storico",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Pendolino",
+      "name": "La Grotta Ristorante Italiano",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Amalfi Cucina + Mercato / Buckhead",
+      "name": "La Tavola Trattoria",
       "engines": [
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Amore e Amore",
+      "name": "Amalfi Cucina + Mercato",
       "engines": [
         "Perplexity"
       ]
@@ -84,25 +79,25 @@
       ]
     },
     {
-      "name": "Gianni & Mac’s Ristorante Piazza Nostra",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Sotto Sotto",
+      "name": "La Grotta",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "The Americano",
+      "name": "Sotto Sotto",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
       "name": "Valenza",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "a mano",
       "engines": [
         "Claude"
       ]

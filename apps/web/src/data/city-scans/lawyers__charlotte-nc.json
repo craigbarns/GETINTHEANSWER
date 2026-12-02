@@ -3,112 +3,84 @@
   "city": "charlotte-nc",
   "cityLabel": "Charlotte, NC",
   "query": "Top personal injury lawyer in Charlotte, NC with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Schehr Law PLLC",
-        "Speaks Law Firm",
-        "The Devin Law Firm",
-        "Chandler Volta Personal Injury Lawyers"
+        "DeVore, Acton & Stafford PA",
+        "James McElroy & Diehl, P.A",
+        "Brown Moore & Associates, PLLC",
+        "Law Offices of James Scott Farrin",
+        "DeMayo Law Offices"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Schehr Law PLLC",
-        "Speaks Law Firm",
-        "Chandler Volta Personal Injury Lawyers"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Schehr Law PLLC",
-        "Speaks Law Firm",
-        "Chandler Volta Personal Injury Lawyers",
-        "Shane Smith Law",
-        "The Devin Law Firm, P.A"
+        "DeVore, Acton & Stafford PA",
+        "James McElroy & Diehl, P.A",
+        "Brown Moore & Associates, PLLC",
+        "Law Offices of James Scott Farrin"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Rosensteel Fleishman Car Accident & Injury Lawyers",
-        "Matthew C. Berthold",
-        "Brown Moore & Associates",
-        "Christopher Layton / The Layton Law Firm"
+        "DeMayo Law Offices",
+        "Maginnis Howard",
+        "Price, Petho & Associates"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Chandler Volta Personal Injury Lawyers",
+      "name": "Brown Moore & Associates, PLLC",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Schehr Law PLLC",
+      "name": "DeMayo Law Offices",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Speaks Law Firm",
+      "name": "DeVore, Acton & Stafford PA",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Brown Moore & Associates",
+      "name": "James McElroy & Diehl, P.A",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Law Offices of James Scott Farrin",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Maginnis Howard",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Christopher Layton / The Layton Law Firm",
+      "name": "Price, Petho & Associates",
       "engines": [
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Matthew C. Berthold",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Rosensteel Fleishman Car Accident & Injury Lawyers",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Shane Smith Law",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "The Devin Law Firm",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "The Devin Law Firm, P.A",
-      "engines": [
-        "Gemini"
       ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 12
 }

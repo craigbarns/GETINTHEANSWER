@@ -3,43 +3,35 @@
   "city": "nashville-tn",
   "cityLabel": "Nashville, TN",
   "query": "Best pest control company in Nashville, TN for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "All-American Pest Control",
+        "DOA Pest Service",
+        "HTP Termite and Pest Control",
         "Orkin",
-        "Massey Services",
-        "Waynes Exterminator"
+        "PureGuard Pest Solutions"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "HTP Termite and Pest Control",
         "All-American Pest Control",
-        "Massey Services",
-        "Orkin",
-        "Waynes Pest Control"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "All-American Pest Control",
-        "Orkin",
-        "Massey Services",
-        "Lookout Pest Control",
-        "Moxie Pest Control"
+        "DOA Pest Service",
+        "Thrive Pest Control"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Terminix",
         "Orkin",
-        "All-American Pest Control",
-        "Moxie Pest Control"
+        "Massey Services",
+        "Waynes Pest Control",
+        "Terminix",
+        "Frontline Pest Control"
       ]
     }
   ],
@@ -48,39 +40,46 @@
       "name": "All-American Pest Control",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "DOA Pest Service",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "HTP Termite and Pest Control",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Orkin",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Frontline Pest Control",
+      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Massey Services",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Moxie Pest Control",
-      "engines": [
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Lookout Pest Control",
+      "name": "PureGuard Pest Solutions",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
@@ -90,17 +89,17 @@
       ]
     },
     {
-      "name": "Waynes Exterminator",
+      "name": "Thrive Pest Control",
       "engines": [
-        "ChatGPT"
+        "Claude"
       ]
     },
     {
       "name": "Waynes Pest Control",
       "engines": [
-        "Claude"
+        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 14
 }

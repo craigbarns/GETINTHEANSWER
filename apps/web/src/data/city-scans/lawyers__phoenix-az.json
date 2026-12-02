@@ -3,142 +3,108 @@
   "city": "phoenix-az",
   "cityLabel": "Phoenix, AZ",
   "query": "Top personal injury lawyer in Phoenix, AZ with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Jennifer Rebholz",
-        "Jack Hirsch",
-        "Patrick J. McGroder III",
-        "Joseph D’Aguanno",
-        "Mark P. Breyer"
+        "Brett Slavicek",
+        "Lerner and Rowe Injury Attorneys",
+        "Runion Injury Law",
+        "Kermani LLP"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Hirsch & Lyon Accident Law P.L.L.C",
-        "Beus O'Connor McGroder PLLC",
-        "Jennifer Rebholz",
-        "Lamber Goodnow Injury Lawyers",
-        "The Husband & Wife Law Team"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Beus O’Connor McGroder PLLC",
-        "Hirsch & Lyon Accident Law P.L.L.C",
-        "The Husband & Wife Law Team",
-        "Jennifer Rebholz",
-        "Joseph D'Aguanno"
+        "Brett Slavicek",
+        "Lerner & Rowe",
+        "Runion Injury Law",
+        "Kermani LLP"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Gage Mathers",
-        "Torgenson Law",
-        "Saguaro Injury Law",
-        "Lerner and Rowe",
-        "Lamber Goodnow Injury Lawyers",
-        "Gary Phillips"
+        "Jeffrey L. Phillips of Phillips Law Group",
+        "Richard Suzuki",
+        "Nasser Abujbarah",
+        "Frank Powers",
+        "Marc H. Lamber",
+        "Robert W. Boatman"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Jennifer Rebholz",
+      "name": "Brett Slavicek",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Beus O'Connor McGroder PLLC",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Hirsch & Lyon Accident Law P.L.L.C",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Joseph D’Aguanno",
+      "name": "Kermani LLP",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Lamber Goodnow Injury Lawyers",
+      "name": "Runion Injury Law",
       "engines": [
-        "Claude",
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "The Husband & Wife Law Team",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Gage Mathers",
+      "name": "Frank Powers",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Gary Phillips",
+      "name": "Jeffrey L. Phillips of Phillips Law Group",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Jack Hirsch",
+      "name": "Lerner & Rowe",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Lerner and Rowe Injury Attorneys",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Lerner and Rowe",
+      "name": "Marc H. Lamber",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Mark P. Breyer",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Patrick J. McGroder III",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Saguaro Injury Law",
+      "name": "Nasser Abujbarah",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Torgenson Law",
+      "name": "Richard Suzuki",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Robert W. Boatman",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 14
 }

@@ -3,99 +3,101 @@
   "city": "phoenix-az",
   "cityLabel": "Phoenix, AZ",
   "query": "Best pest control company in Phoenix, AZ for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "ACTION Termite & Pest Control",
-        "Phoenix Pest & Termite Control",
-        "Bill's Pest Termite Control",
-        "City Wide Pest Control",
-        "Arizona Termite Specialists"
+        "Cummings Termite & Pest Control",
+        "House Doctor Exterminating",
+        "Arizona Termite Specialists, LLC",
+        "Bucksworth Home Services"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Arizona Termite Specialists",
         "ACTION Termite & Pest Control",
-        "City Wide Pest Control"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "ACTION Termite & Pest Control",
-        "Arizona Termite Specialists",
-        "Bill's Pest Termite Control",
-        "City Wide Pest Control",
-        "Phoenix Pest & Termite Control"
+        "Bill's Pest & Termite Control",
+        "Truly Nolen Pest & Termite Control",
+        "Western Exterminator"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Bulwark Exterminating",
-        "Bill’s Pest Termite Control",
-        "Blue Sky Pest Control",
+        "ACTION Termite & Pest Control",
+        "Bills Pest Termite Control",
+        "520 Termite & Pest Solutions",
         "Arizona Termite Specialists"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Arizona Termite Specialists",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
       "name": "ACTION Termite & Pest Control",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Bill's Pest Termite Control",
-      "engines": [
-        "ChatGPT",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "City Wide Pest Control",
+      "name": "Bill's Pest & Termite Control",
       "engines": [
-        "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Phoenix Pest & Termite Control",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Blue Sky Pest Control",
+      "name": "520 Termite & Pest Solutions",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Bulwark Exterminating",
+      "name": "Arizona Termite Specialists",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Arizona Termite Specialists, LLC",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Bucksworth Home Services",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Cummings Termite & Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "House Doctor Exterminating",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Truly Nolen Pest & Termite Control",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Western Exterminator",
+      "engines": [
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 13
 }

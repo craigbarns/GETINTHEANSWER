@@ -3,87 +3,79 @@
   "city": "denver-co",
   "cityLabel": "Denver, CO",
   "query": "Best med spa in Denver, CO for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Spa Bella Medispa",
-        "Boujee Nurse",
-        "RESTOR Medical Spa",
-        "The Luxe Room",
-        "Simply Injectables"
+        "Cheeky Denver Medical Spa",
+        "Nurture Wellness & Aesthetics",
+        "SkinSpirit Cherry Creek",
+        "Aurum Aesthetics",
+        "VITAHL Medical Aesthetics"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Spa Bella Rejuvenating Medispa",
-        "Simply Injectables",
-        "Boujee Nurse",
-        "Raw Rituale",
-        "RESTOR Medical Spa"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Spa Bella Medispa",
-        "Boujee Nurse",
-        "The Luxe Room",
-        "RESTOR Medical Spa",
-        "Injector 5280"
+        "SkinSpirit Cherry Creek",
+        "Jack Zamora MD Cosmetic Surgery & Med Spa",
+        "Aurum Aesthetics",
+        "VITAHL Medical Aesthetics",
+        "Nurture Wellness & Aesthetics"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "The Luxe Room – South Denver",
-        "Simply Injectables",
+        "The Luxe Room - South Denver",
+        "Look Lab Med Spa",
+        "Skin Mix - Med Spa Denver",
         "GATTONI Medical Aesthetics",
-        "Spa Bella Medispa",
-        "SkinSpirit Denver-Greenwood Village"
+        "Beautiful Skin Denver",
+        "Jack Zamora MD Cosmetic Surgery and Aesthetics"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Boujee Nurse",
+      "name": "Aurum Aesthetics",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "RESTOR Medical Spa",
+      "name": "Nurture Wellness & Aesthetics",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Simply Injectables",
+      "name": "SkinSpirit Cherry Creek",
       "engines": [
         "ChatGPT",
-        "Claude",
+        "Claude"
+      ]
+    },
+    {
+      "name": "VITAHL Medical Aesthetics",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Beautiful Skin Denver",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Spa Bella Medispa",
+      "name": "Cheeky Denver Medical Spa",
       "engines": [
-        "ChatGPT",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "The Luxe Room",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
@@ -93,35 +85,35 @@
       ]
     },
     {
-      "name": "Injector 5280",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Raw Rituale",
+      "name": "Jack Zamora MD Cosmetic Surgery & Med Spa",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "SkinSpirit Denver-Greenwood Village",
+      "name": "Jack Zamora MD Cosmetic Surgery and Aesthetics",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Spa Bella Rejuvenating Medispa",
+      "name": "Look Lab Med Spa",
       "engines": [
-        "Claude"
+        "Perplexity"
       ]
     },
     {
-      "name": "The Luxe Room – South Denver",
+      "name": "Skin Mix - Med Spa Denver",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "The Luxe Room - South Denver",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 16
 }

@@ -3,42 +3,38 @@
   "city": "dallas-tx",
   "cityLabel": "Dallas, TX",
   "query": "Best pest control company in Dallas, TX for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Prize Pest Control",
         "All-Safe Pest & Termite",
-        "Massey Services",
-        "Terminix",
-        "ABC Home & Commercial Services",
-        "Romex Pest Control"
+        "Romney Pest Control",
+        "Integrity Termite and Pest Service, Inc",
+        "Terminix"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "All-Safe Pest & Termite",
-        "Massey Services",
-        "Adams Exterminating",
-        "Romex Pest Control"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "All-Safe Pest & Termite",
-        "Massey Services",
-        "Romex Pest Control",
-        "Moxie Pest Control"
+        "Tip Top Pest Control Dallas",
+        "Alamo Termite & Pest Control",
+        "Prize Pest Control",
+        "Miss Phoebe's Pest & Termite Control",
+        "Furce Pest Control",
+        "AJB Pest & Termite",
+        "Critter Stop Dallas"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Terminix",
         "Orkin",
-        "HomeTeam Pest Defense"
+        "All-Safe Pest & Termite",
+        "Massey Services",
+        "Terminix",
+        "Rentokil"
       ]
     }
   ],
@@ -47,24 +43,14 @@
       "name": "All-Safe Pest & Termite",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Massey Services",
+      "name": "Prize Pest Control",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Romex Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
@@ -75,27 +61,45 @@
       ]
     },
     {
-      "name": "ABC Home & Commercial Services",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Adams Exterminating",
+      "name": "AJB Pest & Termite",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "HomeTeam Pest Defense",
+      "name": "Alamo Termite & Pest Control",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Critter Stop Dallas",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Furce Pest Control",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Integrity Termite and Pest Service, Inc",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Massey Services",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Moxie Pest Control",
+      "name": "Miss Phoebe's Pest & Termite Control",
       "engines": [
-        "Gemini"
+        "Claude"
       ]
     },
     {
@@ -103,7 +107,25 @@
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Rentokil",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Romney Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Tip Top Pest Control Dallas",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 17
 }

@@ -3,104 +3,136 @@
   "city": "dallas-tx",
   "cityLabel": "Dallas, TX",
   "query": "Best chiropractor in Dallas, TX for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Moseley Chiropractic and Wellness Center",
-        "Dr. Mark Harris, DC",
-        "Woodward Chiropractic",
-        "Axis Chiropractic"
+        "Hanks Chiropractic Center",
+        "New Start Chiropractic & Acupuncture",
+        "LoCascio Care Clinic",
+        "Sherman Sport and Spine",
+        "Accident & Injury Chiropractic Wheatland",
+        "Corey Skinner, DC - Action Chiropractic"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Moseley Chiropractic and Wellness Center",
-        "Dr. Mark Harris DC",
-        "Woodward Chiropractic",
-        "An Chiropractic & Spine Center",
-        "Hanks Chiropractic Center"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dr. Mark Harris DC",
-        "Moseley Chiropractic and Wellness Center",
-        "Woodward Chiropractic",
-        "Hanks Chiropractic Center",
-        "Axis Chiropractic"
+        "LoCascio Care Clinic",
+        "Sherman Sport and Spine",
+        "Accident & Injury Chiropractic Wheatland",
+        "Action Chiropractic - Dr. Corey Skinner, DC",
+        "Trinity Mills Chiropractic - Dr. Mark Harris, DC",
+        "Woodward Chiropractic"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "North Dallas Chiropractic Clinic / Trinity Mills Chiropractic",
-        "CoreHealth Wellness",
-        "Woodward Chiropractic"
+        "Action Chiropractic / Dr. Skinner",
+        "Back to Health Physical Medicine",
+        "Dr. Jerry Johnson / Back and Neck Care Center",
+        "Dr. Jason Jodoin / Advanced Sport & Injury Clinic",
+        "Dr. Allen Nguyen, DC",
+        "Dr. Yaron Lohr, DC"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Woodward Chiropractic",
+      "name": "Accident & Injury Chiropractic Wheatland",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Dr. Mark Harris, DC",
+      "name": "LoCascio Care Clinic",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Moseley Chiropractic and Wellness Center",
+      "name": "Sherman Sport and Spine",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Axis Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Hanks Chiropractic Center",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "An Chiropractic & Spine Center",
+      "name": "Action Chiropractic - Dr. Corey Skinner, DC",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "CoreHealth Wellness",
+      "name": "Action Chiropractic / Dr. Skinner",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "North Dallas Chiropractic Clinic / Trinity Mills Chiropractic",
+      "name": "Back to Health Physical Medicine",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Corey Skinner, DC - Action Chiropractic",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Dr. Allen Nguyen, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Jason Jodoin / Advanced Sport & Injury Clinic",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Jerry Johnson / Back and Neck Care Center",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Yaron Lohr, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Hanks Chiropractic Center",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "New Start Chiropractic & Acupuncture",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Trinity Mills Chiropractic - Dr. Mark Harris, DC",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Woodward Chiropractic",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 18
 }

@@ -3,102 +3,104 @@
   "city": "orlando-fl",
   "cityLabel": "Orlando, FL",
   "query": "Who is the best licensed electrician in Orlando, FL for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Nick's Electrical LLC",
+        "Mr. Electric of Orlando",
+        "Mister Sparky®",
         "Palmer Electric",
-        "Super Fast Electric",
-        "Brandon Electric",
-        "Pokorski Electric",
-        "Thomas Edison Electric"
+        "Ferran Air Conditioning, Electrical & Plumbing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Palmer Electric Company",
-        "Super Fast Electric",
+        "MTK Electric",
         "Brandon Electric",
-        "Thomas Edison Electric"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Palmer Electric Company",
-        "Thomas Edison Electric",
-        "Pokorski Electric",
-        "Super Fast Electric"
+        "Hinckley Electric"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Palmer Electric Company",
-        "Mister Sparky",
-        "Happy Home Electric"
+        "Palmer Electric",
+        "Solaris Electric",
+        "Super Fast Electric"
       ]
     }
   ],
   "businesses": [
     {
+      "name": "Palmer Electric",
+      "engines": [
+        "ChatGPT",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Brandon Electric",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Ferran Air Conditioning, Electrical & Plumbing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Hinckley Electric",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "MTK Electric",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Mister Sparky®",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Mr. Electric of Orlando",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Nick's Electrical LLC",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
       "name": "Palmer Electric Company",
       "engines": [
-        "Claude",
-        "Gemini",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Solaris Electric",
+      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Super Fast Electric",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Thomas Edison Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Brandon Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Pokorski Electric",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Happy Home Electric",
-      "engines": [
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Mister Sparky",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Palmer Electric",
-      "engines": [
-        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 12
 }

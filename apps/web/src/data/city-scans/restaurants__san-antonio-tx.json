@@ -3,65 +3,48 @@
   "city": "san-antonio-tx",
   "cityLabel": "San Antonio, TX",
   "query": "Best romantic Italian restaurant with outdoor seating in San Antonio, TX",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Battalion",
-        "Zocca Cuisine d'Italia",
-        "Piatti"
+        "Paesanos Riverwalk",
+        "Paesanos 1604",
+        "Tre Trattoria",
+        "Zocca Cuisine D’Italia",
+        "Battalion"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Zocca Cuisine d'Italia",
+        "Paesanos Riverwalk",
         "Battalion",
-        "Piatti"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Battalion",
-        "Tre Trattoria",
-        "Zocca Cuisine d'Italia",
-        "Piatti at The Quarry",
-        "Piatti at La Cantera"
+        "Zocca Cuisine D'Italia"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Tre Trattoria",
-        "Paesanos Riverwalk",
-        "Piatti La Cantera",
-        "Zocca Cuisine d'Italia",
-        "Luce Ristorante e Enoteca"
+        "Luce Ristorante e Enoteca",
+        "Aldino at the Vineyard",
+        "Battalion",
+        "North Italia"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Zocca Cuisine d'Italia",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
       "name": "Battalion",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Piatti",
+      "name": "Paesanos Riverwalk",
       "engines": [
         "ChatGPT",
         "Claude"
@@ -70,7 +53,20 @@
     {
       "name": "Tre Trattoria",
       "engines": [
-        "Gemini",
+        "ChatGPT",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Zocca Cuisine D’Italia",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Aldino at the Vineyard",
+      "engines": [
         "Perplexity"
       ]
     },
@@ -81,29 +77,17 @@
       ]
     },
     {
-      "name": "Paesanos Riverwalk",
+      "name": "North Italia",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Piatti La Cantera",
+      "name": "Paesanos 1604",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Piatti at La Cantera",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Piatti at The Quarry",
-      "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 13
 }

@@ -3,116 +3,76 @@
   "city": "san-antonio-tx",
   "cityLabel": "San Antonio, TX",
   "query": "Who is the best real estate agent to sell a luxury home in San Antonio, TX?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Cat Lodge",
+        "Jason Glast",
         "Patti Nelson",
-        "Cody Miller",
-        "Debra Janes",
-        "Delaine Mathieu",
-        "Debra Sendejo"
+        "Matthew Resnick"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Patti Nelson Luxury",
-        "Kuper Sotheby's International Realty",
-        "Keller Williams Luxury",
-        "eXp Realty"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Patti Nelson Luxury",
-        "Kuper Sotheby's International Realty",
-        "Debra Janes",
-        "Delaine Mathieu",
-        "eXp Realty"
+        "Jason Glast Group at Phyllis Browning Co",
+        "Kuper Sotheby's International Realty"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Michael Lugo of The Lugo Group",
+        "Binkan Cinaroglu",
         "Cat Lodge",
-        "Jennifer Santrock"
+        "Kevin Best"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Debra Janes",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Delaine Mathieu",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Kuper Sotheby's International Realty",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Patti Nelson Luxury",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "eXp Realty",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
       "name": "Cat Lodge",
       "engines": [
+        "ChatGPT",
         "Perplexity"
       ]
     },
     {
-      "name": "Cody Miller",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Debra Sendejo",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Jennifer Santrock",
+      "name": "Binkan Cinaroglu",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Keller Williams Luxury",
+      "name": "Jason Glast",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Jason Glast Group at Phyllis Browning Co",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Michael Lugo of The Lugo Group",
+      "name": "Kevin Best",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Kuper Sotheby's International Realty",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Matthew Resnick",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
@@ -120,7 +80,13 @@
       "engines": [
         "ChatGPT"
       ]
+    },
+    {
+      "name": "Patti Nelson Luxury",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 10
 }

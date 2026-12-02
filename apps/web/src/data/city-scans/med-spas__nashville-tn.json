@@ -3,35 +3,26 @@
   "city": "nashville-tn",
   "cityLabel": "Nashville, TN",
   "query": "Best med spa in Nashville, TN for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "NAKED MD Nashville",
-        "ElaMar Skin",
-        "ONYX Wellness & Aesthetics",
-        "Smiley Aesthetics",
-        "Belcourt Aesthetics"
+        "ElaMar Nashville",
+        "NakedMD Med Spa Nashville",
+        "Smiley Aesthetics Medical Spa",
+        "Canvas Skin",
+        "The Aesthetics Club Nashville"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "NAKED MD Nashville",
-        "Belcourt Aesthetics",
-        "ONYX Wellness & Aesthetics",
-        "The Aesthetics Club Nashville"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "NAKED MD Nashville",
-        "ONYX Wellness & Aesthetics",
-        "Smiley Aesthetics (West Nashville)",
-        "Elan Skin",
-        "The Aesthetics Club Nashville"
+        "NakedMD Med Spa Nashville",
+        "ElaMar Nashville",
+        "Canvas Skin",
+        "Amaka Aesthetics",
+        "DeLozier Aesthetics"
       ]
     },
     {
@@ -39,46 +30,45 @@
       "businesses": [
         "61Five Health & Wellness",
         "ElaMar Nashville",
-        "Smiley Aesthetics",
-        "The Aesthetics Club Nashville",
-        "Thomas Rose Aesthetics"
+        "Ona Skincare",
+        "Elevate Medical Spa",
+        "Smiley Aesthetics Medical Spa",
+        "Amaka Aesthetics"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "NAKED MD Nashville",
+      "name": "ElaMar Nashville",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "ONYX Wellness & Aesthetics",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "The Aesthetics Club Nashville",
-      "engines": [
-        "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Belcourt Aesthetics",
+      "name": "Amaka Aesthetics",
+      "engines": [
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Canvas Skin",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Smiley Aesthetics",
+      "name": "NakedMD Med Spa Nashville",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Smiley Aesthetics Medical Spa",
       "engines": [
         "ChatGPT",
         "Perplexity"
@@ -91,35 +81,29 @@
       ]
     },
     {
-      "name": "ElaMar Nashville",
+      "name": "DeLozier Aesthetics",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Elevate Medical Spa",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "ElaMar Skin",
+      "name": "Ona Skincare",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "The Aesthetics Club Nashville",
       "engines": [
         "ChatGPT"
       ]
-    },
-    {
-      "name": "Elan Skin",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Smiley Aesthetics (West Nashville)",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Thomas Rose Aesthetics",
-      "engines": [
-        "Perplexity"
-      ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 16
 }

@@ -3,108 +3,89 @@
   "city": "columbus-oh",
   "cityLabel": "Columbus, OH",
   "query": "Best independent auto repair shop in Columbus, OH for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Luke's Auto",
         "Strada Motorwerks",
-        "Oxford Automotive",
-        "German Autowerks",
-        "Performance Automotive"
+        "Mike's Foreign Car Service",
+        "Motorkars, Inc",
+        "Specialty Sports Cars",
+        "Best Motor Werks"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Strada Motorwerks",
-        "Luke's Auto",
-        "Oxford Automotive",
-        "Performance Automotive",
-        "German Autowerks"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Luke's Auto",
-        "Strada Motorwerks",
-        "Oxford Automotive",
-        "Blagoi's International Car Service",
-        "German Autowerks"
+        "Mike's Foreign Car Service",
+        "Motorkars, Inc",
+        "Blagoi's International Car Service"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Strada Motorwerks",
+        "Performance Automotive",
         "Blagoi’s International Car Service",
-        "Mike’s Foreign Car Service",
-        "European Automotive"
+        "Luke’s Auto"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Strada Motorwerks",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "German Autowerks",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Luke's Auto",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Oxford Automotive",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
       "name": "Blagoi's International Car Service",
       "engines": [
-        "Gemini",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Performance Automotive",
+      "name": "Mike's Foreign Car Service",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "European Automotive",
+      "name": "Motorkars, Inc",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Strada Motorwerks",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Best Motor Werks",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Luke’s Auto",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Mike’s Foreign Car Service",
+      "name": "Performance Automotive",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Specialty Sports Cars",
+      "engines": [
+        "ChatGPT"
+      ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 12
 }

@@ -3,51 +3,62 @@
   "city": "san-diego-ca",
   "cityLabel": "San Diego, CA",
   "query": "Who is the best real estate agent to sell a luxury home in San Diego, CA?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Laura Barry & Jim Graves",
-        "Malena Boetel",
-        "Joy Aumann",
-        "Tracey Ross"
+        "Eric Iantorno",
+        "Tim Van Damm",
+        "Matt Battiata",
+        "Craig Lotzof"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Laura Barry & Jim Graves",
-        "Malena Boetel",
-        "Joy Aumann",
-        "Tracey Ross"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Barry Estates",
-        "SERHANT. California",
-        "LUXURYSOCALREALTY",
-        "Compass"
+        "Eric Iantorno",
+        "Tim Van Damm",
+        "Craig Lotzof",
+        "Matt Battiata"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Clinton Selfridge",
-        "Battiata Real Estate Group",
-        "Robert and Joy Aumann",
-        "Marilyn Comiskey / The Comiskey Group",
-        "Craig Lotzof & Associates",
-        "Luxury Coast Group Barry Estates",
-        "Bree Bornstein"
+        "Laura Barry & Jim Graves",
+        "Tim Van Damm",
+        "Linda Sansone",
+        "Eric Iantorno"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Joy Aumann",
+      "name": "Eric Iantorno",
+      "engines": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Tim Van Damm",
+      "engines": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Craig Lotzof",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Matt Battiata",
       "engines": [
         "ChatGPT",
         "Claude"
@@ -56,90 +67,15 @@
     {
       "name": "Laura Barry & Jim Graves",
       "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Malena Boetel",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Tracey Ross",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Barry Estates",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Battiata Real Estate Group",
-      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Bree Bornstein",
+      "name": "Linda Sansone",
       "engines": [
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Clinton Selfridge",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Compass",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Craig Lotzof & Associates",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "LUXURYSOCALREALTY",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Luxury Coast Group Barry Estates",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Marilyn Comiskey / The Comiskey Group",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Robert and Joy Aumann",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "SERHANT. California",
-      "engines": [
-        "Gemini"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 12
 }

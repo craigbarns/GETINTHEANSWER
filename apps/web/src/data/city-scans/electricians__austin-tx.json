@@ -3,138 +3,82 @@
   "city": "austin-tx",
   "cityLabel": "Austin, TX",
   "query": "Who is the best licensed electrician in Austin, TX for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Malco Electric",
-        "Keil Electric",
-        "Pokorski Electric",
-        "Mr. Electric of Austin",
-        "Astral Electric"
+        "DC Electric",
+        "Remedy Electric",
+        "SALT Service Co",
+        "AC Electric"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Mister Sparky",
-        "Malco Electric",
-        "Keil Electric Austin",
-        "Pokorski Electric"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Keil Electric Austin",
+        "DC Electric",
         "Mr. Electric of Austin",
-        "Dial One Electrical Services",
-        "Pokorski Electric",
-        "Irwin Electric"
+        "Remedy Electric"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "DC Electric",
-        "Austin Electricians",
-        "Mister Sparky Austin",
-        "Texas Electric and Light",
-        "Global Electric Services"
+        "SALT Service Co",
+        "Fox Service Company",
+        "Mister Sparky of Austin"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Pokorski Electric",
+      "name": "DC Electric",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Keil Electric Austin",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Malco Electric",
+      "name": "Remedy Electric",
       "engines": [
         "ChatGPT",
         "Claude"
+      ]
+    },
+    {
+      "name": "SALT Service Co",
+      "engines": [
+        "ChatGPT",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "AC Electric",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Fox Service Company",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Mister Sparky of Austin",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
       "name": "Mr. Electric of Austin",
       "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Astral Electric",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Austin Electricians",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "DC Electric",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dial One Electrical Services",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Global Electric Services",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Irwin Electric",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Keil Electric",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Mister Sparky",
-      "engines": [
         "Claude"
-      ]
-    },
-    {
-      "name": "Mister Sparky Austin",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Texas Electric and Light",
-      "engines": [
-        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 11
 }

@@ -3,47 +3,34 @@
   "city": "tampa-fl",
   "cityLabel": "Tampa, FL",
   "query": "Best pest control company in Tampa, FL for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Bingham Pest Control",
-        "Turner Pest Control",
+        "Orkin Pest Control",
         "Terminix",
-        "Haskell Termite & Pest Control",
-        "Cross Pest Control of Tampa"
+        "Hawx Pest Control",
+        "Rick Ricker Termite & Pest Control Inc",
+        "Bingham Pest Control"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Bingham Pest Control",
-        "Turner Pest Control",
-        "Cross Pest Control of Tampa",
-        "Haskell Termite & Pest Control",
-        "Terminix"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Bingham Pest Control",
-        "Turner Pest Control",
+        "Rick Ricker Termite & Pest Control Inc",
         "Terminix",
-        "Haskell Termite & Pest Control",
-        "Cross Pest Control of Tampa"
+        "Clear Pest Pros of Clearwater",
+        "Anti-Pesto Bug Killers"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Terminix",
         "Best Termite & Pest Control, Inc",
-        "The Rodent Pros",
-        "Greenhouse Termite and Pest Control",
-        "Tier 1 Pest Solutions",
-        "Chet’s Termite & Pest Management"
+        "Massey Services",
+        "Terminix",
+        "Truly Nolen"
       ]
     }
   ],
@@ -53,40 +40,20 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Bingham Pest Control",
+      "name": "Rick Ricker Termite & Pest Control Inc",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Cross Pest Control of Tampa",
+      "name": "Anti-Pesto Bug Killers",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Haskell Termite & Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Turner Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
@@ -96,29 +63,41 @@
       ]
     },
     {
-      "name": "Chet’s Termite & Pest Management",
+      "name": "Bingham Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Clear Pest Pros of Clearwater",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Hawx Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Massey Services",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Greenhouse Termite and Pest Control",
+      "name": "Orkin Pest Control",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "The Rodent Pros",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Tier 1 Pest Solutions",
+      "name": "Truly Nolen",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 13
 }

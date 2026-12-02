@@ -3,146 +3,90 @@
   "city": "orlando-fl",
   "cityLabel": "Orlando, FL",
   "query": "Top personal injury lawyer in Orlando, FL with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "C. Richard Newsome, Esq",
-        "Todd Miner, Esq",
-        "John C. Willis IV, Esq",
-        "Steven Maher, Esq",
-        "Juan J. Cordero, Esq"
+        "James O. Cunningham",
+        "Morgan & Morgan",
+        "Coye Law Firm",
+        "Spetsas Buist"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Newsome Law, P.A",
-        "Todd Miner Law",
-        "Maher Law Firm",
-        "John C. Willis IV",
-        "NeJame Law"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Newsome Law, P.A",
-        "Maher Law Firm",
-        "John C. Willis IV, P.A"
+        "C. Richard Newsome, Esq",
+        "Morgan & Morgan",
+        "John Elliott Leighton"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Dan Newlin Injury Attorneys",
-        "Law Offices of James O. Cunningham, P.A",
-        "Orlando Injury Law Firm",
-        "Emery Brett Ledger",
-        "Wooten, Kimbrough, Damaso, and Dennis, P.A"
+        "Weston & Pape Injury & Accident Lawyers",
+        "Spetsas Buist Personal Injury & Car Accident Lawyers",
+        "The Jaspon Firm Accident Injury Lawyer"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Maher Law Firm",
+      "name": "Morgan & Morgan",
       "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Newsome Law, P.A",
-      "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "C. Richard Newsome, Esq",
       "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Coye Law Firm",
+      "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Dan Newlin Injury Attorneys",
+      "name": "James O. Cunningham",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Emery Brett Ledger",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "John C. Willis IV",
+      "name": "John Elliott Leighton",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "John C. Willis IV, Esq",
+      "name": "Spetsas Buist",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "John C. Willis IV, P.A",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Juan J. Cordero, Esq",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Law Offices of James O. Cunningham, P.A",
+      "name": "Spetsas Buist Personal Injury & Car Accident Lawyers",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "NeJame Law",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Orlando Injury Law Firm",
+      "name": "The Jaspon Firm Accident Injury Lawyer",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Steven Maher, Esq",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Todd Miner Law",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Todd Miner, Esq",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Wooten, Kimbrough, Damaso, and Dennis, P.A",
+      "name": "Weston & Pape Injury & Accident Lawyers",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 10
 }

@@ -3,132 +3,112 @@
   "city": "atlanta-ga",
   "cityLabel": "Atlanta, GA",
   "query": "Who is the most reliable emergency plumber in Atlanta, GA for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "R.S. Andrews",
-        "Plumb Works",
+        "Emergency Plumber Atlanta Kings",
+        "Atlanta Plumbing & Drain",
+        "Peach Plumbing & Drain",
+        "Atlantis Plumbing",
         "Fix & Flow Plumbing Co",
-        "Roto-Rooter",
-        "Atlantis Plumbing LLC",
-        "Deep Dive Plumbing & Drain LLC"
+        "Roto-Rooter"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Emergency Plumber Atlanta Kings",
+        "Atlantis Plumbing",
+        "Atlanta Plumbing & Drain",
         "Fix & Flow Plumbing Co",
-        "R.S. Andrews",
-        "Roto-Rooter",
-        "Plumb Works"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "R.S. Andrews",
-        "Fix & Flow Plumbing Co",
-        "Roto-Rooter",
         "Plumb Works",
-        "Plumbing Express",
-        "Zippy Plumber"
+        "R.S. Andrews"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Roto‑Rooter",
-        "Atlantis Plumbing",
-        "Rodeo Plumbing of Atlanta",
-        "Plumb Works Inc",
-        "Allgood Plumbing"
+        "Royal Flush Plumbing",
+        "RooterPLUS!",
+        "Roto-Rooter",
+        "Dalmatian Plumbing"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Roto-Rooter",
+      "name": "Atlanta Plumbing & Drain",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Atlantis Plumbing",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Emergency Plumber Atlanta Kings",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Fix & Flow Plumbing Co",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Roto-Rooter",
+      "engines": [
+        "ChatGPT",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dalmatian Plumbing",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Peach Plumbing & Drain",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
       "name": "Plumb Works",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "R.S. Andrews",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Allgood Plumbing",
+      "name": "RooterPLUS!",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Atlantis Plumbing",
+      "name": "Royal Flush Plumbing",
       "engines": [
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Atlantis Plumbing LLC",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Deep Dive Plumbing & Drain LLC",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Plumb Works Inc",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Plumbing Express",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Rodeo Plumbing of Atlanta",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Zippy Plumber",
-      "engines": [
-        "Gemini"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 16
 }

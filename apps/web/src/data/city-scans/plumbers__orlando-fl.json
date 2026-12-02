@@ -3,47 +3,34 @@
   "city": "orlando-fl",
   "cityLabel": "Orlando, FL",
   "query": "Who is the most reliable emergency plumber in Orlando, FL for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Pompa Plumbing Group",
-        "J&G Plumbing",
         "Choice Plumbing Orlando",
         "Harvey Baker Plumbing, Inc",
-        "Blessed Solutions Plumbing"
+        "J&G Plumbing",
+        "The Leak Doctor Inc",
+        "Hers & His Plumbing Services"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Choice Plumbing Orlando",
-        "J&G Plumbing",
-        "Pompa Plumbing Group",
-        "Blessed Solutions Plumbing",
-        "Harvey Baker Plumbing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Choice Plumbing Orlando",
-        "Blessed Solutions Plumbing (BSP1 Plumbing)",
-        "Roto-Rooter",
         "Harvey Baker Plumbing, Inc",
-        "J&G Plumbing",
-        "The Leak Doctor Inc"
+        "Jeff's Kitchen Bath & Beyond",
+        "Greenway Plumbing Services"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Roto-Rooter Plumbing & Water Cleanup",
-        "Harvey Baker Plumbing",
-        "Benjamin Franklin Plumbing of Orlando",
-        "Mr. Rooter Plumbing of Orlando",
-        "Swift Brothers"
+        "Brownie’s, A Wind River Company",
+        "Shamrock Plumbing",
+        "Roto-Rooter",
+        "Benjamin Franklin Plumbing"
       ]
     }
   ],
@@ -52,78 +39,60 @@
       "name": "Choice Plumbing Orlando",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "J&G Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Blessed Solutions Plumbing",
-      "engines": [
-        "ChatGPT",
         "Claude"
-      ]
-    },
-    {
-      "name": "Harvey Baker Plumbing",
-      "engines": [
-        "Claude",
-        "Perplexity"
       ]
     },
     {
       "name": "Harvey Baker Plumbing, Inc",
       "engines": [
         "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Pompa Plumbing Group",
-      "engines": [
-        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Benjamin Franklin Plumbing of Orlando",
+      "name": "Benjamin Franklin Plumbing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Blessed Solutions Plumbing (BSP1 Plumbing)",
+      "name": "Brownie’s, A Wind River Company",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Mr. Rooter Plumbing of Orlando",
+      "name": "Greenway Plumbing Services",
       "engines": [
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Hers & His Plumbing Services",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "J&G Plumbing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Jeff's Kitchen Bath & Beyond",
+      "engines": [
+        "Claude"
       ]
     },
     {
       "name": "Roto-Rooter",
       "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Swift Brothers",
+      "name": "Shamrock Plumbing",
       "engines": [
         "Perplexity"
       ]
@@ -131,9 +100,9 @@
     {
       "name": "The Leak Doctor Inc",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 13
 }

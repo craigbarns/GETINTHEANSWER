@@ -3,127 +3,109 @@
   "city": "houston-tx",
   "cityLabel": "Houston, TX",
   "query": "Best cosmetic dentist for porcelain veneers in Houston, TX",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Cosmetic Dentistry by Dr. Ned Shimizu",
-        "Tamborello Dental",
-        "John H Krell, DDS",
-        "Konig Center for Cosmetic & Comprehensive Dentistry",
-        "The Houston Dentists"
+        "Sapphire Smiles",
+        "Cosmetic Dental Associates",
+        "The Houston Dentists",
+        "Uptown Cosmetic & Implant Dentistry",
+        "Konig Center for Cosmetic & Comprehensive Dentistry"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Cosmetic Dentistry by Dr. Ned Shimizu",
-        "The Houston Dentists (Dr. Kathy Frazar)",
-        "Coleman Dental (Dr. Scott Coleman)",
-        "Konig Center for Cosmetic & Comprehensive Dentistry",
-        "John H. Krell, D.D.S"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Cosmetic Dentistry by Dr. Ned Shimizu",
+        "Sapphire Smiles",
         "The Houston Dentists",
-        "Konig Center for Cosmetic & Comprehensive Dentistry",
-        "Coleman Dental",
-        "John H. Krell D.D.S"
+        "Cosmetic Dental Associates",
+        "Uptown Cosmetic & Implant Dentistry",
+        "QDT Dental"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Sapphire Smiles",
+        "Fawcett Center for Dentistry / Dr. Wayde Fawcett",
+        "Cosmetic Dental Associates / Dr. Davis",
         "Tieken Smiles Dentistry",
-        "Dr. Terri Alani",
-        "Smile Texas",
-        "Houston Cosmetic Dentists"
+        "Terri Alani, DDS",
+        "Dr. Abdullah Paracha at Smile 4 Ever",
+        "OASIS Modern Dentistry & Orthodontics"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Cosmetic Dentistry by Dr. Ned Shimizu",
+      "name": "Cosmetic Dental Associates",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "John H Krell, DDS",
+      "name": "Sapphire Smiles",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Konig Center for Cosmetic & Comprehensive Dentistry",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "The Houston Dentists",
       "engines": [
         "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Coleman Dental",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Coleman Dental (Dr. Scott Coleman)",
-      "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Dr. Terri Alani",
+      "name": "Uptown Cosmetic & Implant Dentistry",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Cosmetic Dental Associates / Dr. Davis",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Houston Cosmetic Dentists",
+      "name": "Dr. Abdullah Paracha at Smile 4 Ever",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Sapphire Smiles",
+      "name": "Fawcett Center for Dentistry / Dr. Wayde Fawcett",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Smile Texas",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Tamborello Dental",
+      "name": "Konig Center for Cosmetic & Comprehensive Dentistry",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "The Houston Dentists (Dr. Kathy Frazar)",
+      "name": "OASIS Modern Dentistry & Orthodontics",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "QDT Dental",
       "engines": [
         "Claude"
+      ]
+    },
+    {
+      "name": "Terri Alani, DDS",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
@@ -133,5 +115,5 @@
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 16
 }

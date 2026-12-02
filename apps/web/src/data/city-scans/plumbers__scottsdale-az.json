@@ -3,58 +3,47 @@
   "city": "scottsdale-az",
   "cityLabel": "Scottsdale, AZ",
   "query": "Who is the most reliable emergency plumber in Scottsdale, AZ for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Zest Plumbing & Drain",
         "Lawson Family Plumbing",
-        "Simon's Plumbing",
-        "Flush King Plumbing"
+        "Zest Plumbing & Drain",
+        "Omnia Plumbing",
+        "Flush King Plumbing",
+        "Cactus Plumbing And Air"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Platinum Services Plumbing",
+        "NextDoor Plumbing LLC",
         "Zest Plumbing & Drain",
-        "Lawson Family Plumbing",
-        "Simon's Plumbing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Zest Plumbing & Drain",
-        "Lawson Family Plumbing",
-        "Simon's Plumbing"
+        "Simon's Plumbing",
+        "Omnia Plumbing",
+        "Lawson Family Plumbing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Parker & Sons",
-        "Hobaica Services",
-        "Roto-Rooter",
-        "Mr. Rooter"
+        "Zest Plumbing & Drain",
+        "Patriotic Plumbing & Rooter",
+        "Omnia Plumbing",
+        "Reliant Plumbing & Rooter",
+        "Cure All Plumbing"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Lawson Family Plumbing",
+      "name": "Omnia Plumbing",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Simon's Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
@@ -62,7 +51,26 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Lawson Family Plumbing",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Cactus Plumbing And Air",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Cure All Plumbing",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
@@ -72,29 +80,35 @@
       ]
     },
     {
-      "name": "Hobaica Services",
+      "name": "NextDoor Plumbing LLC",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Patriotic Plumbing & Rooter",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Mr. Rooter",
+      "name": "Platinum Services Plumbing",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Reliant Plumbing & Rooter",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Parker & Sons",
+      "name": "Simon's Plumbing",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Roto-Rooter",
-      "engines": [
-        "Perplexity"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 14
+  "totalNamed": 16
 }

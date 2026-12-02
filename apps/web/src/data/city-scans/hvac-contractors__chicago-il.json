@@ -3,146 +3,132 @@
   "city": "chicago-il",
   "cityLabel": "Chicago, IL",
   "query": "Who offers 24/7 emergency AC repair near me in Chicago, IL?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "All Temp Heating & Air Conditioning",
-        "Five Star HVAC Chicago",
-        "King Heating",
-        "SAVA HVAC",
-        "Bernie's Heating & A/C"
+        "Guardian Heating & Cooling",
+        "Power 24/7 Heating & Cooling",
+        "Deljo Heating, Cooling & Plumbing",
+        "Browns Heating & Cooling",
+        "MODERN HVAC TECHNOLOGY",
+        "Five Star HVAC Chicago"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "All Temp Heating & Air Conditioning",
-        "King Heating",
-        "Five Star HVAC Chicago",
-        "SAVA HVAC",
-        "Bernie's Heating & A/C"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "All Temp Heating & Air Conditioning",
-        "King Heating",
-        "Five Star HVAC Chicago",
-        "SAVA HVAC",
-        "Bernie's Heating & A/C Service"
+        "Engler",
+        "Four Seasons Heating, Air Conditioning, Plumbing, Electric",
+        "SAVA HVAC & Appliance Repair",
+        "Green Air Care",
+        "Heatmasters Heating & Cooling"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Deljo Heating & Cooling",
-        "American Weathermakers",
-        "Heatmasters",
-        "Chicago HVAC Repair Doctor",
-        "Citywide Emergency HVAC Service",
-        "BESCO Air",
-        "Four Seasons Heating and Air Conditioning",
-        "G & R Heating and Air"
+        "Service Experts Chicago",
+        "Browns Heating & Cooling",
+        "Four Seasons Heating & Cooling",
+        "Eco Temp HVAC",
+        "Deljo Heating"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "All Temp Heating & Air Conditioning",
+      "name": "Browns Heating & Cooling",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Deljo Heating",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Deljo Heating, Cooling & Plumbing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Eco Temp HVAC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Engler",
+      "engines": [
+        "Claude"
       ]
     },
     {
       "name": "Five Star HVAC Chicago",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "King Heating",
+      "name": "Four Seasons Heating & Cooling",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "SAVA HVAC",
+      "name": "Four Seasons Heating, Air Conditioning, Plumbing, Electric",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Bernie's Heating & A/C",
-      "engines": [
-        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "American Weathermakers",
+      "name": "Green Air Care",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "BESCO Air",
+      "name": "Guardian Heating & Cooling",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Bernie's Heating & A/C Service",
+      "name": "Heatmasters Heating & Cooling",
       "engines": [
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Chicago HVAC Repair Doctor",
+      "name": "MODERN HVAC TECHNOLOGY",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Citywide Emergency HVAC Service",
+      "name": "Power 24/7 Heating & Cooling",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Deljo Heating & Cooling",
+      "name": "SAVA HVAC & Appliance Repair",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Four Seasons Heating and Air Conditioning",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "G & R Heating and Air",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Heatmasters",
+      "name": "Service Experts Chicago",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 16
 }

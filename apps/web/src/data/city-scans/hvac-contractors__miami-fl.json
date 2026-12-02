@@ -3,56 +3,49 @@
   "city": "miami-fl",
   "cityLabel": "Miami, FL",
   "query": "Who offers 24/7 emergency AC repair near me in Miami, FL?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "BH Brothers Air Solutions",
+        "AirWise",
+        "HVACOSTA",
         "Colder of Miami",
-        "Prestige Plumbing, LLC",
-        "One Hour Air Conditioning & Heating® of Miami",
-        "Crestline HVAC Miami",
-        "24 Hr Air Service, Inc"
+        "Green Air Innovations"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "BH Brothers Air Solutions",
+        "HVACOSTA",
+        "AirWise",
         "Colder of Miami",
-        "Prestige Plumbing, LLC",
-        "Crestline HVAC Miami",
-        "One Hour Heating & Air Conditioning of Miami",
-        "24 Hr Air Service, Inc"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Prestige Plumbing, LLC",
-        "One Hour Air Conditioning & Heating of Miami",
-        "Colder of Miami",
-        "Crestline HVAC Miami",
-        "24 Hr Air Service, Inc"
+        "Green Air Innovations"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "BH Brothers Air Solutions",
+        "Emergency AC Corp",
+        "Colder of Miami",
+        "FrostMasters",
+        "24/7 Air Conditioning Service",
+        "Direct Air",
         "Sunny Bliss",
-        "HVAC Loyalty",
-        "One Hour® of Miami",
-        "Weathermakers",
-        "Coldlife AC"
+        "Miami Air Conditioning Repair"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "24 Hr Air Service, Inc",
+      "name": "BH Brothers Air Solutions",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
@@ -60,52 +53,56 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Crestline HVAC Miami",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Prestige Plumbing, LLC",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "One Hour Air Conditioning & Heating® of Miami",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Coldlife AC",
-      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "HVAC Loyalty",
+      "name": "AirWise",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "One Hour Heating & Air Conditioning of Miami",
-      "engines": [
+        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "One Hour® of Miami",
+      "name": "Green Air Innovations",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "HVACOSTA",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "24/7 Air Conditioning Service",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Direct Air",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Emergency AC Corp",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "FrostMasters",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Miami Air Conditioning Repair",
       "engines": [
         "Perplexity"
       ]
@@ -115,13 +112,7 @@
       "engines": [
         "Perplexity"
       ]
-    },
-    {
-      "name": "Weathermakers",
-      "engines": [
-        "Perplexity"
-      ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 18
 }

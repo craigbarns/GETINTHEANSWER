@@ -3,140 +3,125 @@
   "city": "tampa-fl",
   "cityLabel": "Tampa, FL",
   "query": "Top personal injury lawyer in Tampa, FL with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Dennis Hernandez Injury Attorneys",
-        "Farah & Farah",
-        "Fernandez Law Group",
-        "Jessica C. Fernandez, P.A"
+        "Harmon Parker Law",
+        "Robert D. Sparks",
+        "Morgan & Morgan",
+        "Fernandez Firm Medical Malpractice Attorneys"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Dennis Hernandez Injury Attorneys",
-        "The Fernandez Law Group",
-        "Team Farah",
-        "MANEY | GORDON Trial Lawyers"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dennis Hernandez Injury Attorneys",
-        "The Fernandez Law Group",
-        "TampaLaw.com",
-        "Jessica C. Fernandez, P.A",
-        "Farah & Farah"
+        "Hancock Injury Attorneys",
+        "Morgan & Morgan",
+        "Christopher Ligori & Associates"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Martin J. Hernandez, P.A",
-        "Matthews Injury Law",
-        "The Yerrid Law Firm, P.A",
-        "Farah & Farah",
-        "Alexander T. Lewis / TampaLaw.com",
-        "Alley, Clark & Greiwe",
-        "Jack Gordon / MANEY | GORDON Trial Lawyers"
+        "Swope, Rodante, Newsome & Steinberg",
+        "Jack Gordon",
+        "Jason M. Melton",
+        "Robert G. Whittel",
+        "Jason Turchin",
+        "Maria Corvaia O'Donnell",
+        "Ross A. Jurewitz",
+        "C. Todd Alley"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Dennis Hernandez Injury Attorneys",
+      "name": "Morgan & Morgan",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Farah & Farah",
-      "engines": [
-        "ChatGPT",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Jessica C. Fernandez, P.A",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "The Fernandez Law Group",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Alexander T. Lewis / TampaLaw.com",
+      "name": "C. Todd Alley",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Alley, Clark & Greiwe",
+      "name": "Christopher Ligori & Associates",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Fernandez Law Group",
+      "name": "Fernandez Firm Medical Malpractice Attorneys",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Jack Gordon / MANEY | GORDON Trial Lawyers",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "MANEY | GORDON Trial Lawyers",
+      "name": "Hancock Injury Attorneys",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Martin J. Hernandez, P.A",
+      "name": "Harmon Parker Law",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Jack Gordon",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Matthews Injury Law",
+      "name": "Jason M. Melton",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "TampaLaw.com",
+      "name": "Jason Turchin",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Team Farah",
+      "name": "Maria Corvaia O'Donnell",
       "engines": [
-        "Claude"
+        "Perplexity"
       ]
     },
     {
-      "name": "The Yerrid Law Firm, P.A",
+      "name": "Robert D. Sparks",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Robert G. Whittel",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Ross A. Jurewitz",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Swope, Rodante, Newsome & Steinberg",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 15
 }

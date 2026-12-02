@@ -3,125 +3,72 @@
   "city": "denver-co",
   "cityLabel": "Denver, CO",
   "query": "Who is the most reliable emergency plumber in Denver, CO for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Roto-Rooter Plumbing & Water Cleanup",
         "Emergency Plumbers Denver LLC",
-        "A Better Plumber (an Absolute Plumbing Company)",
         "King Family Plumbing & HVAC",
-        "Hyper Flow Service"
+        "A Better Plumber (an Absolute Plumbing Company)",
+        "Done!",
+        "Rooter Town Plumbing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "King Family Plumbing & HVAC",
-        "A Better Plumber",
-        "Hyper Flow Service",
-        "King Rooter & Plumbing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Roto-Rooter Plumbing & Water Cleanup",
         "King Rooter & Plumbing",
-        "Hyper Flow Service Company",
-        "A Better Plumber (an Absolute Plumbing Company)",
-        "King Family Plumbing & HVAC",
-        "bluefrog Plumbing + Drain of Denver",
-        "Emergency Plumbers Denver LLC",
-        "Rooter Town Plumbing"
+        "Hyper Flow Service",
+        "Done!",
+        "Roto-Rooter"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Roto-Rooter (Denver)",
-        "Plumbline Services",
-        "Plumb Pros Inc",
-        "Blue Sky Plumbing",
+        "Plumbline",
         "Mr. Rooter Plumbing of Denver",
-        "Limelight Services",
-        "Colorado WaterWorks"
+        "Spartan Plumbing"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "King Family Plumbing & HVAC",
+      "name": "Done!",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "A Better Plumber (an Absolute Plumbing Company)",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
       "name": "Emergency Plumbers Denver LLC",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
       "name": "Hyper Flow Service",
       "engines": [
-        "ChatGPT",
         "Claude"
+      ]
+    },
+    {
+      "name": "King Family Plumbing & HVAC",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
       "name": "King Rooter & Plumbing",
       "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "A Better Plumber",
-      "engines": [
         "Claude"
-      ]
-    },
-    {
-      "name": "Blue Sky Plumbing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Colorado WaterWorks",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Hyper Flow Service Company",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Limelight Services",
-      "engines": [
-        "Perplexity"
       ]
     },
     {
@@ -131,13 +78,7 @@
       ]
     },
     {
-      "name": "Plumb Pros Inc",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Plumbline Services",
+      "name": "Plumbline",
       "engines": [
         "Perplexity"
       ]
@@ -145,21 +86,21 @@
     {
       "name": "Rooter Town Plumbing",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Roto-Rooter (Denver)",
+      "name": "Roto-Rooter",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Spartan Plumbing",
       "engines": [
         "Perplexity"
       ]
-    },
-    {
-      "name": "bluefrog Plumbing + Drain of Denver",
-      "engines": [
-        "Gemini"
-      ]
     }
   ],
-  "totalNamed": 24
+  "totalNamed": 12
 }

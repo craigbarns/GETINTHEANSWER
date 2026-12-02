@@ -3,115 +3,112 @@
   "city": "chicago-il",
   "cityLabel": "Chicago, IL",
   "query": "Best independent auto repair shop in Chicago, IL for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Euro Auto Plex, Inc",
-        "European Auto Ltd",
-        "J and A Automotive",
-        "VFC Engineering",
-        "Midwest Performance Cars"
+        "European American Motors",
+        "Private Volvo Mechanic",
+        "Bimmer Car Care",
+        "Autonology Motor Service",
+        "Cantic Auto Repair"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "J and A Automotive",
+        "European American Motors",
+        "Private Volvo Mechanic",
+        "Autonology Motor Service",
+        "Bimmer Car Care",
         "VFC Engineering",
-        "Euro Auto Plex, Inc",
-        "European Auto Ltd",
-        "E & J Foreign Cars Ltd"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Midwest Performance Cars",
-        "Autonology",
-        "Euro Auto Plex, Inc",
-        "J and A Automotive",
-        "European Auto Ltd"
+        "Midwest Performance Cars"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Midwest Performance Cars",
-        "European Auto Ltd",
-        "Melbar Foreign Cars",
         "Autonology",
-        "E & J Foreign Cars"
+        "Chicago Motors",
+        "J and A Automotive",
+        "Euro Auto Plex"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "European Auto Ltd",
+      "name": "Autonology Motor Service",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Euro Auto Plex, Inc",
+      "name": "Bimmer Car Care",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "J and A Automotive",
+      "name": "European American Motors",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Midwest Performance Cars",
       "engines": [
-        "ChatGPT",
-        "Gemini",
+        "Claude",
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Private Volvo Mechanic",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Autonology",
       "engines": [
-        "Gemini",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Cantic Auto Repair",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Chicago Motors",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Euro Auto Plex",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "J and A Automotive",
+      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "VFC Engineering",
       "engines": [
-        "ChatGPT",
         "Claude"
-      ]
-    },
-    {
-      "name": "E & J Foreign Cars",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "E & J Foreign Cars Ltd",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Melbar Foreign Cars",
-      "engines": [
-        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 16
 }

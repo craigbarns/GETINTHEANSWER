@@ -3,127 +3,110 @@
   "city": "scottsdale-az",
   "cityLabel": "Scottsdale, AZ",
   "query": "Best chiropractor in Scottsdale, AZ for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Better Health Solutions LLC",
-        "Life Chiropractic AZ",
         "Ally Spine Center",
-        "Scottsdale Disc Center",
-        "Aligned Integrated Health"
+        "Aligned Integrated Health",
+        "The Joint Chiropractic",
+        "Better Health Solutions LLC",
+        "Kinetic Family Chiropractic"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Aligned Integrated Health",
         "Ally Spine Center",
-        "Better Health Solutions LLC",
-        "Life Chiropractic AZ"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
         "Aligned Integrated Health",
-        "Better Health Solutions LLC",
-        "Ally Spine Center",
-        "Life Chiropractic AZ",
-        "Scottsdale Disc Center"
+        "Peak & Valley Chiropractic",
+        "The Joint Chiropractic",
+        "Better Health Solutions LLC"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Ally Spine Center",
-        "Hudson Chiropractic",
-        "Peak & Valley Chiropractic",
-        "Arizona Chiropractic & Holistic Health Center",
-        "Price Chiropractic",
-        "Maynard Chiropractic & Wellness Center",
-        "The Healing Joint"
+        "Dr. Abbas Khayami at Better Health Solutions",
+        "Dr. Jordan Kopcio",
+        "Dr. Scott Busker",
+        "Dr. Daniel Secrest",
+        "Dr. Chance Moore"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Ally Spine Center",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
       "name": "Aligned Integrated Health",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Ally Spine Center",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Better Health Solutions LLC",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Life Chiropractic AZ",
+      "name": "The Joint Chiropractic",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Scottsdale Disc Center",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Arizona Chiropractic & Holistic Health Center",
+      "name": "Dr. Abbas Khayami at Better Health Solutions",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Hudson Chiropractic",
+      "name": "Dr. Chance Moore",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Maynard Chiropractic & Wellness Center",
+      "name": "Dr. Daniel Secrest",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Jordan Kopcio",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Scott Busker",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Kinetic Family Chiropractic",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
       "name": "Peak & Valley Chiropractic",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Price Chiropractic",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "The Healing Joint",
-      "engines": [
-        "Perplexity"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 15
 }

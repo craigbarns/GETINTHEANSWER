@@ -3,15 +3,14 @@
   "city": "miami-fl",
   "cityLabel": "Miami, FL",
   "query": "Who is the most reliable emergency plumber in Miami, FL for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Roto-Rooter Plumbing & Water Cleanup",
         "Main Plumbing Services",
-        "Miami 24/7 Plumbing",
-        "Emergency Plumbing Repair"
+        "Roto-Rooter Plumbing & Water Cleanup",
+        "Miami 24/7 Plumbing"
       ]
     },
     {
@@ -19,26 +18,15 @@
       "businesses": [
         "Main Plumbing Services",
         "Roto-Rooter Plumbing & Water Cleanup",
-        "Miami 24/7 Plumbing",
-        "Oasis Plumbing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Main Plumbing Services",
-        "Roto-Rooter Plumbing & Water Cleanup",
-        "Miami 24/7 Plumbing - Miami Emergency Plumbers",
-        "Diamond Plumbing",
-        "Cutler Bay Plumbing",
-        "Sunny Bliss Plumbing & Air"
+        "Miami 24/7 Plumbing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Main Plumbing Services",
-        "Roto-Rooter Plumbing & Water Cleanup"
+        "The Plumbers FL",
+        "Miami 24/7 Plumbing"
       ]
     }
   ],
@@ -48,16 +36,6 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
@@ -65,45 +43,23 @@
       "name": "Miami 24/7 Plumbing",
       "engines": [
         "ChatGPT",
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "engines": [
+        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Cutler Bay Plumbing",
+      "name": "The Plumbers FL",
       "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Diamond Plumbing",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Emergency Plumbing Repair",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Miami 24/7 Plumbing - Miami Emergency Plumbers",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Oasis Plumbing",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Sunny Bliss Plumbing & Air",
-      "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 9
 }

@@ -3,139 +3,126 @@
   "city": "scottsdale-az",
   "cityLabel": "Scottsdale, AZ",
   "query": "Best pest control company in Scottsdale, AZ for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Bill's Pest Termite Control",
+        "CAPE Pest Control",
+        "Moxie Pest Control",
+        "Cummings Termite & Pest Control",
         "Terminix",
-        "Atomic Pest Control",
-        "Green Home Pest Control",
-        "Uni-Tech Pest Control"
+        "Orkin",
+        "Arizona Termite Specialists",
+        "ACTION Termite & Pest Control"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Bill's Pest Termite Control",
-        "Cummings Pest Control",
-        "Green Home Pest Control",
-        "Atomic Pest Control"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Bill's Pest Termite Control",
+        "CAPE Pest Control",
+        "Moxie Pest Control",
+        "Cimex Control Pest Management",
+        "Atomic Pest Control - Scottsdale",
+        "Arizona Termite Specialists, LLC",
         "Terminix",
-        "Atomic Pest Control",
-        "Green Home Pest Control",
-        "Uni-Tech Pest Control"
+        "Orkin",
+        "Cummings Termite & Pest"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Orange Pest Control",
-        "Urban Desert Pest Control",
-        "Insectek Pest Solutions",
-        "Poor Boy Termite Control",
         "Arizona Termite Specialists",
-        "Orkin",
-        "Terminix",
-        "Truly Nolen"
+        "Killum Pest Control",
+        "Budget Brothers Termite & Pest Control"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Atomic Pest Control",
+      "name": "Arizona Termite Specialists",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Bill's Pest Termite Control",
+      "name": "CAPE Pest Control",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Green Home Pest Control",
+      "name": "Moxie Pest Control",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Orkin",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Terminix",
       "engines": [
         "ChatGPT",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Uni-Tech Pest Control",
+      "name": "ACTION Termite & Pest Control",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Arizona Termite Specialists",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Cummings Pest Control",
+      "name": "Arizona Termite Specialists, LLC",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Insectek Pest Solutions",
+      "name": "Atomic Pest Control - Scottsdale",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Budget Brothers Termite & Pest Control",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Orange Pest Control",
+      "name": "Cimex Control Pest Management",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Orkin",
+      "name": "Cummings Termite & Pest",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Poor Boy Termite Control",
+      "name": "Cummings Termite & Pest Control",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Truly Nolen",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Urban Desert Pest Control",
+      "name": "Killum Pest Control",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 22
+  "totalNamed": 18
 }

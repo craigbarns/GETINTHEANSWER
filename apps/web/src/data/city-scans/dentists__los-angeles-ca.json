@@ -3,100 +3,108 @@
   "city": "los-angeles-ca",
   "cityLabel": "Los Angeles, CA",
   "query": "Best cosmetic dentist for porcelain veneers in Los Angeles, CA",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Dr. Jon Marashi",
-        "Dr. Dani B",
-        "Brentwood Dentistry",
-        "Avenue Dental"
+        "Bill Dorfman, DDS",
+        "Smile L.A. Downtown Modern Dentistry",
+        "Dr. Arthur A. Kezian, DDS",
+        "Shervin M. Louie, DDS",
+        "Cosmetic Dental of Westwood"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Dr. Jon Marashi",
-        "Dr. Anthony Mobasser",
-        "Dr. Bill Dorfman"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dr. Jon Marashi",
-        "Zakhor Dental Group",
-        "Brentwood Dentistry"
+        "Bill Dorfman, DDS",
+        "Dr. Dani B",
+        "Shervin M. Louie, DDS",
+        "Asaro Dental Aesthetics",
+        "Smile L.A. Downtown Modern Dentistry",
+        "Sherman Oaks Dental Aesthetics"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Dr. Bill Dorfman",
-        "Dr. Kevin Sands",
         "Dr. Jon Marashi",
-        "Dr. Dani B",
+        "Dr. Bill Dorfman",
         "Dr. Anthony Mobasser"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Dr. Jon Marashi",
+      "name": "Bill Dorfman, DDS",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Brentwood Dentistry",
+      "name": "Shervin M. Louie, DDS",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Smile L.A. Downtown Modern Dentistry",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Asaro Dental Aesthetics",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Cosmetic Dental of Westwood",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
       "name": "Dr. Anthony Mobasser",
       "engines": [
-        "Claude",
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Arthur A. Kezian, DDS",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
       "name": "Dr. Bill Dorfman",
       "engines": [
-        "Claude",
         "Perplexity"
       ]
     },
     {
       "name": "Dr. Dani B",
       "engines": [
-        "ChatGPT",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Avenue Dental",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Dr. Kevin Sands",
+      "name": "Dr. Jon Marashi",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Zakhor Dental Group",
+      "name": "Sherman Oaks Dental Aesthetics",
       "engines": [
-        "Gemini"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 15
+  "totalNamed": 14
 }

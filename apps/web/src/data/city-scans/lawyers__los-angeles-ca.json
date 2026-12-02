@@ -3,101 +3,57 @@
   "city": "los-angeles-ca",
   "cityLabel": "Los Angeles, CA",
   "query": "Top personal injury lawyer in Los Angeles, CA with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Brian Panish",
-        "Scott J. Corwin",
-        "Garo Mardirossian",
-        "Andrew Ellis",
-        "Jacoby & Meyers"
+        "Panish Law",
+        "Taylor & Ring",
+        "Mendez & Sanchez",
+        "Howell Law Firm"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Brian Panish",
-        "Garo Mardirossian",
-        "Scott J. Corwin",
-        "Andrew Ellis",
-        "Jacoby & Meyers"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Brian Panish",
-        "Garo Mardirossian",
-        "Scott J. Corwin",
-        "Andrew Ellis",
-        "Jacoby & Meyers"
+        "Panish | Shea | Ravipudi LLP",
+        "Mendez & Sanchez APC"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Panish | Shea | Ravipudi LLP",
-        "The Dominguez Firm",
-        "The Reeves Law Group",
-        "Haleh Shekarchian",
+        "Engstrom, Lipscomb & Lack",
+        "Bisnar Chase",
         "John C. Ye",
-        "Arash Khorsandi"
+        "Agemian Law Group"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Andrew Ellis",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Brian Panish",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Garo Mardirossian",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Jacoby & Meyers",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Scott J. Corwin",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Arash Khorsandi",
+      "name": "Agemian Law Group",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Haleh Shekarchian",
+      "name": "Bisnar Chase",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Engstrom, Lipscomb & Lack",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Howell Law Firm",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
@@ -107,23 +63,35 @@
       ]
     },
     {
+      "name": "Mendez & Sanchez",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Mendez & Sanchez APC",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Panish Law",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
       "name": "Panish | Shea | Ravipudi LLP",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "The Dominguez Firm",
+      "name": "Taylor & Ring",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "The Reeves Law Group",
-      "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 10
 }

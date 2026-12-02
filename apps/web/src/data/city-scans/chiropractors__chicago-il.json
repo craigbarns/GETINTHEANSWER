@@ -3,72 +3,75 @@
   "city": "chicago-il",
   "cityLabel": "Chicago, IL",
   "query": "Best chiropractor in Chicago, IL for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Chiropractic Chicago",
-        "Godo Chiropractic",
-        "Lakeside Spine & Wellness",
-        "Choice Chiropractic"
+        "Juarez Chiropractic",
+        "Chicago Chiropractor - Dr. Ingham",
+        "Division Chiropractic",
+        "Khan Chiropractic Clinic",
+        "Synergy Spine & Performance",
+        "Loop Spine & Sports Center",
+        "Dr. Elissa Grossman"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Godo Chiropractic",
         "Chiropractic Chicago",
+        "Advanced Spine & Sports Care",
+        "Juarez Chiropractic",
         "Lakeside Spine & Wellness",
-        "Choice Chiropractic"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Chiropractic Chicago",
-        "Godo Chiropractic",
-        "Lakeside Spine & Wellness"
+        "Khan Chiropractic Clinic",
+        "Synergy Spine & Performance",
+        "Division Chiropractic"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Lakeside Spine & Wellness",
-        "Chicago Spine & Stability",
-        "Advanced Spine & Sports Care",
-        "Chicago Chiropractic & Sports Medicine"
+        "Loop Spine & Sports Center",
+        "Dr. John Zrelak, DC",
+        "Dr. Anne Gordon, DC",
+        "Dr. Christina Knox, DC",
+        "Dr. Mary Huffman, DC, CCSP, DACO",
+        "Dr. Darren Hancock, DC"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Lakeside Spine & Wellness",
+      "name": "Division Chiropractic",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Juarez Chiropractic",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Khan Chiropractic Clinic",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Loop Spine & Sports Center",
+      "engines": [
+        "ChatGPT",
         "Perplexity"
       ]
     },
     {
-      "name": "Chiropractic Chicago",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Godo Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Choice Chiropractic",
+      "name": "Synergy Spine & Performance",
       "engines": [
         "ChatGPT",
         "Claude"
@@ -77,21 +80,63 @@
     {
       "name": "Advanced Spine & Sports Care",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Chicago Chiropractic & Sports Medicine",
+      "name": "Chicago Chiropractor - Dr. Ingham",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Chiropractic Chicago",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dr. Anne Gordon, DC",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Chicago Spine & Stability",
+      "name": "Dr. Christina Knox, DC",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Darren Hancock, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Elissa Grossman",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Dr. John Zrelak, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Mary Huffman, DC, CCSP, DACO",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Lakeside Spine & Wellness",
+      "engines": [
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 15
+  "totalNamed": 20
 }

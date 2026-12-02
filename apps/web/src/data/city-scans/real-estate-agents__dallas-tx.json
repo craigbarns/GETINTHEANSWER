@@ -3,153 +3,93 @@
   "city": "dallas-tx",
   "cityLabel": "Dallas, TX",
   "query": "Who is the best real estate agent to sell a luxury home in Dallas, TX?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Bryan Crawford - Briggs Freeman Sotheby’s International Realty",
-        "Christine Danuser - Danuser Rado Group at Compass",
-        "Ace Lahli - Lahli Porpino Group at Compass",
-        "Jeannie Anderson - Compass",
-        "Kelsey Bond - Tracy Tutor Team at Compass"
+        "Faisal Halum",
+        "Alex Perry",
+        "Perry Wisdom Barrett Narosov Team",
+        "Susan Baldwin"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Bryan Crawford - Briggs Freeman Sotheby's International Realty",
-        "Christine Danuser - Compass (Danuser Rado Group)",
-        "Ace Lahli - Compass (Lahli Porpino Group)",
-        "Jeannie Anderson - Compass",
-        "Kelsey Bond - Compass (Tracy Tutor Team)"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Bryan Crawford of Briggs Freeman Sotheby's International Realty",
-        "Christine Danuser of Compass",
-        "Ace Lahli of Compass",
-        "Jeannie Anderson of Compass",
-        "Kelsey Bond of Compass"
+        "Alex Perry",
+        "Perry Wisdom Barrett Narosov Team",
+        "Faisal Halum",
+        "Susan Baldwin",
+        "Tom Hughes"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Richard Alderman at Allie Beth Allman & Associates",
-        "Ben Caballero of HomesUSA.com",
-        "Susan Georgeson",
-        "Allie Beth Allman & Associates"
+        "Alex Perry",
+        "Damon Williamson",
+        "Hawkins Real Estate Group",
+        "Tom Hughes",
+        "Briggs Freeman Sotheby’s International Realty"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Bryan Crawford - Briggs Freeman Sotheby’s International Realty",
+      "name": "Alex Perry",
+      "engines": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Faisal Halum",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Jeannie Anderson - Compass",
+      "name": "Perry Wisdom Barrett Narosov Team",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Ace Lahli - Compass (Lahli Porpino Group)",
+      "name": "Susan Baldwin",
       "engines": [
+        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Ace Lahli - Lahli Porpino Group at Compass",
+      "name": "Tom Hughes",
       "engines": [
-        "ChatGPT"
+        "Claude",
+        "Perplexity"
       ]
     },
     {
-      "name": "Ace Lahli of Compass",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Allie Beth Allman & Associates",
+      "name": "Briggs Freeman Sotheby’s International Realty",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Ben Caballero of HomesUSA.com",
+      "name": "Damon Williamson",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Bryan Crawford of Briggs Freeman Sotheby's International Realty",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Christine Danuser - Compass (Danuser Rado Group)",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Christine Danuser - Danuser Rado Group at Compass",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Christine Danuser of Compass",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Jeannie Anderson of Compass",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Kelsey Bond - Compass (Tracy Tutor Team)",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Kelsey Bond - Tracy Tutor Team at Compass",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Kelsey Bond of Compass",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Richard Alderman at Allie Beth Allman & Associates",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Susan Georgeson",
+      "name": "Hawkins Real Estate Group",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 14
 }

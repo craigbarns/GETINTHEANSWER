@@ -3,43 +3,31 @@
   "city": "denver-co",
   "cityLabel": "Denver, CO",
   "query": "Who is the best licensed electrician in Denver, CO for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Done",
-        "Big Electric",
-        "Range Electric",
-        "The Electricians",
-        "Electric Doctor"
+        "Ironton Electric",
+        "Denver Electricians",
+        "The Speedy Electricians of Denver",
+        "Electrical Relief",
+        "Big Electric"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "The Electricians",
-        "Done",
-        "Big Electric",
-        "Range Electric"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "The Electricians",
-        "Done",
-        "Big Electric",
-        "Range Electric"
+        "Ironton Electric",
+        "Jumbo Electric",
+        "Big Electric"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "All Electric",
         "The Electricians",
-        "Electrical Relief",
-        "Big Electric",
-        "Nexus",
         "Piper Electric"
       ]
     }
@@ -49,38 +37,24 @@
       "name": "Big Electric",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Ironton Electric",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "All Electric",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "The Electricians",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Done",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Range Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Electric Doctor",
+      "name": "Denver Electricians",
       "engines": [
         "ChatGPT"
       ]
@@ -88,13 +62,13 @@
     {
       "name": "Electrical Relief",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Nexus",
+      "name": "Jumbo Electric",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
@@ -102,7 +76,19 @@
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "The Electricians",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "The Speedy Electricians of Denver",
+      "engines": [
+        "ChatGPT"
+      ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 11
 }

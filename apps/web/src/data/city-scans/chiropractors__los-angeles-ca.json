@@ -3,109 +3,108 @@
   "city": "los-angeles-ca",
   "cityLabel": "Los Angeles, CA",
   "query": "Best chiropractor in Los Angeles, CA for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Dr. Michael D. Sheps, D.C",
         "Dr. Steven Becker",
-        "Okhowat Chiropractic",
-        "Wilshire Center Chiropractic"
+        "ChiroLounge LA",
+        "Dr. Justin Dean, DC",
+        "Brentwood Spine & Sport",
+        "Fromer Chiropractic, Inc"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Dr. Steven Becker",
-        "Dr. Michael D. Sheps, D.C",
+        "Dr. Steven Becker Los Angeles Chiropractor",
+        "ChiroLounge LA",
+        "Dr. Justin Dean, DC",
         "Wilshire Center Chiropractic",
-        "Okhowat Chiropractic"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dr. Steven Becker",
-        "Dr. Michael D. Sheps",
-        "Dr. Okhowat",
-        "The LA Chiropractor",
-        "Wilshire Center Chiropractic"
+        "Elite Chiropractic Beverly Hills"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "The LA Chiropractor",
-        "WestWood Clinic",
         "Dr. Steven Becker",
-        "Chiropractic Care Center"
+        "The LA Chiropractor",
+        "United Spine Care",
+        "Dr. Michael Sheps"
       ]
     }
   ],
   "businesses": [
     {
+      "name": "ChiroLounge LA",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dr. Justin Dean, DC",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
       "name": "Dr. Steven Becker",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Brentwood Spine & Sport",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Dr. Michael Sheps",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Steven Becker Los Angeles Chiropractor",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Elite Chiropractic Beverly Hills",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Fromer Chiropractic, Inc",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "The LA Chiropractor",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "United Spine Care",
+      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Wilshire Center Chiropractic",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Dr. Michael D. Sheps, D.C",
-      "engines": [
-        "ChatGPT",
         "Claude"
-      ]
-    },
-    {
-      "name": "Okhowat Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "The LA Chiropractor",
-      "engines": [
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Chiropractic Care Center",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dr. Michael D. Sheps",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Dr. Okhowat",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "WestWood Clinic",
-      "engines": [
-        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 14
 }

@@ -3,45 +3,37 @@
   "city": "nashville-tn",
   "cityLabel": "Nashville, TN",
   "query": "Who is the best licensed electrician in Nashville, TN for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Amprite Electric Company",
+        "Mr. Electric of Central Nashville",
         "Bates Electric",
-        "Pokorski Electric",
-        "West Side Electric",
-        "Li Electric of TN",
-        "Jacob the Electrician"
+        "Gervais Electric, Inc",
+        "ElectriCare, Inc"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Bates Electric",
-        "Pokorski Electric",
-        "WestSide Electric Service",
-        "Li Electric of TN"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Bates Electric",
-        "Pokorski Electric",
+        "Greenway Electric of Nashville",
+        "Hometown Pro Nashville Electrician",
+        "Mr. Electric of Central Nashville",
+        "Gervais Electric, Inc",
         "West Side Electric Service",
-        "Li Electric of TN",
-        "JJC Electric"
+        "Bates Electric",
+        "Electrical Works LLC"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Amprite Electric",
-        "Hoffmann Brothers",
         "Bates Electric",
-        "Hiller",
-        "Coolray"
+        "West Side Electric Service",
+        "Mr. Electric of Central Nashville"
       ]
     }
   ],
@@ -51,31 +43,29 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Li Electric of TN",
+      "name": "Mr. Electric of Central Nashville",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Pokorski Electric",
+      "name": "Gervais Electric, Inc",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "WestSide Electric Service",
+      "name": "West Side Electric Service",
       "engines": [
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
@@ -85,41 +75,35 @@
       ]
     },
     {
-      "name": "Coolray",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Hiller",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Hoffmann Brothers",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "JJC Electric",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Jacob the Electrician",
+      "name": "Amprite Electric Company",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "West Side Electric",
+      "name": "ElectriCare, Inc",
       "engines": [
         "ChatGPT"
+      ]
+    },
+    {
+      "name": "Electrical Works LLC",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Greenway Electric of Nashville",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Hometown Pro Nashville Electrician",
+      "engines": [
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 16
 }

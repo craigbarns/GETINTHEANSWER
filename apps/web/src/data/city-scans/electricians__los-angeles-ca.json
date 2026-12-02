@@ -3,87 +3,67 @@
   "city": "los-angeles-ca",
   "cityLabel": "Los Angeles, CA",
   "query": "Who is the best licensed electrician in Los Angeles, CA for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "911 Construction & Electric Inc",
-        "Pokorski Electric",
-        "Service Sam Electric",
-        "Kord Electric",
-        "Kellogg Electric"
+        "Blue Moon Electrical",
+        "Zoom Electricians",
+        "Electrical Experts Of Los Angeles",
+        "Power Plus Electrical",
+        "AGNG Electric"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Pokorski Electric",
-        "911 Construction & Electric Inc",
+        "Blue Moon Electrical",
+        "Zoom Electricians",
+        "Power Plus Electrical",
+        "Ready Electric",
         "Service Sam Electric",
-        "Kellogg Electric",
-        "Kord Electric"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "911 Construction & Electric Inc",
-        "Pokorski Electric",
-        "Service Sam Electric",
-        "Kord Electric",
-        "Kellogg Electric"
+        "Paramount Electrical Group",
+        "Phase Electric"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Express Electrical Services",
-        "LA Electrician",
         "A+ Electric & Plumbing",
-        "AMY Electric"
+        "Ready Electric",
+        "Powell Electric"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "911 Construction & Electric Inc",
+      "name": "Blue Moon Electrical",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Kellogg Electric",
+      "name": "Power Plus Electrical",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Kord Electric",
+      "name": "Ready Electric",
       "engines": [
-        "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Pokorski Electric",
+      "name": "Zoom Electricians",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Service Sam Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
@@ -93,9 +73,15 @@
       ]
     },
     {
-      "name": "AMY Electric",
+      "name": "AGNG Electric",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Electrical Experts Of Los Angeles",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
@@ -105,11 +91,29 @@
       ]
     },
     {
-      "name": "LA Electrician",
+      "name": "Paramount Electrical Group",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Phase Electric",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Powell Electric",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Service Sam Electric",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 16
 }

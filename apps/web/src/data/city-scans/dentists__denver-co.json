@@ -3,145 +3,132 @@
   "city": "denver-co",
   "cityLabel": "Denver, CO",
   "query": "Best cosmetic dentist for porcelain veneers in Denver, CO",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Dr. Charles Barotz",
-        "Smile Colorado",
-        "Dr. Robin Asbury at Metro Smiles Concierge Dentistry",
-        "Dr. Kyle F. Long",
-        "Albion Aesthetic Dentistry"
+        "Cherry Creek Dentistry",
+        "Veneers Denver",
+        "Almeida & Bell Dental Denver",
+        "Espire Dental Riverfront",
+        "Denver Cosmetic & Implant Dentistry"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Almeida & Bell Dental",
-        "Dr. Charles Barotz - Barotz Dental",
-        "Smile Colorado",
-        "Dr. Kyle F. Long DDS",
-        "Albion Aesthetic Dentistry"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Barotz Dental",
-        "Smile Colorado",
-        "Dr. Kyle F. Long DDS. PC",
-        "Avenue Dental Studio",
-        "Albion Aesthetic Dentistry"
+        "Smile Essentials",
+        "Cherry Creek Dental Spa",
+        "Advanced Aesthetic Dentistry",
+        "Almeida & Bell Dental Denver",
+        "Makowski Dental",
+        "My Cherry Creek Dentist"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Almeida & Bell Dental",
-        "Denver Dentistry (AAD)",
-        "Cherry Creek Dentistry",
-        "Cherry Creek Restorative Dentistry",
-        "Rock Ridge Dental Center"
+        "Dr. Robin Asbury / Metro Smiles Concierge Dentistry",
+        "Dr. Carolyn Kittell / Smile Essentials",
+        "Dr. Teresa Lowery / My Cherry Creek Dentist",
+        "Dr. Nazeli Tarjan / Icon Dental",
+        "Dr. Scott Greenhalgh / Scott Greenhalgh DDS"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Albion Aesthetic Dentistry",
+      "name": "Almeida & Bell Dental Denver",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Smile Colorado",
+      "name": "Advanced Aesthetic Dentistry",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Almeida & Bell Dental",
+      "name": "Cherry Creek Dental Spa",
       "engines": [
-        "Claude",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Avenue Dental Studio",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Barotz Dental",
-      "engines": [
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Cherry Creek Dentistry",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Cherry Creek Restorative Dentistry",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Denver Dentistry (AAD)",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dr. Charles Barotz",
+      "name": "Denver Cosmetic & Implant Dentistry",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Dr. Charles Barotz - Barotz Dental",
+      "name": "Dr. Carolyn Kittell / Smile Essentials",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Nazeli Tarjan / Icon Dental",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Robin Asbury / Metro Smiles Concierge Dentistry",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Scott Greenhalgh / Scott Greenhalgh DDS",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Teresa Lowery / My Cherry Creek Dentist",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Espire Dental Riverfront",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Makowski Dental",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Dr. Kyle F. Long",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Dr. Kyle F. Long DDS",
+      "name": "My Cherry Creek Dentist",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Dr. Kyle F. Long DDS. PC",
+      "name": "Smile Essentials",
       "engines": [
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Dr. Robin Asbury at Metro Smiles Concierge Dentistry",
+      "name": "Veneers Denver",
       "engines": [
         "ChatGPT"
-      ]
-    },
-    {
-      "name": "Rock Ridge Dental Center",
-      "engines": [
-        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 16
 }

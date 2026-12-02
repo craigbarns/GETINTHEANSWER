@@ -3,111 +3,119 @@
   "city": "portland-or",
   "cityLabel": "Portland, OR",
   "query": "Best cosmetic dentist for porcelain veneers in Portland, OR",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Bling Dental",
+        "Uptown Family Dental",
+        "Ryan F. Mueller, DMD",
+        "Belmont Family Dentistry",
         "Advanced Dentistry",
-        "Bridgetown Dental",
-        "Portland Smile Design",
-        "We Fix Smiles",
-        "Portland Dental"
+        "Portland Smile Design"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Advanced Dentistry",
-        "Bridgetown Dental",
-        "We Fix Smiles",
-        "Portland Smile Design",
-        "Portland Dental"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Advanced Dentistry",
         "Bling Dental",
-        "Bridgetown Dental"
+        "Advanced Dentistry",
+        "Westover Dental Clinic",
+        "Belmont Family Dentistry",
+        "Ryan F. Mueller, DMD",
+        "Joshua R. Opperman, DMD"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Bling Dental",
-        "South Waterfront Dental",
-        "Portland Smile Clinic",
-        "Hollywood Family Dentistry",
-        "We Fix Smiles"
+        "Westover Dental Clinic / Dr. Ravi Busi",
+        "South Waterfront Dental / Dr. Beck",
+        "We Fix Smiles",
+        "Powell Dental / Ryan R. Blair, DMD"
       ]
     }
   ],
   "businesses": [
     {
+      "name": "Bling Dental",
+      "engines": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
       "name": "Advanced Dentistry",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Bridgetown Dental",
+      "name": "Belmont Family Dentistry",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "We Fix Smiles",
+      "name": "Ryan F. Mueller, DMD",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Bling Dental",
+      "name": "Joshua R. Opperman, DMD",
       "engines": [
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Portland Dental",
-      "engines": [
-        "ChatGPT",
         "Claude"
       ]
     },
     {
       "name": "Portland Smile Design",
       "engines": [
-        "ChatGPT",
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Powell Dental / Ryan R. Blair, DMD",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "South Waterfront Dental / Dr. Beck",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Uptown Family Dental",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "We Fix Smiles",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Westover Dental Clinic",
+      "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Hollywood Family Dentistry",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Portland Smile Clinic",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "South Waterfront Dental",
+      "name": "Westover Dental Clinic / Dr. Ravi Busi",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 17
 }

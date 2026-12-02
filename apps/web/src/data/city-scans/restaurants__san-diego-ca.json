@@ -3,72 +3,77 @@
   "city": "san-diego-ca",
   "cityLabel": "San Diego, CA",
   "query": "Best romantic Italian restaurant with outdoor seating in San Diego, CA",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Allegro Restaurant",
-        "Rovino"
+        "Asti Ristorante",
+        "Rovino Restaurant",
+        "Operacaffe",
+        "Mimmo's",
+        "Davanti Enoteca"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Allegro Restaurant",
-        "Rovino Restaurant",
-        "Vincenzo Cucina and Lounge"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Allegro",
-        "Rovino Restaurant",
-        "Osteria Panevino",
-        "Osteria Romantica"
+        "Enoteca Adriano",
+        "RoVino Restaurant + Bar",
+        "Osteria Romantica",
+        "Asti Ristorante",
+        "Operacaffe",
+        "Davanti Enoteca"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Catania",
-        "Bencotto Italian Kitchen",
-        "Solare",
-        "Romanella Cucina Romana",
-        "Buona Forchetta"
+        "Baci",
+        "Osteria Romantica",
+        "Barbusa",
+        "Sorrento Ristorante"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Allegro Restaurant",
+      "name": "Asti Ristorante",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Rovino Restaurant",
+      "name": "Davanti Enoteca",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Operacaffe",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Osteria Romantica",
       "engines": [
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Allegro",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Bencotto Italian Kitchen",
+      "name": "Baci",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Buona Forchetta",
+      "name": "Barbusa",
       "engines": [
         "Perplexity"
       ]
@@ -80,41 +85,35 @@
       ]
     },
     {
-      "name": "Osteria Panevino",
+      "name": "Enoteca Adriano",
       "engines": [
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Osteria Romantica",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Romanella Cucina Romana",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Rovino",
+      "name": "Mimmo's",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Solare",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Vincenzo Cucina and Lounge",
+      "name": "RoVino Restaurant + Bar",
       "engines": [
         "Claude"
       ]
+    },
+    {
+      "name": "Rovino Restaurant",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Sorrento Ristorante",
+      "engines": [
+        "Perplexity"
+      ]
     }
   ],
-  "totalNamed": 14
+  "totalNamed": 16
 }

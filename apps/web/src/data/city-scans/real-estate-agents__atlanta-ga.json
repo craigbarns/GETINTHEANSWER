@@ -3,13 +3,16 @@
   "city": "atlanta-ga",
   "cityLabel": "Atlanta, GA",
   "query": "Who is the best real estate agent to sell a luxury home in Atlanta, GA?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Shanna Bradley",
         "Chase Mizell",
-        "Shanna Bradley"
+        "Sam Bayne",
+        "Debra Johnston",
+        "Ben Hirsh"
       ]
     },
     {
@@ -17,68 +20,97 @@
       "businesses": [
         "Chase Mizell",
         "Shanna Bradley",
-        "Shanna Smith"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Chase Mizell",
-        "Shanna Bradley",
-        "Marc Castillo"
+        "Ben Hirsh",
+        "Sam Bayne",
+        "Debra Johnston"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Debra Johnston",
-        "Carson Cowan",
-        "Chase Mizell"
+        "Shanna Bradley",
+        "Husain Masani",
+        "Debbie Leonard Mayer",
+        "Mary Stuart Iverson",
+        "Christine Bradley",
+        "Kereen Henry",
+        "Atlanta Fine Homes Sotheby’s"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Chase Mizell",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
       "name": "Shanna Bradley",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Carson Cowan",
+      "name": "Ben Hirsh",
       "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Chase Mizell",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Debra Johnston",
       "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Sam Bayne",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Atlanta Fine Homes Sotheby’s",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Marc Castillo",
+      "name": "Christine Bradley",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Shanna Smith",
+      "name": "Debbie Leonard Mayer",
       "engines": [
-        "Claude"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Husain Masani",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Kereen Henry",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Mary Stuart Iverson",
+      "engines": [
+        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 11
+  "totalNamed": 17
 }

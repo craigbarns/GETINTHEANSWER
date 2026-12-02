@@ -3,106 +3,98 @@
   "city": "los-angeles-ca",
   "cityLabel": "Los Angeles, CA",
   "query": "Best pest control company in Los Angeles, CA for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Ultimate Termite",
-        "My Termite Company",
-        "LA Bugs Pest & Termite Control",
-        "Reliant Pest Control",
-        "Orkin"
+        "All Pest Pros",
+        "Pacific Termite",
+        "Kilter Termite and Pest Control",
+        "Pacific Coast Termite Control",
+        "Randy’s Termite Control"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Ultimate Termite",
-        "My Termite Company",
-        "LA Bugs Pest & Termite Control",
-        "Reliant Pest Control"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Ultimate Termite",
-        "My Termite Company",
-        "LA Bugs Pest & Termite Control",
-        "Reliant Pest Control",
-        "Orkin"
+        "All Pest Pros",
+        "Kilter Termite and Pest Control",
+        "Pacific Termite",
+        "Terminix"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Orkin",
-        "A1 Termite & Pest Control",
-        "Pacific Coast Termite",
-        "Western Exterminator"
+        "Terminix",
+        "Ultimate Termite",
+        "A Step Above Pest Control & Termite",
+        "Pacific Coast Termite Control",
+        "Accurate Termite and Pest Control Los Angeles"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "LA Bugs Pest & Termite Control",
+      "name": "All Pest Pros",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "My Termite Company",
+      "name": "Kilter Termite and Pest Control",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Orkin",
+      "name": "Pacific Coast Termite Control",
       "engines": [
         "ChatGPT",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Reliant Pest Control",
+      "name": "Pacific Termite",
       "engines": [
         "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Terminix",
+      "engines": [
         "Claude",
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "A Step Above Pest Control & Termite",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Accurate Termite and Pest Control Los Angeles",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Randy’s Termite Control",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
       "name": "Ultimate Termite",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "A1 Termite & Pest Control",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Pacific Coast Termite",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Western Exterminator",
-      "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 14
 }

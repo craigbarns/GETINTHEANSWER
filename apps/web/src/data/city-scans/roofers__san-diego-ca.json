@@ -3,91 +3,93 @@
   "city": "san-diego-ca",
   "cityLabel": "San Diego, CA",
   "query": "Who is the best roofing contractor in San Diego, CA for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Christian Roofing",
-        "Raneri & Long Roofing and Solar",
-        "TMC Roofing",
-        "Ford Roofing",
-        "Guardian Roofs"
+        "Colin's Emergency Roofers",
+        "Sunstone",
+        "California First Roofing",
+        "RC Roofing Inc",
+        "AllWeather Roofing",
+        "Peak Builders & Roofers"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Guardian Roofs",
-        "Christian Roofing",
-        "Raneri & Long Roofing and Solar",
-        "TMC Roofing",
-        "Ford Roofing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "TMC Roofing",
-        "Guardian Roofs",
-        "Raneri & Long Roofing and Solar",
-        "Ford Roofing",
-        "Christian Roofing"
+        "Sunstone",
+        "RC Roofing Inc",
+        "California First Roofing",
+        "Colin's Emergency Roofers",
+        "AllWeather Roofing",
+        "E Z Solar & Roofing",
+        "SERVPRO of San Diego City SW"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "California First Roofing",
-        "RL Roofing",
-        "E Z Solar & Roofing",
-        "Pro Value Contracting"
+        "DISCOUNTED ROOFING LLC",
+        "RSI Roofing",
+        "Bob Piva Roofing",
+        "Peak Builders & Roofers of San Diego",
+        "Christian Roofing",
+        "Raneri & Long Roofing and Solar"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Christian Roofing",
+      "name": "AllWeather Roofing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Ford Roofing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Guardian Roofs",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Raneri & Long Roofing and Solar",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "TMC Roofing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "California First Roofing",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Colin's Emergency Roofers",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "RC Roofing Inc",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Sunstone",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Bob Piva Roofing",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Christian Roofing",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "DISCOUNTED ROOFING LLC",
       "engines": [
         "Perplexity"
       ]
@@ -95,19 +97,37 @@
     {
       "name": "E Z Solar & Roofing",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Pro Value Contracting",
+      "name": "Peak Builders & Roofers",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Peak Builders & Roofers of San Diego",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "RL Roofing",
+      "name": "RSI Roofing",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Raneri & Long Roofing and Solar",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "SERVPRO of San Diego City SW",
+      "engines": [
+        "Claude"
       ]
     }
   ],

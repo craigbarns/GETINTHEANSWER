@@ -3,34 +3,28 @@
   "city": "tampa-fl",
   "cityLabel": "Tampa, FL",
   "query": "Best med spa in Tampa, FL for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Inertia Tampa",
+        "BabyFaces MedSpa",
+        "Elevate Medical Spa",
+        "Opulent Med Spa",
         "Erasable Med Spa",
-        "LIVIA Medical Spa & Aesthetics",
-        "Melissa Clark, PA-C Aesthetics",
-        "Aspire MedSpa & Beauty Bar",
-        "Ideal Image Tampa"
+        "The Aesthetic Portal",
+        "Alonso Aesthetics & Wellness",
+        "SOVAL Aesthetics"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "LIVIA Medical Spa & Aesthetics",
-        "Aspire MedSpa & Beauty Bar",
-        "Erasable Med Spa"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "LIVIA Medical Spa & Aesthetics",
-        "Erasable Med Spa",
-        "Aspire MedSpa and Beauty Bar",
-        "Melissa Clark, PA-C Aesthetics",
-        "Ultimate Image Cosmetic Medical Center"
+        "Elevate Medical Spa",
+        "ÉLAN Aesthetics",
+        "Ravive Plastic Surgery & MedSpa",
+        "Opulent Med Spa"
       ]
     },
     {
@@ -38,60 +32,56 @@
       "businesses": [
         "ÉLAN Aesthetics",
         "Esthetica Medspa Tampa",
-        "Ultimate Image Cosmetic Medical Center",
-        "Bella Excellence",
-        "Tre MedSpa"
+        "SOHO Wellness & Med Spa",
+        "Muse Aesthetics & Laser",
+        "Dermatology Associates"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Erasable Med Spa",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "LIVIA Medical Spa & Aesthetics",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Aspire MedSpa & Beauty Bar",
+      "name": "Elevate Medical Spa",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Melissa Clark, PA-C Aesthetics",
+      "name": "Opulent Med Spa",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Ultimate Image Cosmetic Medical Center",
+      "name": "ÉLAN Aesthetics",
       "engines": [
-        "Gemini",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Aspire MedSpa and Beauty Bar",
+      "name": "Alonso Aesthetics & Wellness",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Bella Excellence",
+      "name": "BabyFaces MedSpa",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Dermatology Associates",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Erasable Med Spa",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
@@ -101,23 +91,41 @@
       ]
     },
     {
-      "name": "Ideal Image Tampa",
+      "name": "Inertia Tampa",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Tre MedSpa",
+      "name": "Muse Aesthetics & Laser",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "ÉLAN Aesthetics",
+      "name": "Ravive Plastic Surgery & MedSpa",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "SOHO Wellness & Med Spa",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "SOVAL Aesthetics",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "The Aesthetic Portal",
+      "engines": [
+        "ChatGPT"
+      ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 17
 }

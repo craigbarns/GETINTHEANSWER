@@ -3,69 +3,46 @@
   "city": "denver-co",
   "cityLabel": "Denver, CO",
   "query": "Best chiropractor in Denver, CO for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Reinhardt Chiropractic",
-        "Studholme Chiropractic",
+        "Chase Chiropractic Clinic",
         "House of Motion Chiropractic",
-        "Denver South Chiropractic & Rehab"
+        "VIDA Chiropractic Studio",
+        "Denver South Chiropractic & Rehab",
+        "Governor’s Park Chiropractic",
+        "Back in a Flash Chiropractic and Massage",
+        "Elevation Health",
+        "Reinhardt Chiropractic"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Studholme Chiropractic",
         "Denver South Chiropractic & Rehab",
         "Reinhardt Chiropractic",
-        "House of Motion Chiropractic"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Denver South Chiropractic & Rehab",
-        "Studholme Chiropractic",
-        "Reinhardt Chiropractic"
+        "House of Motion Chiropractic",
+        "VIDA Chiropractic Studio",
+        "Glendale Chiropractic"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Reinhardt Chiropractic",
-        "MVP Chiropractic & Wellness",
-        "Denver Spine & Performance",
         "Denver Chiropractic, LLC",
-        "Denver Chiropractic (Recovery & Rehabilitation Center)"
+        "Maximize Life Chiropractic",
+        "Denver Vitality Center"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Reinhardt Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
       "name": "Denver South Chiropractic & Rehab",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Studholme Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
@@ -76,9 +53,29 @@
       ]
     },
     {
-      "name": "Denver Chiropractic (Recovery & Rehabilitation Center)",
+      "name": "Reinhardt Chiropractic",
       "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "VIDA Chiropractic Studio",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Back in a Flash Chiropractic and Massage",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Chase Chiropractic Clinic",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
@@ -88,13 +85,31 @@
       ]
     },
     {
-      "name": "Denver Spine & Performance",
+      "name": "Denver Vitality Center",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "MVP Chiropractic & Wellness",
+      "name": "Elevation Health",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Glendale Chiropractic",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Governor’s Park Chiropractic",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Maximize Life Chiropractic",
       "engines": [
         "Perplexity"
       ]

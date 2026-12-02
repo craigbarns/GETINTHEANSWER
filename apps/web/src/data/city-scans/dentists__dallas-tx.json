@@ -3,137 +3,115 @@
   "city": "dallas-tx",
   "cityLabel": "Dallas, TX",
   "query": "Best cosmetic dentist for porcelain veneers in Dallas, TX",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Spring Valley Dental",
-        "Buckner Family Dental",
-        "Randall Dentistry",
-        "DTX Dental Studio",
-        "Stewart Dentistry"
+        "North Dallas Cosmetic Dentistry - Robert B. Mitchell",
+        "Premier Smiles - Ron Katyal, DDS",
+        "William P. Huckin",
+        "Veneer Lounge",
+        "Redefine Dental Aesthetic and Wellness Center - Dr. Darya Timin"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Spring Valley Dental",
-        "Redefine Dental Aesthetic and Wellness Center",
-        "DTX Dental Studio",
-        "Katy Trail Dental",
-        "Randall Dentistry"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dallas Laser Dentistry",
-        "Spring Valley Dental",
-        "Randall Dentistry",
-        "Stewart Dentistry",
-        "DTX Dental Studio"
+        "North Dallas Cosmetic Dentistry - Robert B. Mitchell",
+        "Premier Smiles Ron Katyal DDS",
+        "Dallas Dental Concierge - Dr. Melisa Christian",
+        "Dr. William P. Huckin"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "Bella Family Dental / Dr. Nhu Dang",
+        "Inwood Village Dental / Dr. Davina Prida",
+        "William P. Huckin",
+        "Dallas Dental Specialists / Dr. Rodriguez",
         "Dallas Laser Dentistry",
-        "Royal Lane Dental",
-        "Park Central Dental",
-        "East Quarter Dental",
-        "Ashly Cothern DDS",
-        "MINT Highland Hotel"
+        "Cowdin Cosmetic Dentistry / Dr. Anna Cowdin"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "DTX Dental Studio",
+      "name": "North Dallas Cosmetic Dentistry - Robert B. Mitchell",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Randall Dentistry",
+      "name": "Premier Smiles - Ron Katyal, DDS",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Spring Valley Dental",
+      "name": "William P. Huckin",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Bella Family Dental / Dr. Nhu Dang",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Cowdin Cosmetic Dentistry / Dr. Anna Cowdin",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dallas Dental Concierge - Dr. Melisa Christian",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dallas Dental Specialists / Dr. Rodriguez",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
       "name": "Dallas Laser Dentistry",
       "engines": [
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Stewart Dentistry",
+      "name": "Dr. William P. Huckin",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Ashly Cothern DDS",
+      "name": "Inwood Village Dental / Dr. Davina Prida",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Buckner Family Dental",
+      "name": "Redefine Dental Aesthetic and Wellness Center - Dr. Darya Timin",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "East Quarter Dental",
+      "name": "Veneer Lounge",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Katy Trail Dental",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "MINT Highland Hotel",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Park Central Dental",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Redefine Dental Aesthetic and Wellness Center",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Royal Lane Dental",
-      "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 15
 }

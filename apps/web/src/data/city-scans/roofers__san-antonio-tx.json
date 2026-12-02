@@ -3,109 +3,110 @@
   "city": "san-antonio-tx",
   "cityLabel": "San Antonio, TX",
   "query": "Who is the best roofing contractor in San Antonio, TX for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Safepro Roofing",
-        "Storm Roofing LLC",
-        "Alexander's Roofing",
-        "Ideal Precision Roofing & Exteriors",
-        "Champion Roofing"
+        "Dolan Roofing & Construction",
+        "IRC Roofing",
+        "Rhino Roofers",
+        "Presidio Roofing Company",
+        "Texas Family Roofing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Alexander's Roofing",
-        "Storm Roofing LLC",
-        "Champion Roofing",
-        "Ideal Precision Roofing & Exteriors"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Alexander's Roofing",
-        "Ideal Precision Roofing & Exteriors",
-        "Safepro",
-        "Storm Roofing LLC",
-        "Champion Roofing"
+        "Rhino Roofers",
+        "Presidio Roofing Company of San Antonio",
+        "Dolan Roofing & Construction",
+        "IRC Roofing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Rhino Roofers",
-        "Presidio Roofing",
-        "Two Brothers Roofing"
+        "M&M Roofing, Siding & Windows",
+        "Rox Roofing",
+        "Presidio Roofing Company of San Antonio",
+        "Apex Roofing & General Contractors",
+        "Ideal Precision Roofing & Exteriors",
+        "Beldon Roofing"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Alexander's Roofing",
+      "name": "Dolan Roofing & Construction",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Champion Roofing",
+      "name": "IRC Roofing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Ideal Precision Roofing & Exteriors",
+      "name": "Presidio Roofing Company of San Antonio",
       "engines": [
-        "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Storm Roofing LLC",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Presidio Roofing",
-      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Rhino Roofers",
       "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Apex Roofing & General Contractors",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Safepro",
+      "name": "Beldon Roofing",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Safepro Roofing",
+      "name": "Ideal Precision Roofing & Exteriors",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "M&M Roofing, Siding & Windows",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Presidio Roofing Company",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Two Brothers Roofing",
+      "name": "Rox Roofing",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Texas Family Roofing",
+      "engines": [
+        "ChatGPT"
+      ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 15
 }

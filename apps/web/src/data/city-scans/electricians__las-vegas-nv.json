@@ -3,14 +3,14 @@
   "city": "las-vegas-nv",
   "cityLabel": "Las Vegas, NV",
   "query": "Who is the best licensed electrician in Las Vegas, NV for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "PDQ Electric",
-        "Elite Connections LLC",
-        "Ampere Electric",
+        "A-Team Electricians",
+        "Callidus Electric - Summerlin",
+        "Trout Electric",
         "Fowler Electric",
         "Penny Electric"
       ]
@@ -18,63 +18,33 @@
     {
       "engine": "Claude",
       "businesses": [
-        "Ampere Electric",
-        "Elite Connections LLC",
-        "PDQ Electric",
-        "Stout Electric"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Ampere Electric",
-        "PDQ Electric",
-        "Elite Connections LLC",
-        "Canyon Electric",
-        "Stout Electric"
+        "Trout Electric",
+        "Wired Up Electrical Services LLC",
+        "Callidus Electric",
+        "Callidus Electric - Summerlin",
+        "A-Team Electricians",
+        "Fowler Electric",
+        "Penny Electric",
+        "Renew Electric"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Fowler Electric",
-        "Big Red Electric Company",
-        "Canyon Electric",
-        "Eco Electric",
+        "A-Team Electricians",
         "Pacific Electric",
-        "Citywide Electric"
+        "Ampere Electric",
+        "Elite Connections"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Ampere Electric",
+      "name": "A-Team Electricians",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Elite Connections LLC",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "PDQ Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Canyon Electric",
-      "engines": [
-        "Gemini",
         "Perplexity"
       ]
     },
@@ -82,30 +52,45 @@
       "name": "Fowler Electric",
       "engines": [
         "ChatGPT",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Stout Electric",
-      "engines": [
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Big Red Electric Company",
+      "name": "Callidus Electric - Summerlin",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Penny Electric",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Trout Electric",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Ampere Electric",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Citywide Electric",
+      "name": "Callidus Electric",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Eco Electric",
+      "name": "Elite Connections",
       "engines": [
         "Perplexity"
       ]
@@ -117,11 +102,17 @@
       ]
     },
     {
-      "name": "Penny Electric",
+      "name": "Renew Electric",
       "engines": [
-        "ChatGPT"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Wired Up Electrical Services LLC",
+      "engines": [
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 18
 }

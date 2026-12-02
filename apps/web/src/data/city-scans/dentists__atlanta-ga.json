@@ -3,44 +3,38 @@
   "city": "atlanta-ga",
   "cityLabel": "Atlanta, GA",
   "query": "Best cosmetic dentist for porcelain veneers in Atlanta, GA",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Jain Dental Care",
         "Goldstein Dental Center",
-        "Cosmetic Dentistry of Atlanta",
-        "Flax Dental",
-        "Atlanta Smiles",
-        "BrightWorks Dentistry"
+        "Atlanta Dental Spa",
+        "Midtown Dental: Esthetic Restorative Implant Dentistry",
+        "Smiles in Buckhead/Kendra Derrick, DDS",
+        "Atlanta Smiles"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Goldstein Dental Center",
-        "Flax Dental",
-        "Cosmetic Dentistry of Atlanta",
+        "Dr. Drew King, DMD - Atlanta Dental Spa",
         "Atlanta Smiles",
-        "BrightWorks Dentistry"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Goldstein Dental Center",
-        "Cosmetic Dentistry of Atlanta",
-        "Flax Dental",
-        "BrightWorks Dentistry"
+        "Jain Dental Care",
+        "Smiles in Buckhead/Kendra Derrick, DDS",
+        "Buckhead Esthetic Dentistry"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Dunson Dental Design",
-        "Atlanta Dental Studio",
-        "Atlanta Smiles",
-        "Goldstein Dental Center"
+        "Atlanta Center for Cosmetic Dentistry",
+        "Goldstein Dental Center",
+        "Atlanta Dental Spa",
+        "Cosmetic Dentistry of Atlanta",
+        "Dunson Dental Design"
       ]
     }
   ],
@@ -50,7 +44,13 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Atlanta Dental Spa",
+      "engines": [
+        "ChatGPT",
         "Perplexity"
       ]
     },
@@ -58,38 +58,45 @@
       "name": "Atlanta Smiles",
       "engines": [
         "ChatGPT",
-        "Claude",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Jain Dental Care",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Smiles in Buckhead/Kendra Derrick, DDS",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Atlanta Center for Cosmetic Dentistry",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "BrightWorks Dentistry",
+      "name": "Buckhead Esthetic Dentistry",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Cosmetic Dentistry of Atlanta",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Flax Dental",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Atlanta Dental Studio",
-      "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Drew King, DMD - Atlanta Dental Spa",
+      "engines": [
+        "Claude"
       ]
     },
     {
@@ -97,7 +104,13 @@
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Midtown Dental: Esthetic Restorative Implant Dentistry",
+      "engines": [
+        "ChatGPT"
+      ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 17
 }

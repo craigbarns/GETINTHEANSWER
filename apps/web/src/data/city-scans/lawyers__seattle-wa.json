@@ -3,112 +3,79 @@
   "city": "seattle-wa",
   "cityLabel": "Seattle, WA",
   "query": "Top personal injury lawyer in Seattle, WA with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Coluccio Law",
-        "Luvera Law Firm",
-        "Bishop Legal",
-        "Dubin Law Group",
-        "Darrell Cochran Personal Injury Lawyer"
+        "Pendergast Law",
+        "Luvera Law Firm"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Darrell Cochran Personal Injury Lawyer",
+        "Pendergast Law",
         "Luvera Law Firm",
-        "Dubin Law Group",
-        "Coluccio Law",
-        "Bishop Legal"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Luvera Law Firm",
-        "Coluccio Law",
-        "Bishop Legal",
-        "PCVA",
-        "Dubin Law Group"
+        "Perkins, Dean Standish"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Darrell Cochran",
         "Stritmatter Law",
-        "Heather Cover (Rogers & Cover, PLLC)",
-        "Bernard Law Group",
-        "Dubin Law Group"
+        "Pendergast Law",
+        "Davis Law Group",
+        "Dubin Law Group",
+        "Hagens Berman",
+        "Moseley Collins Law"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Dubin Law Group",
+      "name": "Pendergast Law",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Bishop Legal",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Coluccio Law",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
       ]
     },
     {
       "name": "Luvera Law Firm",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Darrell Cochran Personal Injury Lawyer",
-      "engines": [
-        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Bernard Law Group",
+      "name": "Davis Law Group",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Darrell Cochran",
+      "name": "Dubin Law Group",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Heather Cover (Rogers & Cover, PLLC)",
+      "name": "Hagens Berman",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "PCVA",
+      "name": "Moseley Collins Law",
       "engines": [
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Perkins, Dean Standish",
+      "engines": [
+        "Claude"
       ]
     },
     {
@@ -118,5 +85,5 @@
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 11
 }

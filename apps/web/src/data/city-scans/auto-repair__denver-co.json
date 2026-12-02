@@ -3,97 +3,132 @@
   "city": "denver-co",
   "cityLabel": "Denver, CO",
   "query": "Best independent auto repair shop in Denver, CO for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "DART Auto",
-        "Firo's Autohaus",
-        "Paddock Imports",
-        "Importsports",
-        "AutoImports of Denver"
+        "5280 Motorsports",
+        "Munich Motors",
+        "Star Tech Mercedes",
+        "Eurowerkz Motorsport",
+        "Heidelberg Motors",
+        "Dave's European Auto Repair"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "DART Auto",
-        "Importsports",
+        "5280 Motorsports",
+        "Munich Motors",
+        "Dave's European Inc",
+        "Star Tech Mercedes",
         "Firo's Autohaus",
-        "AutoImports of Denver"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "DART Auto",
-        "Importsports",
-        "Avalon Motorsports",
-        "Firo's Autohaus",
-        "Paddock Imports"
+        "Leader Automotive Team"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "Paddock Imports",
+        "AutoImports of Denver",
         "Bluewater Performance",
-        "Firo’s Autohaus",
-        "DART Auto",
-        "AutoImports of Denver"
+        "Black Canyon Performance",
+        "Importsports Performance",
+        "DART Auto"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "DART Auto",
+      "name": "5280 Motorsports",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Firo's Autohaus",
+      "name": "Munich Motors",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Star Tech Mercedes",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "AutoImports of Denver",
       "engines": [
-        "ChatGPT",
-        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Importsports",
+      "name": "Black Canyon Performance",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Paddock Imports",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Avalon Motorsports",
-      "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
       "name": "Bluewater Performance",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "DART Auto",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dave's European Auto Repair",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Dave's European Inc",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Eurowerkz Motorsport",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Firo's Autohaus",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Heidelberg Motors",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Importsports Performance",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Leader Automotive Team",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Paddock Imports",
       "engines": [
         "Perplexity"
       ]

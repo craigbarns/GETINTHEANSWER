@@ -3,122 +3,113 @@
   "city": "san-antonio-tx",
   "cityLabel": "San Antonio, TX",
   "query": "Best independent auto repair shop in San Antonio, TX for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Bavarian Auto Repair",
-        "German & European Auto Repair",
-        "Eurasian Auto Repair",
+        "ProTech Auto Mercedes, BMW & MINI Specialist",
+        "German Car Specialists",
         "Bert's Motor Works",
-        "Autobahn Automotive"
+        "Blackwood Mercedes Service",
+        "European Auto Werks",
+        "Eurasian Auto Repair"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Bavarian Auto Repair",
-        "My German Car SA",
+        "Blackwood Mercedes Service",
+        "ProTech Auto Mercedes, BMW & MINI Specialist",
+        "German Car Specialists",
         "Bert's Motor Works",
-        "Autobahn Automotive"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Bavarian Auto Repair",
-        "German & European Auto Repair in San Antonio",
-        "Bert's Motor Works",
-        "Autobahn Automotive",
-        "SA European"
+        "Eurasian Auto Repair",
+        "Foreign Specialists"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "RhineWest",
+        "German Car Specialists",
+        "Autobahn Automotive Service",
+        "Foreign Specialists",
         "Bert’s Motor Works",
-        "SA European",
-        "Goose Automotive",
         "Bavarian Auto Repair",
-        "German & European Auto Repair",
-        "Autobahn Automotive",
-        "Das Auto Shop TX"
+        "Eurasian Auto Repair"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Autobahn Automotive",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Bavarian Auto Repair",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
       "name": "Bert's Motor Works",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "German & European Auto Repair",
-      "engines": [
-        "ChatGPT",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "SA European",
-      "engines": [
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Das Auto Shop TX",
-      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Eurasian Auto Repair",
       "engines": [
-        "ChatGPT"
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
       ]
     },
     {
-      "name": "German & European Auto Repair in San Antonio",
+      "name": "German Car Specialists",
       "engines": [
-        "Gemini"
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
       ]
     },
     {
-      "name": "Goose Automotive",
+      "name": "Blackwood Mercedes Service",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Foreign Specialists",
+      "engines": [
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "ProTech Auto Mercedes, BMW & MINI Specialist",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Autobahn Automotive Service",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "My German Car SA",
+      "name": "Bavarian Auto Repair",
       "engines": [
-        "Claude"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "European Auto Werks",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "RhineWest",
+      "engines": [
+        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 19
 }

@@ -3,42 +3,35 @@
   "city": "las-vegas-nv",
   "cityLabel": "Las Vegas, NV",
   "query": "Best pest control company in Las Vegas, NV for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Aspire Pest & Termite Control",
-        "Truly Nolen Pest & Termite Control",
-        "Rentokil",
         "Terminix",
-        "Preventive Pest Control"
+        "Newmans Pest Control",
+        "Fortified Pest Management, LLC",
+        "AIMVO Pest Control"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Aspire Pest & Termite Control",
-        "Rentokil",
-        "Pest Control Solutions Inc"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Aspire Pest & Termite Control",
-        "Terminix",
-        "Rentokil",
-        "Truly Nolen Pest & Termite Control",
-        "Preventive Pest Control"
+        "Townsend Pest Control",
+        "Newmans Pest Control",
+        "Terminix"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Bulwark Exterminating",
         "Aspire Pest & Termite Control",
         "Terminix",
+        "Orkin",
+        "Truly Nolen",
+        "HomeTeam Pest Defense",
         "Preventive Pest Control"
       ]
     }
@@ -49,53 +42,66 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Preventive Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Rentokil",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
       ]
     },
     {
       "name": "Terminix",
       "engines": [
         "ChatGPT",
-        "Gemini",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Truly Nolen Pest & Termite Control",
+      "name": "Newmans Pest Control",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Bulwark Exterminating",
+      "name": "AIMVO Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Fortified Pest Management, LLC",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "HomeTeam Pest Defense",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Pest Control Solutions Inc",
+      "name": "Orkin",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Preventive Pest Control",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Townsend Pest Control",
       "engines": [
         "Claude"
       ]
+    },
+    {
+      "name": "Truly Nolen",
+      "engines": [
+        "Perplexity"
+      ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 15
 }

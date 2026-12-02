@@ -3,116 +3,149 @@
   "city": "atlanta-ga",
   "cityLabel": "Atlanta, GA",
   "query": "Best chiropractor in Atlanta, GA for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Buckhead Spine Specialists",
-        "Back To Basics",
-        "The Roeske Clinic",
-        "Alive and Wellness",
-        "Georgia Spinal Health & Wellness"
+        "Dr. Joanne Masciarelli",
+        "Doctor Amy King",
+        "Georgia Sports Chiropractic",
+        "Ansley Chiropractic Associates",
+        "The Art of Movement Chiropractic & Performance",
+        "Peachtree Wellness Chiropractic",
+        "Balance Atlanta",
+        "Buckhead Spine Specialists"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Buckhead Pain Specialists",
-        "Back To Basics",
-        "Georgia Spinal Health & Wellness",
-        "Alive and Wellness"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Buckhead Pain Specialists",
-        "Back To Basics",
-        "Georgia Spinal Health & Wellness",
-        "The Roeske Clinic Atlanta",
-        "Alive and Wellness"
+        "Corrective Chiropractic",
+        "Northwest Chiropractic",
+        "Ansley Chiropractic Associates",
+        "Peachtree Wellness Chiropractic",
+        "Georgia Sports Chiropractic",
+        "Dr. Joanne Masciarelli",
+        "Buckhead Spine Specialists",
+        "Balance Atlanta"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Total Wellness Solutions",
-        "Buckhead Spine Specialists",
-        "Georgia Spinal",
-        "Taylor Chiropractic & Wellness"
+        "Dr. Michael Maiorino, DC",
+        "Georgia Spinal Health & Wellness",
+        "Dr. Bradley Hochman, DC",
+        "Dr. Austin Cohen, DC",
+        "Dr. Joseph McNamara, DC",
+        "Dr. Lynn Eddy, DC"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Alive and Wellness",
+      "name": "Ansley Chiropractic Associates",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Back To Basics",
+      "name": "Balance Atlanta",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Georgia Spinal Health & Wellness",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Buckhead Pain Specialists",
-      "engines": [
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Buckhead Spine Specialists",
       "engines": [
         "ChatGPT",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Georgia Spinal",
+      "name": "Dr. Joanne Masciarelli",
       "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Taylor Chiropractic & Wellness",
+      "name": "Georgia Sports Chiropractic",
       "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "The Roeske Clinic",
+      "name": "Peachtree Wellness Chiropractic",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Corrective Chiropractic",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Doctor Amy King",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "The Roeske Clinic Atlanta",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Total Wellness Solutions",
+      "name": "Dr. Austin Cohen, DC",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Dr. Bradley Hochman, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Joseph McNamara, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Lynn Eddy, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Michael Maiorino, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Georgia Spinal Health & Wellness",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Northwest Chiropractic",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "The Art of Movement Chiropractic & Performance",
+      "engines": [
+        "ChatGPT"
+      ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 22
 }

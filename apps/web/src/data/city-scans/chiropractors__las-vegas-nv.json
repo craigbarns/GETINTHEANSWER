@@ -3,123 +3,122 @@
   "city": "las-vegas-nv",
   "cityLabel": "Las Vegas, NV",
   "query": "Best chiropractor in Las Vegas, NV for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Spinal Care of Nevada",
-        "Back Care Chiropractic",
-        "Wright Chiropractic",
-        "Simpson Chiropractic",
-        "Spine Center Las Vegas"
+        "Grimes Family Chiropractic",
+        "Dr. Chris Robey, DC",
+        "Strickland John DC",
+        "Dr. Jaime Diorio",
+        "Back In Motion Chiropractic"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Back in Action Chiropractic",
+        "Grimes Family Chiropractic",
+        "Dr. Chris Robey, DC",
+        "Back Care Chiropractic",
+        "Strickland John DC",
         "Spinal Care of Nevada",
-        "Back Care Chiropractic",
-        "Simpson Chiropractic",
         "Wright Chiropractic"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Back in Action Chiropractic",
-        "Back Care Chiropractic",
-        "Spinal Care of Nevada"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "NUYU Chiropractic",
-        "Spine Wellness Center",
-        "Wright Chiropractic",
-        "Red Rock Chiropractic",
-        "The Spine Center",
-        "Lake Mead Chiropractic"
+        "Dr. Ron Russeau, DC",
+        "The Joint Chiropractic",
+        "Precision Chiropractic Care",
+        "Schleusner Chiropractic Center",
+        "Vegas Family Chiropractic"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Back Care Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Spinal Care of Nevada",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Wright Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Back in Action Chiropractic",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Simpson Chiropractic",
+      "name": "Dr. Chris Robey, DC",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Lake Mead Chiropractic",
+      "name": "Grimes Family Chiropractic",
       "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "NUYU Chiropractic",
+      "name": "Strickland John DC",
       "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Red Rock Chiropractic",
+      "name": "Back Care Chiropractic",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Spine Center Las Vegas",
+      "name": "Back In Motion Chiropractic",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Spine Wellness Center",
+      "name": "Dr. Jaime Diorio",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Dr. Ron Russeau, DC",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "The Spine Center",
+      "name": "Precision Chiropractic Care",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Schleusner Chiropractic Center",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Spinal Care of Nevada",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "The Joint Chiropractic",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Vegas Family Chiropractic",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Wright Chiropractic",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 16
 }

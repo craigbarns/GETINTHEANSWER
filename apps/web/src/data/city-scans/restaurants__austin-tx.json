@@ -3,83 +3,76 @@
   "city": "austin-tx",
   "cityLabel": "Austin, TX",
   "query": "Best romantic Italian restaurant with outdoor seating in Austin, TX",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Olive & June",
-        "La Traviata",
+        "Olive and June",
+        "Siena Restaurant",
         "Il Brutto",
-        "Juliet Italian Kitchen"
+        "Juliet Italian Kitchen",
+        "Red Ash"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Olive & June",
-        "Il Brutto",
-        "La Traviata",
-        "Juliet Italian Kitchen"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Olive & June",
-        "La Traviata",
-        "Intero Restaurant",
-        "Il Brutto",
-        "Juliet Italian Kitchen"
+        "Olive and June",
+        "Red Ash",
+        "Siena Restaurant",
+        "Juniper"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Asti Trattoria",
         "Siena Ristorante Toscana",
-        "Juliet Italian Kitchen",
-        "Patrizi’s",
-        "Intero"
+        "Il Brutto",
+        "Intero",
+        "ASTI Trattoria",
+        "Juniper"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Juliet Italian Kitchen",
+      "name": "Il Brutto",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Il Brutto",
+      "name": "Juniper",
       "engines": [
-        "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "La Traviata",
+      "name": "Olive and June",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Olive & June",
+      "name": "Red Ash",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Asti Trattoria",
+      "name": "Siena Restaurant",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "ASTI Trattoria",
       "engines": [
         "Perplexity"
       ]
@@ -91,15 +84,9 @@
       ]
     },
     {
-      "name": "Intero Restaurant",
+      "name": "Juliet Italian Kitchen",
       "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Patrizi’s",
-      "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
@@ -109,5 +96,5 @@
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 14
 }

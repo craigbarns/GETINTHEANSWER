@@ -3,132 +3,87 @@
   "city": "charlotte-nc",
   "cityLabel": "Charlotte, NC",
   "query": "Who is the most reliable emergency plumber in Charlotte, NC for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "E.R. Services",
+        "Charlotte Plumbing",
         "Mr. Rooter Plumbing of Charlotte",
-        "Roto-Rooter Plumbing & Water Cleanup",
-        "Benjamin Franklin Plumbing of Charlotte",
-        "Charlotte Plumbing"
+        "Anytime Plumbing",
+        "Customers 1st Drain Cleaning & Plumbing Repairs, LLC"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "E.R. Services",
-        "Roto-Rooter Plumbing & Water Cleanup",
-        "Benjamin Franklin Plumbing of Charlotte",
-        "Charlotte Plumbing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "E.R. Services",
-        "Roto-Rooter Plumbing & Water Cleanup",
-        "Mr. Rooter Plumbing of Charlotte",
-        "Benjamin Franklin Plumbing of Charlotte",
         "Charlotte Plumbing",
-        "All Hours Plumbing, Inc"
+        "Mr. Rooter Plumbing of Charlotte",
+        "Anytime Plumbing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Roto-Rooter Plumbing & Water Cleanup (Charlotte)",
-        "24 HR Emergency Plumber Charlotte",
-        "AAA City Plumbing",
-        "Rapid Rooter",
-        "Queen Charlotte Plumbing",
-        "Benjamin Franklin Plumbing – Charlotte"
+        "Superior Plumbing & Drains",
+        "Morris-Jenkins",
+        "WyattWorks",
+        "Providence Plumbing & Restoration"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Benjamin Franklin Plumbing of Charlotte",
+      "name": "Anytime Plumbing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Charlotte Plumbing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "E.R. Services",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Mr. Rooter Plumbing of Charlotte",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "24 HR Emergency Plumber Charlotte",
+      "name": "Customers 1st Drain Cleaning & Plumbing Repairs, LLC",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Morris-Jenkins",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "AAA City Plumbing",
+      "name": "Providence Plumbing & Restoration",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "All Hours Plumbing, Inc",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Benjamin Franklin Plumbing – Charlotte",
+      "name": "Superior Plumbing & Drains",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Queen Charlotte Plumbing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Rapid Rooter",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Roto-Rooter Plumbing & Water Cleanup (Charlotte)",
+      "name": "WyattWorks",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 11
 }

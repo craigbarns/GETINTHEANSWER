@@ -3,111 +3,119 @@
   "city": "houston-tx",
   "cityLabel": "Houston, TX",
   "query": "Best romantic Italian restaurant with outdoor seating in Houston, TX",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Grotto Downtown",
+        "Candelari's Italiano",
+        "Riva's",
         "La Griglia",
-        "Amalfi Ristorante Italiano & Bar",
-        "Potente",
-        "Sorrento Ristorante",
-        "AMORE Italian Restaurant"
+        "Trattoria Sofia",
+        "Giacomo’s Cibo E Vino"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "La Griglia",
-        "Sorrento Ristorante",
-        "Amalfi Ristorante Italiano & Bar"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "La Griglia",
-        "Amalfi Ristorante Italiano & Bar",
-        "AMORE Italian Restaurant",
-        "Sorrento Ristorante",
-        "Potente"
+        "Trattoria Sofia",
+        "Riva's",
+        "Coltivare",
+        "Porta'Vino"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Trattoria Sofia",
-        "Potente",
-        "Bari Ristorante",
-        "Il Bracco",
-        "Zanti River Oaks"
+        "Roma",
+        "Zanti Cucina Italiana",
+        "Lombardi Cucina Italiana",
+        "Amore Italian Restaurant",
+        "Coltivare",
+        "Trattoria Sofia"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Amalfi Ristorante Italiano & Bar",
+      "name": "Trattoria Sofia",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Coltivare",
+      "engines": [
+        "Claude",
+        "Perplexity"
       ]
     },
     {
       "name": "La Griglia",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Potente",
+      "name": "Riva's",
       "engines": [
         "ChatGPT",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Sorrento Ristorante",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "AMORE Italian Restaurant",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Bari Ristorante",
+      "name": "Amore Italian Restaurant",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Il Bracco",
+      "name": "Candelari's Italiano",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Giacomo’s Cibo E Vino",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Grotto Downtown",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Lombardi Cucina Italiana",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Trattoria Sofia",
+      "name": "Porta'Vino",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Roma",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Zanti River Oaks",
+      "name": "Zanti Cucina Italiana",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 17
 }

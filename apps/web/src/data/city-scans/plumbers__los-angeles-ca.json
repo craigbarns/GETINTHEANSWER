@@ -3,146 +3,100 @@
   "city": "los-angeles-ca",
   "cityLabel": "Los Angeles, CA",
   "query": "Who is the most reliable emergency plumber in Los Angeles, CA for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Precision Emergency Plumber Los Angeles",
-        "JW Plumbing, Heating and Air",
-        "Red Lilly Plumbing",
         "Velvet Plumbing",
-        "Conover Plumbing & Mechanical"
+        "JW Plumbing, Heating and Air",
+        "Free Flo Rooter",
+        "Expertise Plumbing & Rooter"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Precision Emergency Plumber Los Angeles",
-        "JW Plumbing, Heating and Air",
-        "Conover Plumbing & Mechanical",
-        "Roto-Rooter"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Roto-Rooter",
-        "JW Plumbing, Heating and Air",
+        "Free Flo Rooter",
+        "Conover Plumbing",
+        "Expertise Plumbing & Rooter",
         "Precision Emergency Plumber Los Angeles",
         "Velvet Plumbing",
-        "Ritz Plumbing",
-        "Conover Plumbing & Mechanical",
-        "A-1 Total Service Plumbing",
-        "Red Lilly Plumbing"
+        "JW Plumbing, Heating and Air"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "24/7 Rooter Service",
-        "24 HR Emergency Plumber Los Angeles Inc",
-        "John’s Plumbing & Drain Services",
-        "Roto‑Rooter Los Angeles",
-        "Sal’s Plumbing",
-        "Papa’s Plumbing Inc"
+        "Service All-Stars",
+        "Boss Plumbing",
+        "Advantage Plumbing & Rooter",
+        "Expertise Plumbing & Rooter"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Conover Plumbing & Mechanical",
+      "name": "Expertise Plumbing & Rooter",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Free Flo Rooter",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "JW Plumbing, Heating and Air",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Precision Emergency Plumber Los Angeles",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Red Lilly Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Roto-Rooter",
-      "engines": [
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Velvet Plumbing",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "24 HR Emergency Plumber Los Angeles Inc",
+      "name": "Advantage Plumbing & Rooter",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "24/7 Rooter Service",
+      "name": "Boss Plumbing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "A-1 Total Service Plumbing",
+      "name": "Conover Plumbing",
       "engines": [
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "John’s Plumbing & Drain Services",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Papa’s Plumbing Inc",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Ritz Plumbing",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Roto‑Rooter Los Angeles",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Sal’s Plumbing",
+      "name": "Service All-Stars",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 15
 }

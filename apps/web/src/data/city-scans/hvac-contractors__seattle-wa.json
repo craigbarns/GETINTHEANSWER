@@ -3,86 +3,102 @@
   "city": "seattle-wa",
   "cityLabel": "Seattle, WA",
   "query": "Who offers 24/7 emergency AC repair near me in Seattle, WA?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Peak HVAC Seattle",
         "Fischer Heating & Cooling",
-        "Allred Heating Cooling Electric",
-        "DEAR Services",
-        "One Hour Heating & Air Conditioning"
+        "Bob’s Heating & Air Conditioning",
+        "Cummings Inc",
+        "Evergreen Home Heating & Energy",
+        "Allred Heating Cooling Electric"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Peak HVAC",
         "Fischer Heating",
-        "Trust Allred",
-        "Dear Services",
-        "One Hour Heat and Air"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Peak HVAC Seattle",
-        "Fischer Heating & Air",
-        "Allred Heating Cooling Electric",
-        "DEAR Services",
-        "One Hour Heating & Air Conditioning of Central Seattle"
+        "Bob's Heating",
+        "Cummings HVAC",
+        "Evergreen Home Heating and Energy",
+        "Trust Allred"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Essential Heating & Air",
-        "HotWire Repair",
-        "Home Comfort Alliance",
-        "Product Air Heating",
-        "Zip Mechanical",
-        "Glacier Heating & Cooling",
-        "One Hour Heating & Air Conditioning of Central Seattle",
-        "Hunt’s Services"
+        "Fischer Heating & Air",
+        "Evergreen Home Heating & Energy",
+        "NW Mechanical",
+        "Brennan Heating & Air Conditioning",
+        "HVAC Angel",
+        "Day & Nite",
+        "BelRed",
+        "One Hour Heating & Air Conditioning of Central Seattle"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "DEAR Services",
+      "name": "Evergreen Home Heating & Energy",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
       "name": "Allred Heating Cooling Electric",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "One Hour Heating & Air Conditioning of Central Seattle",
+      "name": "BelRed",
       "engines": [
-        "Gemini",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Bob's Heating",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Bob’s Heating & Air Conditioning",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Brennan Heating & Air Conditioning",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Peak HVAC Seattle",
+      "name": "Cummings HVAC",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Essential Heating & Air",
+      "name": "Cummings Inc",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Day & Nite",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Evergreen Home Heating and Energy",
+      "engines": [
+        "Claude"
       ]
     },
     {
@@ -94,7 +110,7 @@
     {
       "name": "Fischer Heating & Air",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
@@ -104,49 +120,19 @@
       ]
     },
     {
-      "name": "Glacier Heating & Cooling",
+      "name": "HVAC Angel",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Home Comfort Alliance",
+      "name": "NW Mechanical",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "HotWire Repair",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Hunt’s Services",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "One Hour Heat and Air",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "One Hour Heating & Air Conditioning",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Peak HVAC",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Product Air Heating",
+      "name": "One Hour Heating & Air Conditioning of Central Seattle",
       "engines": [
         "Perplexity"
       ]
@@ -156,13 +142,7 @@
       "engines": [
         "Claude"
       ]
-    },
-    {
-      "name": "Zip Mechanical",
-      "engines": [
-        "Perplexity"
-      ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 18
 }

@@ -3,133 +3,96 @@
   "city": "houston-tx",
   "cityLabel": "Houston, TX",
   "query": "Who is the best real estate agent to sell a luxury home in Houston, TX?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Nan and Company Properties",
-        "Tahira Syed",
-        "JD Adamson",
-        "Clayton Katz",
-        "Michelle Hinton"
+        "Dee Dee Guggenheim Howes",
+        "Laura Sweeney",
+        "Mark Menendez",
+        "Kellie Geitner",
+        "Walter Bering"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Nan and Company Properties",
-        "Compass Houston Luxury Advisors",
-        "Tahira Syed",
-        "JD Adamson",
-        "Compass Luxury Houston"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Nan and Company Properties",
-        "Compass Houston Luxury Advisors"
+        "Dee Dee Guggenheim Howes",
+        "Laura Sweeney",
+        "Mark Menendez"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Clayton Katz",
-        "Martha Turner Sotheby’s International Realty",
-        "Greenwood King Properties",
-        "Caroline Bean",
-        "Marc Zachrau",
-        "Lisa Marie Sanders",
-        "Sahar Khatib"
+        "Nancy Almodovar",
+        "Kasteena Parikh",
+        "Jamie McMartin",
+        "Christy Buck",
+        "Laura Sweeney"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Nan and Company Properties",
+      "name": "Laura Sweeney",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Clayton Katz",
-      "engines": [
-        "ChatGPT",
         "Perplexity"
       ]
     },
     {
-      "name": "Compass Houston Luxury Advisors",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "JD Adamson",
+      "name": "Dee Dee Guggenheim Howes",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Tahira Syed",
+      "name": "Mark Menendez",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Caroline Bean",
+      "name": "Christy Buck",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Compass Luxury Houston",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Greenwood King Properties",
+      "name": "Jamie McMartin",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Lisa Marie Sanders",
+      "name": "Kasteena Parikh",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Marc Zachrau",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Martha Turner Sotheby’s International Realty",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Michelle Hinton",
+      "name": "Kellie Geitner",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Sahar Khatib",
+      "name": "Nancy Almodovar",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Walter Bering",
+      "engines": [
+        "ChatGPT"
+      ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 13
 }

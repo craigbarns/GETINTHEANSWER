@@ -3,79 +3,75 @@
   "city": "chicago-il",
   "cityLabel": "Chicago, IL",
   "query": "Best romantic Italian restaurant with outdoor seating in Chicago, IL",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Piccolo Sogno",
         "A Tavola",
-        "Acanto"
+        "Pizzeria Portofino",
+        "Torchio Pasta Bar"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Piccolo Sogno",
         "A Tavola",
-        "Acanto Restaurant + Wine Bar",
-        "Adalina"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "A Tavola",
-        "Acanto Restaurant + Wine Bar",
-        "Carmine's Italian Restaurant",
-        "Quartino Ristorante",
-        "Pizzeria Portofino"
+        "Torchio Pasta Bar",
+        "Topo Gigio Ristorante",
+        "Pasta D'Arte Trattoria Italiana"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Piccolo Sogno",
-        "Ciccio Mio",
+        "Enoteca Roma",
+        "Adalina Italian",
         "Gibsons Italia",
-        "Sapori Trattoria"
+        "Alla Vita"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "A Tavola",
+      "name": "Piccolo Sogno",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Acanto Restaurant + Wine Bar",
+      "name": "A Tavola",
       "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Acanto",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Adalina",
-      "engines": [
+        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Carmine's Italian Restaurant",
+      "name": "Torchio Pasta Bar",
       "engines": [
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Ciccio Mio",
+      "name": "Adalina Italian",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Alla Vita",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Enoteca Roma",
       "engines": [
         "Perplexity"
       ]
@@ -87,27 +83,21 @@
       ]
     },
     {
-      "name": "Piccolo Sogno",
+      "name": "Pasta D'Arte Trattoria Italiana",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
       "name": "Pizzeria Portofino",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Quartino Ristorante",
+      "name": "Topo Gigio Ristorante",
       "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Sapori Trattoria",
-      "engines": [
-        "Perplexity"
+        "Claude"
       ]
     }
   ],

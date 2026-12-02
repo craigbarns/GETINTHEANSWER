@@ -3,119 +3,85 @@
   "city": "san-antonio-tx",
   "cityLabel": "San Antonio, TX",
   "query": "Who offers 24/7 emergency AC repair near me in San Antonio, TX?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "All Star Air Conditioning",
-        "Goettl Air Conditioning and Plumbing",
-        "Alamo Air Solutions",
-        "Texas Air Repair",
-        "Matador Cooling and Heating"
+        "Cowboys AC",
+        "Westerly Air",
+        "Goettl",
+        "Wrangler AC",
+        "Texas Air Repair"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Texas Air Repair",
-        "All Star Air Conditioning",
-        "Goettl",
-        "Matador Cooling and Heating LLC",
-        "Alamo Air Solutions"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Goettl",
-        "All Star Air Conditioning",
-        "Alamo Air Solutions",
-        "Matador Cooling and Heating",
-        "Texas Air Repair"
+        "Cowboys AC",
+        "Goettl Air Conditioning",
+        "Wrangler AC San Antonio",
+        "Westerly Air",
+        "Matador Cooling and Heating"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Goettl Air Conditioning and Plumbing",
-        "Wrangler Air Conditioning",
-        "Elmer’s Home Services",
-        "A-OK Services",
+        "Air to Air",
+        "Westerly Air",
+        "Cowboys AC / Cowboy’s Air Conditioning & Heating",
         "Texas Air Repair",
+        "Aramendia Plumbing, Heating and Air (Service Experts)",
+        "Polar Express",
         "Freedom Air Repair",
-        "24Hr AC Repairs",
-        "Amazing Air Solutions"
+        "Air & Drain Works"
       ]
     }
   ],
   "businesses": [
     {
+      "name": "Westerly Air",
+      "engines": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Cowboys AC",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
       "name": "Texas Air Repair",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Alamo Air Solutions",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "All Star Air Conditioning",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Goettl",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Goettl Air Conditioning and Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Matador Cooling and Heating",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "24Hr AC Repairs",
+      "name": "Air & Drain Works",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "A-OK Services",
+      "name": "Air to Air",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Amazing Air Solutions",
+      "name": "Aramendia Plumbing, Heating and Air (Service Experts)",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Elmer’s Home Services",
+      "name": "Cowboys AC / Cowboy’s Air Conditioning & Heating",
       "engines": [
         "Perplexity"
       ]
@@ -127,17 +93,41 @@
       ]
     },
     {
-      "name": "Matador Cooling and Heating LLC",
+      "name": "Goettl",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Goettl Air Conditioning",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Wrangler Air Conditioning",
+      "name": "Matador Cooling and Heating",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Polar Express",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Wrangler AC",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Wrangler AC San Antonio",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 18
 }

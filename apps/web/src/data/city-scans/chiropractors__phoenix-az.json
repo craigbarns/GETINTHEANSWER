@@ -3,113 +3,119 @@
   "city": "phoenix-az",
   "cityLabel": "Phoenix, AZ",
   "query": "Best chiropractor in Phoenix, AZ for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Desert Valley Chiropractic",
+        "AFC Physical Medicine & Chiropractic Desert Ridge",
+        "The Joint Chiropractic",
         "Hansen Chiropractic",
-        "Hatlen Family Chiropractic",
-        "Gonstead Physical Medicine",
-        "Desert Shadows Chiropractic",
-        "Dr. Douglas Tanner, Chiropractor"
+        "Hatlen Family Chiropractic"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Gonstead Physical Medicine",
         "Hatlen Family Chiropractic",
+        "Desert Valley Chiropractic",
+        "Mountainside Wellness Center, INC",
+        "The Joint Chiropractic",
+        "AFC Physical Medicine & Chiropractic Desert Ridge",
         "Hansen Chiropractic",
-        "Dr. Douglas Tanner, Chiropractor"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Hansen Chiropractic",
-        "Hatlen Family Chiropractic",
-        "Gonstead Physical Medicine",
-        "Desert Shadows Chiropractic",
-        "Dr. Douglas Tanner, Chiropractor"
+        "Webster Family Chiropractic & Wellness Center"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Gonstead Physical Medicine",
-        "Desert Valley Chiropractic",
-        "Mountain Park Chiropractic",
-        "Arizona Life Chiropractic Center",
-        "Tramonto Chiropractic"
+        "Dr. Troy Counselman, DC",
+        "Dr. Susanne Twigg, DC",
+        "Dr. Robert Welch, DC",
+        "Dr. B. Jeffrey Jolley, DC",
+        "Dr. Scott Griffin, DC"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Gonstead Physical Medicine",
+      "name": "AFC Physical Medicine & Chiropractic Desert Ridge",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Dr. Douglas Tanner, Chiropractor",
+      "name": "Desert Valley Chiropractic",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Hansen Chiropractic",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Hatlen Family Chiropractic",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Desert Shadows Chiropractic",
+      "name": "The Joint Chiropractic",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Arizona Life Chiropractic Center",
+      "name": "Dr. B. Jeffrey Jolley, DC",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Desert Valley Chiropractic",
+      "name": "Dr. Robert Welch, DC",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Mountain Park Chiropractic",
+      "name": "Dr. Scott Griffin, DC",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Tramonto Chiropractic",
+      "name": "Dr. Susanne Twigg, DC",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Troy Counselman, DC",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Mountainside Wellness Center, INC",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Webster Family Chiropractic & Wellness Center",
+      "engines": [
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 17
 }

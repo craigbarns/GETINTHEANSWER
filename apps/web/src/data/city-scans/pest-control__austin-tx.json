@@ -3,114 +3,103 @@
   "city": "austin-tx",
   "cityLabel": "Austin, TX",
   "query": "Best pest control company in Austin, TX for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "J&J Pest Control",
         "Roberts Termite & Pest Control",
-        "Absolute Pest Management",
-        "Prescription Pest",
-        "Terminix",
-        "Orkin"
+        "Accurate Termite and Pest Control",
+        "ABC Home & Commercial Services",
+        "The Bug Master"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Prescription Pest",
-        "Absolute Pest Management",
-        "Cowboy Pest Eliminators"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
         "Roberts Termite & Pest Control",
-        "Absolute Pest Management",
-        "Prescription Pest",
-        "Orkin",
-        "ABC Home & Commercial Services"
+        "ABC Home & Commercial Services",
+        "The Bug Master",
+        "Accurate Termite & Pest Control"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Bulwark Exterminating",
-        "Accurate Termite and Pest Control",
+        "Orkin",
+        "ABC Home & Commercial Services",
         "Terminix",
-        "A-Tex Pest Management"
+        "Massey Services",
+        "Prescription Pest"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Absolute Pest Management",
+      "name": "ABC Home & Commercial Services",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Prescription Pest",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Orkin",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
       "name": "Roberts Termite & Pest Control",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Terminix",
+      "name": "The Bug Master",
       "engines": [
         "ChatGPT",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "A-Tex Pest Management",
+      "name": "Accurate Termite & Pest Control",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "ABC Home & Commercial Services",
-      "engines": [
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Accurate Termite and Pest Control",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Bulwark Exterminating",
+      "name": "J&J Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Massey Services",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Cowboy Pest Eliminators",
+      "name": "Orkin",
       "engines": [
-        "Claude"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Prescription Pest",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Terminix",
+      "engines": [
+        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 14
 }

@@ -3,50 +3,37 @@
   "city": "austin-tx",
   "cityLabel": "Austin, TX",
   "query": "Who is the most reliable emergency plumber in Austin, TX for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Roto-Rooter Plumbing & Water Cleanup",
         "Magic Plumbing ATX",
-        "Clarke Kent Plumbing",
+        "Roto-Rooter Plumbing & Water Cleanup",
         "L & P Plumbing, LLC",
-        "1st Home & Commercial Services"
+        "Clarke Kent Plumbing",
+        "Goettl Plumbing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Austin's Greatest Plumbing",
-        "Brett & Sons Plumbing LLC",
-        "Plumbing Outfitters",
         "Magic Plumbing ATX",
-        "Clarke Kent Plumbing",
-        "Johnny Rooter Plumbing",
-        "Cold Is On The Right Plumbing & Air"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Cold Is On The Right Plumbing & Air",
-        "Clarke Kent Plumbing",
-        "Reliant Plumbing",
-        "Johnny Rooter Plumbing",
-        "Goettl's",
-        "L & P Plumbing, LLC",
+        "Plumbing Outfitters",
+        "Brett & Sons Plumbing LLC",
         "Roto-Rooter Plumbing & Water Cleanup",
-        "Magic Plumbing ATX"
+        "L & P Plumbing, LLC",
+        "Clarke Kent Plumbing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Cold Is On The Right Plumbing & Air",
-        "OnCall Plumbing",
-        "Mr. Rooter of Austin",
-        "Radiant Plumbing, Air Conditioning, & Electrical"
+        "O&M Plumbing Services",
+        "Cold Is On The Right",
+        "AAA AUGER Plumbing Services",
+        "Rooterman Plumbing"
       ]
     }
   ],
@@ -55,51 +42,34 @@
       "name": "Clarke Kent Plumbing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Cold Is On The Right Plumbing & Air",
-      "engines": [
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Magic Plumbing ATX",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Johnny Rooter Plumbing",
-      "engines": [
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "L & P Plumbing, LLC",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Magic Plumbing ATX",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "1st Home & Commercial Services",
+      "name": "AAA AUGER Plumbing Services",
       "engines": [
-        "ChatGPT"
+        "Perplexity"
       ]
     },
     {
@@ -115,19 +85,19 @@
       ]
     },
     {
-      "name": "Goettl's",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Mr. Rooter of Austin",
+      "name": "Cold Is On The Right",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "OnCall Plumbing",
+      "name": "Goettl Plumbing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "O&M Plumbing Services",
       "engines": [
         "Perplexity"
       ]
@@ -139,17 +109,11 @@
       ]
     },
     {
-      "name": "Radiant Plumbing, Air Conditioning, & Electrical",
+      "name": "Rooterman Plumbing",
       "engines": [
         "Perplexity"
       ]
-    },
-    {
-      "name": "Reliant Plumbing",
-      "engines": [
-        "Gemini"
-      ]
     }
   ],
-  "totalNamed": 24
+  "totalNamed": 16
 }

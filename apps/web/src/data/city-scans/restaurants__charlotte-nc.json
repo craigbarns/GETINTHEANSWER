@@ -3,38 +3,33 @@
   "city": "charlotte-nc",
   "cityLabel": "Charlotte, NC",
   "query": "Best romantic Italian restaurant with outdoor seating in Charlotte, NC",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Toscana Ristorante Italiano",
-        "North Italia - Charlotte - South End",
-        "Dolce Ristorante"
+        "Indaco",
+        "Mama Ricotta's",
+        "Via Roma",
+        "Arooji's Wine Room"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Toscana Ristorante Italiano"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
         "Toscana Ristorante Italiano",
-        "Fiamma Ristorante",
-        "Dolce Ristorante",
-        "Angeline's",
-        "Maggiano's - Charlotte"
+        "Luce Ristorante",
+        "Indaco"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Toscana",
-        "Via Roma",
-        "Angeline’s"
+        "Toscana Ristorante Italiano",
+        "Luce Ristorante",
+        "Angeline’s",
+        "Via Roma"
       ]
     }
   ],
@@ -44,51 +39,46 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Angeline's",
-      "engines": [
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Dolce Ristorante",
+      "name": "Indaco",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Fiamma Ristorante",
+      "name": "Luce Ristorante",
       "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Maggiano's - Charlotte",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "North Italia - Charlotte - South End",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Toscana",
-      "engines": [
+        "Claude",
         "Perplexity"
       ]
     },
     {
       "name": "Via Roma",
       "engines": [
+        "ChatGPT",
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Angeline’s",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Arooji's Wine Room",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Mama Ricotta's",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],

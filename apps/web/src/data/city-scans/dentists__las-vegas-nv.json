@@ -3,157 +3,116 @@
   "city": "las-vegas-nv",
   "cityLabel": "Las Vegas, NV",
   "query": "Best cosmetic dentist for porcelain veneers in Las Vegas, NV",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Dr. Beatrice A. Stark, DDS",
+        "Rose Cosmetic & Family Dentistry",
         "Dr. Todd Snyder, DDS",
-        "Dr. Marianne Cohan, AACD Accredited",
-        "Dr. Douglas Sandquist, DDS",
-        "Dr. Pouyan Shahrokh, DMD",
-        "Vegas Smile Suite"
+        "Functional Aesthetic Dentistry - Jeffrey Suffoletta, DMD",
+        "Summerlin Dental Solutions - Dr. Marianne Cohan"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Vegas Smile Suite",
         "Summerlin Dental Solutions",
-        "Premier Cosmetic Dentistry",
-        "Custom Dental Solution",
-        "Sandquist Dentistry",
-        "Dental Atelier"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Summerlin Dental Solutions",
-        "Dr. Todd Snyder, DDS",
-        "Dental Atelier",
-        "Sandquist Dentistry",
-        "Las Vegas Dental Group"
+        "Mesa Dental",
+        "Las Vegas Aesthetic Dentistry"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Smile Design Center LV",
-        "True Dentistry",
-        "Nevada Dental Esthetics",
-        "Sedona Ranch Dental & Orthodontics",
-        "Naylor Family Dental",
-        "Gardens Cosmetic & Family Dentistry"
+        "Baldwin Distinctive Dentistry",
+        "Blasco Dental",
+        "Bella Smiles",
+        "Silver State Smiles"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Dental Atelier",
+      "name": "Baldwin Distinctive Dentistry",
       "engines": [
-        "Claude",
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Bella Smiles",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Blasco Dental",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Beatrice A. Stark, DDS",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
       "name": "Dr. Todd Snyder, DDS",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Sandquist Dentistry",
+      "name": "Functional Aesthetic Dentistry - Jeffrey Suffoletta, DMD",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Las Vegas Aesthetic Dentistry",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Mesa Dental",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Rose Cosmetic & Family Dentistry",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Silver State Smiles",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
       "name": "Summerlin Dental Solutions",
       "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Custom Dental Solution",
-      "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Dr. Douglas Sandquist, DDS",
+      "name": "Summerlin Dental Solutions - Dr. Marianne Cohan",
       "engines": [
         "ChatGPT"
-      ]
-    },
-    {
-      "name": "Dr. Marianne Cohan, AACD Accredited",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Dr. Pouyan Shahrokh, DMD",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Gardens Cosmetic & Family Dentistry",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Las Vegas Dental Group",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Naylor Family Dental",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Nevada Dental Esthetics",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Premier Cosmetic Dentistry",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Sedona Ranch Dental & Orthodontics",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Smile Design Center LV",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "True Dentistry",
-      "engines": [
-        "Perplexity"
       ]
     },
     {
       "name": "Vegas Smile Suite",
       "engines": [
-        "ChatGPT"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 13
 }

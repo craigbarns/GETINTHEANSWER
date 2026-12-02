@@ -3,84 +3,86 @@
   "city": "scottsdale-az",
   "cityLabel": "Scottsdale, AZ",
   "query": "Who is the best licensed electrician in Scottsdale, AZ for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Mister Sparky® of Phoenix",
-        "Sparks by Rabbit LLC",
-        "Just Right Electric",
-        "Pokorski Electric",
-        "Dolce Electric"
+        "Mister Sparky® of Scottsdale",
+        "B and D Electric LLC",
+        "Eagle Pro Services",
+        "BETTR Electric",
+        "Dr. Volt Electric"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Pokorski Electric",
-        "Dolce Electric",
-        "Sparks by Rabbit LLC",
-        "Mister Sparky"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Mister Sparky of Phoenix",
-        "Just Right Electric",
-        "Dolce Electric",
-        "Sparks by Rabbit LLC",
-        "Pokorski Electric"
+        "Mister Sparky® of Phoenix",
+        "Az State Electric",
+        "B and D Electric LLC",
+        "Dr. Volt Electric"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Mister Sparky of Scottsdale/Phoenix",
+        "Mister Sparky of Scottsdale",
+        "JP Electric",
+        "Sparks by Rabbit LLC",
+        "Dr. Volt Electric",
+        "SDL Electric LLC",
         "Ignite Electric",
-        "White Brothers Electric LLC",
-        "RJD Electric Services"
+        "RSB Electrical Inc",
+        "AC by J"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Dolce Electric",
+      "name": "Dr. Volt Electric",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Pokorski Electric",
+      "name": "B and D Electric LLC",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Sparks by Rabbit LLC",
+      "name": "Mister Sparky® of Scottsdale",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Just Right Electric",
+      "name": "AC by J",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Mister Sparky® of Phoenix",
+      "name": "Az State Electric",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "BETTR Electric",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Eagle Pro Services",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
@@ -90,29 +92,35 @@
       ]
     },
     {
-      "name": "Mister Sparky",
+      "name": "JP Electric",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Mister Sparky® of Phoenix",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Mister Sparky of Scottsdale/Phoenix",
+      "name": "RSB Electrical Inc",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "RJD Electric Services",
+      "name": "SDL Electric LLC",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "White Brothers Electric LLC",
+      "name": "Sparks by Rabbit LLC",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 17
 }

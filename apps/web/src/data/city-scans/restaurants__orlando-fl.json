@@ -3,119 +3,101 @@
   "city": "orlando-fl",
   "cityLabel": "Orlando, FL",
   "query": "Best romantic Italian restaurant with outdoor seating in Orlando, FL",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "La Luce - Signia by Hilton Bonnet Creek",
-        "Vincenzo Cucina Italiana",
-        "Maria & Enzo's",
-        "Ciao Italia Ristorante"
+        "Café Trastevere Italian Restaurant",
+        "Adriatico Trattoria Italiana",
+        "Anthony's Thornton Park",
+        "La Bella Luna"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Adriatico Trattoria Italiana",
+        "Café Trastevere Italian Restaurant",
         "Vincenzo Cucina Italiana",
-        "La Luce at Signia by Hilton Bonnet Creek",
-        "Christini's Ristorante Italiano"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Christini's Ristorante Italiano",
-        "La Luce",
-        "Terralina Crafted Italian",
-        "Ciao Italia Ristorante",
-        "Vincenzo Cucina Italiana"
+        "Trabucco"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Vincenzo Cucina Italiana",
         "Christini’s Ristorante Italiano",
-        "North Italia",
-        "Enzo’s on the Lake",
-        "Adriatico Trattoria Italiana"
+        "Bice at The Loews Portofino Bay Hotel",
+        "Vincenzo Cucina Italiana",
+        "F&D Woodfired Italian Kitchen",
+        "Luca Turci Italian Restaurant"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Vincenzo Cucina Italiana",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Christini's Ristorante Italiano",
-      "engines": [
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Ciao Italia Ristorante",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
       "name": "Adriatico Trattoria Italiana",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Enzo’s on the Lake",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "La Luce",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "La Luce - Signia by Hilton Bonnet Creek",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "La Luce at Signia by Hilton Bonnet Creek",
-      "engines": [
+        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Maria & Enzo's",
+      "name": "Café Trastevere Italian Restaurant",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Vincenzo Cucina Italiana",
+      "engines": [
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Anthony's Thornton Park",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "North Italia",
+      "name": "Bice at The Loews Portofino Bay Hotel",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Terralina Crafted Italian",
+      "name": "Christini’s Ristorante Italiano",
       "engines": [
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "F&D Woodfired Italian Kitchen",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "La Bella Luna",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Luca Turci Italian Restaurant",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Trabucco",
+      "engines": [
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 13
 }

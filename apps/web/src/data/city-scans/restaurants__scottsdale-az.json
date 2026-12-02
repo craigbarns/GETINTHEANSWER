@@ -3,44 +3,34 @@
   "city": "scottsdale-az",
   "cityLabel": "Scottsdale, AZ",
   "query": "Best romantic Italian restaurant with outdoor seating in Scottsdale, AZ",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Toscana - Wood Fired Italian",
         "Marcellino Ristorante",
-        "Pubblico Italian Eatery",
-        "Virtù Honest Craft",
-        "Sassi Ristorante"
+        "La Zozzona",
+        "Franco's Italian Caffe",
+        "Veneto Trattoria"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Virtù Honest Craft Restaurant",
-        "Toscana - Wood Fired Italian",
-        "Marcellino Ristorante"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Virtù Honest Craft",
         "Marcellino Ristorante",
-        "Toscana - Wood Fired Italian",
-        "Pubblico Italian Eatery",
-        "Sassi Ristorante"
+        "Veneto Trattoria",
+        "La Torretta Ristorante",
+        "Uncle Louie | The Restaurant"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Olive & Ivy",
+        "La Zozzona",
+        "Sexy Roman",
         "Marcellino Ristorante",
-        "Bel Sito Ristorante",
-        "The Italian Daughter",
-        "La Locanda Ristorante Italiano"
+        "Spiga Cucina Italiana",
+        "Vic & Ola’s"
       ]
     }
   ],
@@ -50,69 +40,59 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Toscana - Wood Fired Italian",
+      "name": "La Zozzona",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Pubblico Italian Eatery",
+      "name": "Veneto Trattoria",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Sassi Ristorante",
+      "name": "Franco's Italian Caffe",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Virtù Honest Craft",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Bel Sito Ristorante",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "La Locanda Ristorante Italiano",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Olive & Ivy",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "The Italian Daughter",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Virtù Honest Craft Restaurant",
+      "name": "La Torretta Ristorante",
       "engines": [
         "Claude"
       ]
+    },
+    {
+      "name": "Sexy Roman",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Spiga Cucina Italiana",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Uncle Louie | The Restaurant",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Vic & Ola’s",
+      "engines": [
+        "Perplexity"
+      ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 13
 }

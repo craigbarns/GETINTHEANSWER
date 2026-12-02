@@ -3,96 +3,88 @@
   "city": "austin-tx",
   "cityLabel": "Austin, TX",
   "query": "Best chiropractor in Austin, TX for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Touch of Life Chiropractic",
         "Schroder Chiropractic",
-        "King Chiropractic",
-        "Limitless Chiropractic"
+        "Infinity Sport and Spine",
+        "Welcome Back: Scott Sweeney, DC",
+        "TexStar Chiropractic",
+        "Dr. Justin Swanson, Austin Chiropractic & Acupuncture",
+        "Kapsner Chiropractic Centers"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Touch of Life Chiropractic",
-        "South Lamar Chiropractic",
+        "Infinity Sport and Spine",
+        "Welcome Back: Scott Sweeney, DC",
         "Schroeder Chiropractic",
-        "King Chiropractic"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Touch of Life Chiropractic",
-        "Schroeder Chiropractic",
-        "Limitless Chiropractic"
+        "San Jacinto Chiropractic",
+        "TexStar Chiropractic"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Austin Chiropractic & Rehab",
-        "Austin Disc & Spine",
-        "Lifespring Chiropractic",
-        "Discover Chiropractic"
+        "First Chiropractic",
+        "Back ’n Place Chiropractic",
+        "Stonelake Chiropractic"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Touch of Life Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "King Chiropractic",
+      "name": "Infinity Sport and Spine",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Limitless Chiropractic",
+      "name": "TexStar Chiropractic",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Schroeder Chiropractic",
+      "name": "Welcome Back: Scott Sweeney, DC",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Austin Chiropractic & Rehab",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Austin Disc & Spine",
+      "name": "Back ’n Place Chiropractic",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Discover Chiropractic",
+      "name": "Dr. Justin Swanson, Austin Chiropractic & Acupuncture",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "First Chiropractic",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Lifespring Chiropractic",
+      "name": "Kapsner Chiropractic Centers",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "San Jacinto Chiropractic",
+      "engines": [
+        "Claude"
       ]
     },
     {
@@ -102,11 +94,17 @@
       ]
     },
     {
-      "name": "South Lamar Chiropractic",
+      "name": "Schroeder Chiropractic",
       "engines": [
         "Claude"
       ]
+    },
+    {
+      "name": "Stonelake Chiropractic",
+      "engines": [
+        "Perplexity"
+      ]
     }
   ],
-  "totalNamed": 15
+  "totalNamed": 14
 }

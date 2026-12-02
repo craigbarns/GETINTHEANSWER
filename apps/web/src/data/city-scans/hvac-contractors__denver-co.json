@@ -3,100 +3,66 @@
   "city": "denver-co",
   "cityLabel": "Denver, CO",
   "query": "Who offers 24/7 emergency AC repair near me in Denver, CO?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Fix-it 24/7 Plumbing, Heating, Air & Electric",
+        "Aether Mechanical",
+        "Fortress HVAC",
         "One Hour Heating & Air Conditioning",
-        "Mitchell Heating",
-        "MileHi HVAC",
-        "On Time Heat & Air"
+        "Roots Heating & Air",
+        "Denver's Best Heating and AC Repair"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Fix-it 24/7 Plumbing, Heating, Air & Electric",
-        "Mitchell Heating",
-        "One Hour Heating & Air Conditioning®",
-        "MileHi HVAC",
-        "On Time Heat & Air"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Fix-it 24/7 Plumbing, Heating, Air & Electric",
-        "MileHi HVAC",
-        "Mitchell Heating",
-        "One Hour Air Conditioning & Heating®",
-        "Summit Heating, A/C, Plumbing & Electrical"
+        "Denver's Best Heating and AC Repair",
+        "Fortress HVAC",
+        "One Hour Heat and Air",
+        "Roots HVAC",
+        "Prime Plumbing Heating"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Done Plumbing, Heating, Cooling & Electric",
-        "Right Away Heating & Cooling",
-        "On Time Heat & Air",
+        "MSI Mechanical",
+        "MileHi HVAC",
+        "Accountable Home Services",
+        "Aether Mechanical",
+        "Plumline Services",
         "Denver’s Best Heating & AC Repair",
-        "Roots Heating and Air",
-        "Aire Serv of Denver",
-        "Blue Sky Plumbing, Heating, Cooling & Electric",
-        "Squeak’s Plumbing, Heating & Air"
+        "Right Away Heating & Cooling",
+        "One Hour Air Conditioning & Heating"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Fix-it 24/7 Plumbing, Heating, Air & Electric",
+      "name": "Aether Mechanical",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "MileHi HVAC",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Mitchell Heating",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "On Time Heat & Air",
-      "engines": [
-        "ChatGPT",
-        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "One Hour Heating & Air Conditioning",
+      "name": "Denver's Best Heating and AC Repair",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Aire Serv of Denver",
+      "name": "Fortress HVAC",
       "engines": [
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Blue Sky Plumbing, Heating, Cooling & Electric",
+      "name": "Accountable Home Services",
       "engines": [
         "Perplexity"
       ]
@@ -108,15 +74,45 @@
       ]
     },
     {
-      "name": "Done Plumbing, Heating, Cooling & Electric",
+      "name": "MSI Mechanical",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "One Hour Air Conditioning & Heating®",
+      "name": "MileHi HVAC",
       "engines": [
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "One Hour Air Conditioning & Heating",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "One Hour Heat and Air",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "One Hour Heating & Air Conditioning",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Plumline Services",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Prime Plumbing Heating",
+      "engines": [
+        "Claude"
       ]
     },
     {
@@ -126,23 +122,17 @@
       ]
     },
     {
-      "name": "Roots Heating and Air",
+      "name": "Roots HVAC",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Squeak’s Plumbing, Heating & Air",
+      "name": "Roots Heating & Air",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Summit Heating, A/C, Plumbing & Electrical",
-      "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 18
 }

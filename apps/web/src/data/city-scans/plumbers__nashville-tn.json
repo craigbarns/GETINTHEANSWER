@@ -3,93 +3,113 @@
   "city": "nashville-tn",
   "cityLabel": "Nashville, TN",
   "query": "Who is the most reliable emergency plumber in Nashville, TN for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "100 Percent Plumbing",
         "Mr. Rooter Plumbing of South Nashville",
         "Roto-Rooter Plumbing & Water Cleanup",
-        "Busy Bee Plumbing, Heating, & Air Conditioning"
+        "Avantel Plumber of Nashville TN",
+        "24/7 Emergency Plumber Nashville",
+        "Doctor Drips Plumbing - Nashville"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "100 Percent Plumbing",
         "Mr. Rooter Plumbing of South Nashville",
-        "Roto-Rooter"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "100 Percent Plumbing",
-        "Mr. Rooter Plumbing of South Nashville",
-        "Roto-Rooter Plumbing & Water Cleanup",
+        "Roto-Rooter",
         "Doctor Drips Plumbing - Nashville",
-        "Busy Bee Plumbing, Heating, & Air Conditioning"
+        "615 Plumbing",
+        "Avantel Plumber of Nashville TN"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Mr. Rooter Plumbing of South Nashville",
-        "Roto-Rooter",
-        "Parthenon Plumbing, Heating, & AC Repair"
+        "Roto-Rooter Nashville",
+        "Benjamin Franklin Plumbing of Nashville",
+        "1-Tom-Plumber Nashville",
+        "Kodiak Plumbing",
+        "Parthenon Plumbing"
       ]
     }
   ],
   "businesses": [
     {
+      "name": "Avantel Plumber of Nashville TN",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Doctor Drips Plumbing - Nashville",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
       "name": "Mr. Rooter Plumbing of South Nashville",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
+        "Claude"
+      ]
+    },
+    {
+      "name": "1-Tom-Plumber Nashville",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "100 Percent Plumbing",
+      "name": "24/7 Emergency Plumber Nashville",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Busy Bee Plumbing, Heating, & Air Conditioning",
+      "name": "615 Plumbing",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Benjamin Franklin Plumbing of Nashville",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Kodiak Plumbing",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Parthenon Plumbing",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
       "name": "Roto-Rooter",
       "engines": [
-        "Claude",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Roto-Rooter Nashville",
+      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Doctor Drips Plumbing - Nashville",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Parthenon Plumbing, Heating, & AC Repair",
-      "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     }
   ],

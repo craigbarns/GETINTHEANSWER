@@ -3,54 +3,55 @@
   "city": "tampa-fl",
   "cityLabel": "Tampa, FL",
   "query": "Best romantic Italian restaurant with outdoor seating in Tampa, FL",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Jay Luigi",
-        "Donatello",
-        "Esposito's Italian Restaurant & Bar"
+        "Forbici Modern Italian",
+        "Casa Santo Stefano",
+        "OLIVIA",
+        "Rocca"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Jay Luigi",
-        "Trattoria Pasquale",
-        "Donatello"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Donatello Restaurant",
-        "Rocca",
-        "Jay Luigi"
+        "Casa Santo Stefano",
+        "Forbici Modern Italian",
+        "OLIVIA",
+        "Rocca"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Rocca",
-        "OLIVIA",
-        "La Casa Della Pasta",
-        "The Brother",
-        "BellaBrava New World Trattoria"
+        "Oggi Italian",
+        "BellaBrava Tampa",
+        "La Terrazza Italiana Ristorante Ybor",
+        "Bocelli Modern Italian",
+        "Ava Tampa",
+        "Trattoria Pasquale"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Jay Luigi",
+      "name": "Casa Santo Stefano",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Donatello",
+      "name": "Forbici Modern Italian",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "OLIVIA",
       "engines": [
         "ChatGPT",
         "Claude"
@@ -59,42 +60,36 @@
     {
       "name": "Rocca",
       "engines": [
-        "Gemini",
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "BellaBrava New World Trattoria",
+      "name": "Ava Tampa",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Donatello Restaurant",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Esposito's Italian Restaurant & Bar",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "La Casa Della Pasta",
+      "name": "BellaBrava Tampa",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "OLIVIA",
+      "name": "Bocelli Modern Italian",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "The Brother",
+      "name": "La Terrazza Italiana Ristorante Ybor",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Oggi Italian",
       "engines": [
         "Perplexity"
       ]
@@ -102,7 +97,7 @@
     {
       "name": "Trattoria Pasquale",
       "engines": [
-        "Claude"
+        "Perplexity"
       ]
     }
   ],

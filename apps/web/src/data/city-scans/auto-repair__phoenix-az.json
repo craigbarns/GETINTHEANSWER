@@ -3,115 +3,116 @@
   "city": "phoenix-az",
   "cityLabel": "Phoenix, AZ",
   "query": "Best independent auto repair shop in Phoenix, AZ for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "EuroComp Garage",
-        "Ultimate European Repair",
-        "Tanner Motors",
-        "Elite Bimmer Auto Repair",
-        "Import Car Specialists"
+        "Precision European Auto Repair",
+        "Mercedes & BMW Bimmer Repair",
+        "European Car Specialist",
+        "RAFI AUTO REPAIR",
+        "EuroWorks",
+        "Phoenix European Motors"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "EuroComp Garage",
-        "Ultimate European Repair",
-        "Tanner Motors",
-        "Import Car Specialists"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "EuroComp Garage",
-        "Ultimate European Repair",
-        "Ray's European Garage",
-        "Tanner Motors",
-        "Elite Bimmer Auto Repair"
+        "Precision European Auto Repair",
+        "European Car Specialist",
+        "EuroWorks",
+        "Phoenix European Motors",
+        "Mercedes & BMW Bimmer Repair",
+        "All European Advantage",
+        "Scott's Motor Werks",
+        "Volvo Am I"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "State 48 Autohaus",
         "Precision European Auto Repair",
         "Tanner Motors",
-        "EuroComp Garage",
-        "Bell Road Automotive",
-        "Import Car Specialists",
-        "Elite Bimmer"
+        "Phoenix European Motors"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "EuroComp Garage",
+      "name": "Phoenix European Motors",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Tanner Motors",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Import Car Specialists",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Ultimate European Repair",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Elite Bimmer Auto Repair",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Bell Road Automotive",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Elite Bimmer",
-      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Precision European Auto Repair",
       "engines": [
+        "ChatGPT",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Ray's European Garage",
+      "name": "EuroWorks",
       "engines": [
-        "Gemini"
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "European Car Specialist",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Mercedes & BMW Bimmer Repair",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "All European Advantage",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "RAFI AUTO REPAIR",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Scott's Motor Werks",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "State 48 Autohaus",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Tanner Motors",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Volvo Am I",
+      "engines": [
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 18
 }

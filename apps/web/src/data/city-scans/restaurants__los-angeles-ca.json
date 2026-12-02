@@ -3,116 +3,94 @@
   "city": "los-angeles-ca",
   "cityLabel": "Los Angeles, CA",
   "query": "Best romantic Italian restaurant with outdoor seating in Los Angeles, CA",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Cafe Amici",
-        "Angelini Osteria",
-        "Terroni Beverly",
         "Il Cielo",
-        "Ca' Del Sole"
+        "Giorgio Baldi",
+        "Culina",
+        "Il Moro",
+        "Angelini Osteria"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Il Cielo",
-        "Cafe Amici",
-        "Angelini Osteria"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Cafe Amici",
-        "Il Cielo",
-        "Angelini Osteria",
-        "Ca' Del Sole",
-        "Terroni Beverly"
+        "Il Cielo Gardens Restaurant & Bar",
+        "Giorgio Baldi",
+        "Il Moro"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Fia",
-        "Cento",
-        "Cosetta",
-        "Casalena",
-        "Sogno Toscano"
+        "Il Cielo Gardens Restaurant & Bar",
+        "Locanda Veneta",
+        "Cento Pasta Bar",
+        "Casaléna"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Angelini Osteria",
+      "name": "Giorgio Baldi",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Cafe Amici",
+      "name": "Il Cielo Gardens Restaurant & Bar",
+      "engines": [
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Il Moro",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Angelini Osteria",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Casaléna",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Cento Pasta Bar",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Culina",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
       "name": "Il Cielo",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Ca' Del Sole",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Terroni Beverly",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Casalena",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Cento",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Cosetta",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Fia",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Sogno Toscano",
+      "name": "Locanda Veneta",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 12
 }

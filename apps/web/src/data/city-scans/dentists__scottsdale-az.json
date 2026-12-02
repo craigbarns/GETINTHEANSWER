@@ -3,68 +3,48 @@
   "city": "scottsdale-az",
   "cityLabel": "Scottsdale, AZ",
   "query": "Best cosmetic dentist for porcelain veneers in Scottsdale, AZ",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Scottsdale Cosmetic Dentistry",
-        "S&C Dental",
+        "Alpers Family and Cosmetic Dentistry",
+        "Dr. Ryan DiQuattro, DMD, FAGD",
         "Sonoran Dental Design",
-        "Kallos Dental Aesthetics",
-        "Serenity Smiles"
+        "Davis Dentistry",
+        "Aesthetic Dentistry of Scottsdale"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Kallos Dental Aesthetics",
+        "Alpers Family and Cosmetic Dentistry",
+        "S&C Dental",
+        "Dr. James Jenista - Family & Cosmetic Dentistry",
+        "Dr. Ryan DiQuattro - Cosmetic Dentist",
         "Sonoran Dental Design",
-        "Serenity Smiles",
-        "S&C Dental",
-        "Scottsdale Cosmetic Dentistry"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Kallos Dental Aesthetics",
-        "Scottsdale Cosmetic Dentistry",
-        "S&C Dental",
-        "Serenity Smiles",
-        "Sonoran Dental Design"
+        "Davis Dentistry",
+        "Aesthetic Dentistry of Scottsdale",
+        "Winterholler Dental Implants & Cosmetic Dentistry"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Dental Studio 101",
-        "Scottsdale Smile Center",
-        "North Scottsdale Dentist / Gregory Graber DDS",
-        "Scottsdale Dental Aesthetics",
+        "Alpers Family and Cosmetic Dentistry",
+        "KORsmiles Dental",
         "Kallos Dental Aesthetics",
-        "Davis Dentistry",
-        "Serenity Smiles",
-        "Sonoran Dental Design"
+        "Sonoran Dental Design",
+        "Studio B Smiles"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Kallos Dental Aesthetics",
+      "name": "Alpers Family and Cosmetic Dentistry",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Serenity Smiles",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
@@ -73,56 +53,71 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Aesthetic Dentistry of Scottsdale",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Davis Dentistry",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dr. James Jenista - Family & Cosmetic Dentistry",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dr. Ryan DiQuattro - Cosmetic Dentist",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dr. Ryan DiQuattro, DMD, FAGD",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "KORsmiles Dental",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Kallos Dental Aesthetics",
+      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "S&C Dental",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Scottsdale Cosmetic Dentistry",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Davis Dentistry",
+      "name": "Studio B Smiles",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Dental Studio 101",
+      "name": "Winterholler Dental Implants & Cosmetic Dentistry",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "North Scottsdale Dentist / Gregory Graber DDS",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Scottsdale Dental Aesthetics",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Scottsdale Smile Center",
-      "engines": [
-        "Perplexity"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 18
 }

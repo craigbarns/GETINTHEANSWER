@@ -3,115 +3,105 @@
   "city": "tampa-fl",
   "cityLabel": "Tampa, FL",
   "query": "Who is the best roofing contractor in Tampa, FL for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Tampa Premium Roofing",
-        "Hytz Roofing",
-        "Reese Roofing & Construction",
-        "Rain Right Roofing",
-        "Protek Roofing"
+        "Steadfast Roofing",
+        "Roof Panda",
+        "HP Storm Restoration",
+        "West Florida Roofing",
+        "FLA Roofing and Restoration Inc"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Steadfast Roofing",
         "Tampa Premium Roofing",
-        "Hytz Roofing",
-        "Reese Roofing & Construction",
-        "Protek Roofing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Tampa Premium Roofing",
-        "Hytz Roofing",
-        "Reese Roofing & Construction",
-        "Protek",
-        "Rain Right Roofing"
+        "JA Edwards",
+        "Rescue Roofing of Tampa"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "ROOF PANDA LLC",
         "Westfall Roofing",
-        "Stay-Dry Roofing of Tampa Bay",
-        "RoofClaim",
-        "Southern Pro Restoration",
-        "Integrity Roofing of Florida"
+        "Red Truck Roofing",
+        "Tampa Premium Roofing",
+        "Protek Roofing & Solar"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Hytz Roofing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Reese Roofing & Construction",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Tampa Premium Roofing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Protek Roofing",
+      "name": "Steadfast Roofing",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Rain Right Roofing",
+      "name": "Tampa Premium Roofing",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Claude",
+        "Perplexity"
       ]
     },
     {
-      "name": "Integrity Roofing of Florida",
+      "name": "FLA Roofing and Restoration Inc",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "HP Storm Restoration",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "JA Edwards",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Protek Roofing & Solar",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Protek",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "RoofClaim",
+      "name": "ROOF PANDA LLC",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Southern Pro Restoration",
+      "name": "Red Truck Roofing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Stay-Dry Roofing of Tampa Bay",
+      "name": "Rescue Roofing of Tampa",
       "engines": [
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Roof Panda",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "West Florida Roofing",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
@@ -121,5 +111,5 @@
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 14
 }

@@ -3,44 +3,37 @@
   "city": "tampa-fl",
   "cityLabel": "Tampa, FL",
   "query": "Best chiropractor in Tampa, FL for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Spartan Chiropractic",
         "Disc Doctor Tampa",
-        "Redefine Your Spine",
-        "Tampa Disc Center",
-        "Farkas Chiropractic Clinic"
+        "Pro Health",
+        "Insight Chiropractic & Wellness",
+        "Dr. Thomas I. Rhee",
+        "Chiropractic Care Centre - Dr. Dean Brown"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Pro Health",
+        "Cobb Rehab & Wellness",
+        "True North Chiropractic",
+        "Axis Chiropractic and Rehab Center",
         "Redefine Your Spine",
         "Disc Doctor Tampa",
-        "Tampa Disc Center",
-        "Spartan Chiropractic"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Disc Doctor Tampa",
-        "Redefine Your Spine",
-        "Farkas Chiropractic Clinic",
-        "Spartan Chiropractic",
-        "Total Health Chiropractic Center"
+        "Chiropractic Care Centre"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Chiropractic Care Centre",
-        "Tampa Bay Spine & Sport",
-        "Lifehack Wellness Chiropractic",
-        "Tampa Spine and Wellness"
+        "Dr. Dean Brown at Chiropractic Care Centre",
+        "Tampa Spine and Wellness",
+        "Radiant Wellness Center",
+        "Dr. Joseph Stewart, DC"
       ]
     }
   ],
@@ -49,56 +42,74 @@
       "name": "Disc Doctor Tampa",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Redefine Your Spine",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Spartan Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Farkas Chiropractic Clinic",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Tampa Disc Center",
+      "name": "Pro Health",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
+      "name": "Axis Chiropractic and Rehab Center",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
       "name": "Chiropractic Care Centre",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Lifehack Wellness Chiropractic",
+      "name": "Chiropractic Care Centre - Dr. Dean Brown",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Cobb Rehab & Wellness",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dr. Dean Brown at Chiropractic Care Centre",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Tampa Bay Spine & Sport",
+      "name": "Dr. Joseph Stewart, DC",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Dr. Thomas I. Rhee",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Insight Chiropractic & Wellness",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Radiant Wellness Center",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Redefine Your Spine",
+      "engines": [
+        "Claude"
       ]
     },
     {
@@ -108,11 +119,11 @@
       ]
     },
     {
-      "name": "Total Health Chiropractic Center",
+      "name": "True North Chiropractic",
       "engines": [
-        "Gemini"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 16
 }

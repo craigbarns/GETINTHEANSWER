@@ -3,121 +3,108 @@
   "city": "atlanta-ga",
   "cityLabel": "Atlanta, GA",
   "query": "Top personal injury lawyer in Atlanta, GA with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Goldstein Hayes, LLC",
-        "Rafi Law Firm",
-        "Suggs Law Firm P.C",
-        "McArthur Law Firm",
-        "Spaulding Injury Law"
+        "Goldstein Hayes Trial Lawyers",
+        "Hall & Lampros, LLP",
+        "Spaulding Injury Law",
+        "Weinberg Wheeler",
+        "Munley Law"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "McArthur Law Firm",
-        "Goldstein Hayes, LLC",
-        "Rafi Law Firm"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "LAW & MORAN",
-        "McArthur Law Firm",
-        "Goldstein Hayes, LLC",
-        "Rafi Law Firm",
-        "Spaulding Injury Law"
+        "Goldstein Hayes Trial Lawyers",
+        "Spaulding Injury Law",
+        "Munley Law",
+        "Hall & Lampros"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "The Baer Law Firm",
-        "Tobin Injury Law",
-        "Hammers Law Firm",
-        "Scott Pryor Law Group",
-        "Stewart Miller Simmons Trial Attorneys"
+        "Katherine L. McArthur",
+        "David M. Van Sant",
+        "Thomas John Ashenden",
+        "Butler Prather LLP",
+        "Fried Goldberg LLC"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Goldstein Hayes, LLC",
+      "name": "Goldstein Hayes Trial Lawyers",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "McArthur Law Firm",
+      "name": "Munley Law",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Rafi Law Firm",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Spaulding Injury Law",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Hammers Law Firm",
+      "name": "Butler Prather LLP",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "LAW & MORAN",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Scott Pryor Law Group",
+      "name": "David M. Van Sant",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Stewart Miller Simmons Trial Attorneys",
+      "name": "Fried Goldberg LLC",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Suggs Law Firm P.C",
+      "name": "Hall & Lampros",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Hall & Lampros, LLP",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "The Baer Law Firm",
+      "name": "Katherine L. McArthur",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Tobin Injury Law",
+      "name": "Thomas John Ashenden",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Weinberg Wheeler",
+      "engines": [
+        "ChatGPT"
+      ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 14
 }

@@ -3,47 +3,32 @@
   "city": "chicago-il",
   "cityLabel": "Chicago, IL",
   "query": "Who is the most reliable emergency plumber in Chicago, IL for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Rescue Plumbing",
         "Roto-Rooter Plumbing & Water Cleanup",
-        "Sandoval Plumbing",
-        "MAS Plumbing"
+        "HI-FLO WATER AND SEWER LLC",
+        "PSP Plumbing And Sewer, Inc"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "Rescue Plumbing",
-        "MAS Plumbing",
         "Roto-Rooter Plumbing & Water Cleanup",
-        "Sandoval Plumbing",
-        "Drain King",
-        "HI-FLO Water and Sewer LLC"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Rescue Plumbing",
-        "Roto-Rooter Plumbing & Water Cleanup",
-        "MAS Plumbing",
-        "Sandoval Plumbing",
-        "Drain King",
-        "24 HR Emergency Plumber Chicago INC",
-        "PSP Plumbing And Sewer, Inc",
-        "HI-FLO WATER AND SEWER LLC"
+        "HI-FLO WATER AND SEWER LLC",
+        "Sandoval Plumbing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Roto-Rooter Plumbing & Water Cleanup",
+        "Baethke Plumbing",
         "Rescue Plumbing",
-        "Vanguard Plumbing and Sewer"
+        "Roto-Rooter"
       ]
     }
   ],
@@ -53,67 +38,47 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
+      ]
+    },
+    {
+      "name": "HI-FLO WATER AND SEWER LLC",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Baethke Plumbing",
+      "engines": [
         "Perplexity"
-      ]
-    },
-    {
-      "name": "MAS Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Sandoval Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Drain King",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "HI-FLO Water and Sewer LLC",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "24 HR Emergency Plumber Chicago INC",
-      "engines": [
-        "Gemini"
       ]
     },
     {
       "name": "PSP Plumbing And Sewer, Inc",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Vanguard Plumbing and Sewer",
+      "name": "Roto-Rooter",
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Sandoval Plumbing",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 11
 }

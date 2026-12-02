@@ -3,103 +3,105 @@
   "city": "orlando-fl",
   "cityLabel": "Orlando, FL",
   "query": "Best med spa in Orlando, FL for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "The Princess Injectors®",
-        "Luxe Med Spa Aesthetics",
-        "Winter Park Skin®",
-        "Nectar Aesthetics",
-        "Celine Med Spa"
+        "Evolving Aesthetics",
+        "Nectar Aesthetics® Med Spa",
+        "LUXE Med Spa Aesthetics",
+        "The Vanity Room",
+        "Aesthetic District Medspa",
+        "LightTouch Med Spa"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Winter Park Skin®",
-        "Nectar Aesthetics",
-        "The Princess Injectors®",
-        "Luxe Med Spa Aesthetics",
-        "Très Jolie Medical Spa"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "The Princess Injectors®",
-        "Winter Park Skin® Luxury Med Spa",
-        "Luxe Med Spa Aesthetics",
-        "Très Jolie Medical Spa"
+        "Nectar Aesthetics® Med Spa - Orlando",
+        "Evolving Aesthetics",
+        "Windermere Medical Spa & Laser Institute",
+        "Evolve Aesthetics",
+        "LUXE Med Spa Aesthetics",
+        "The Vanity Room",
+        "Modern Beauty Bar"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "The Palm Medspa + Wellness",
-        "Misk Med Spa & Wellness",
-        "Viomed Spa SoDo",
         "Luxe Med Spa Aesthetics",
-        "Solum Aesthetics Orlando"
+        "Nectar Aesthetics Med Spa",
+        "Bijoux Med Spa & Wellness"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Luxe Med Spa Aesthetics",
+      "name": "LUXE Med Spa Aesthetics",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "The Princess Injectors®",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Nectar Aesthetics",
+      "name": "Evolving Aesthetics",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Très Jolie Medical Spa",
+      "name": "Nectar Aesthetics® Med Spa",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Perplexity"
       ]
     },
     {
-      "name": "Winter Park Skin®",
+      "name": "The Vanity Room",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Celine Med Spa",
+      "name": "Aesthetic District Medspa",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Misk Med Spa & Wellness",
+      "name": "Bijoux Med Spa & Wellness",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Solum Aesthetics Orlando",
+      "name": "Evolve Aesthetics",
       "engines": [
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "LightTouch Med Spa",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Modern Beauty Bar",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Nectar Aesthetics® Med Spa - Orlando",
+      "engines": [
+        "Claude"
       ]
     },
     {
@@ -109,17 +111,11 @@
       ]
     },
     {
-      "name": "Viomed Spa SoDo",
+      "name": "Windermere Medical Spa & Laser Institute",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Winter Park Skin® Luxury Med Spa",
-      "engines": [
-        "Gemini"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 17
 }

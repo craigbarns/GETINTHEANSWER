@@ -3,80 +3,66 @@
   "city": "houston-tx",
   "cityLabel": "Houston, TX",
   "query": "Who is the most reliable emergency plumber in Houston, TX for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "John Moore Services",
+        "Village Plumbing, Air & Electric",
+        "Abacus Plumbing, Air Conditioning, & Electrical",
         "Roto-Rooter",
-        "Abacus Plumbing, Air Conditioning & Electrical",
-        "Spencer's Plumbing",
-        "Texas Quality Plumbing"
+        "Santhoff Plumbing",
+        "AL Rooter Plumbing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "John Moore Services",
-        "Abacus Plumbing, Air Conditioning, & Electrical",
+        "Village Plumbing, Air & Electric",
+        "Abacus Plumbing, Air Conditioning & Electrical",
         "Texas Quality Plumbing",
-        "Spencer's Plumbing"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "John Moore Services",
-        "Abacus Plumbing, Air Conditioning, & Electrical",
-        "Roto-Rooter",
-        "Spencer's Plumbing Services",
-        "Texas Quality Plumbing"
+        "bluefrog Plumbing and Drain of West Houston",
+        "Thomas & Sons Plumbing & Water Heaters"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Roto‑Rooter Houston",
         "ARS/Rescue Rooter",
-        "bluefrog Plumbing + Drain of West Houston"
+        "Royal Flush Affordable Plumbing",
+        "AL Rooter Plumbing",
+        "Village Plumbing, Air & Electric",
+        "Big State Plumbing"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Abacus Plumbing, Air Conditioning & Electrical",
+      "name": "Village Plumbing, Air & Electric",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "AL Rooter Plumbing",
+      "engines": [
+        "ChatGPT",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Abacus Plumbing, Air Conditioning, & Electrical",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "John Moore Services",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Texas Quality Plumbing",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Roto-Rooter",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Spencer's Plumbing",
       "engines": [
         "ChatGPT",
         "Claude"
@@ -89,21 +75,45 @@
       ]
     },
     {
-      "name": "Roto‑Rooter Houston",
+      "name": "Big State Plumbing",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Spencer's Plumbing Services",
+      "name": "Roto-Rooter",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "bluefrog Plumbing + Drain of West Houston",
+      "name": "Royal Flush Affordable Plumbing",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Santhoff Plumbing",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Texas Quality Plumbing",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Thomas & Sons Plumbing & Water Heaters",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "bluefrog Plumbing and Drain of West Houston",
+      "engines": [
+        "Claude"
       ]
     }
   ],

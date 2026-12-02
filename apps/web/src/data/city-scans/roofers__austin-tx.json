@@ -3,113 +3,98 @@
   "city": "austin-tx",
   "cityLabel": "Austin, TX",
   "query": "Who is the best roofing contractor in Austin, TX for storm damage repair?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Austin Roofing Company",
-        "Altitude Roofing",
-        "Skywall Construction",
-        "Impact Roofing & Renovation",
-        "Driftwood Builders Roofing"
+        "Austin Roofing Company & Water Damage (WDR)",
+        "LOA Construction and Austin Roofing",
+        "Cool Roofs - Austin",
+        "Texas Choice Roofing",
+        "Ace Roofing Company"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Altitude Roofing",
-        "Serolf Roofing",
-        "Austin Roofing Company",
-        "Skywall Construction",
-        "Impact Roofing & Renovation"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Altitude Roofing",
-        "Driftwood Builders Roofing",
-        "Austin Roofing Company",
-        "Impact Roofing & Renovation",
-        "Skywall Construction"
+        "Austin Roofing Company & Water Damage - WDR",
+        "Cool Roofs - Austin",
+        "LOA Construction and Austin Roofing",
+        "HD Roofing and Repairs",
+        "Sutton Roofing Company",
+        "Drury Roofing"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "Austin Roofing Company & Water Damage | WDR",
         "Driftwood Builders Roofing",
-        "Right On Roof On",
-        "Texas Roof Damage",
-        "Clear Choice Roofing"
+        "LOA Construction and Austin Roofing"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Altitude Roofing",
+      "name": "Austin Roofing Company & Water Damage (WDR)",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Austin Roofing Company",
+      "name": "LOA Construction and Austin Roofing",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Cool Roofs - Austin",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Ace Roofing Company",
+      "engines": [
+        "ChatGPT"
       ]
     },
     {
       "name": "Driftwood Builders Roofing",
       "engines": [
-        "ChatGPT",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Impact Roofing & Renovation",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Skywall Construction",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Clear Choice Roofing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Right On Roof On",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Serolf Roofing",
+      "name": "Drury Roofing",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Texas Roof Damage",
+      "name": "HD Roofing and Repairs",
       "engines": [
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Sutton Roofing Company",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Texas Choice Roofing",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 14
 }

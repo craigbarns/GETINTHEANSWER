@@ -3,15 +3,16 @@
   "city": "miami-fl",
   "cityLabel": "Miami, FL",
   "query": "Best cosmetic dentist for porcelain veneers in Miami, FL",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Dr. Patty Miami Cosmetic Dentistry",
+        "My Smile Miami",
+        "Smile Design Mia",
         "Art Dental Studio",
-        "Dr. Patty Miami",
-        "Dr. Ramon Bana",
-        "Cosmetistry by Dr. P"
+        "Dr. Irene MarronTarrazzi"
       ]
     },
     {
@@ -19,26 +20,17 @@
       "businesses": [
         "Art Dental Studio",
         "Dr. Patty Miami Cosmetic Dentistry",
-        "Real Smile Dentistry",
-        "Miami Sedation and Cosmetic Dentistry"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Art Dental Studio",
-        "Miami Sedation and Cosmetic Dentistry",
-        "Dr. Patty Miami Cosmetic Dentistry",
-        "Cosmetistry by Dr. P"
+        "Xiluet Smile Design",
+        "The Dental Boutique"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "Sharp Dentistry & Associates",
+        "Dr G Dental Studio",
+        "Xiluet Smile Design",
         "Smile Design Miami",
-        "Miami Veneers",
-        "Smile Dental Center Group",
-        "Miami Center for Cosmetic and Implant Dentistry",
         "Just Smile Miami"
       ]
     }
@@ -48,39 +40,31 @@
       "name": "Art Dental Studio",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Cosmetistry by Dr. P",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Dr. Patty Miami Cosmetic Dentistry",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Miami Sedation and Cosmetic Dentistry",
+      "name": "Xiluet Smile Design",
       "engines": [
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Dr. Patty Miami",
+      "name": "Dr G Dental Studio",
       "engines": [
-        "ChatGPT"
+        "Perplexity"
       ]
     },
     {
-      "name": "Dr. Ramon Bana",
+      "name": "Dr. Irene MarronTarrazzi",
       "engines": [
         "ChatGPT"
       ]
@@ -92,27 +76,21 @@
       ]
     },
     {
-      "name": "Miami Center for Cosmetic and Implant Dentistry",
+      "name": "My Smile Miami",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Sharp Dentistry & Associates",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Miami Veneers",
+      "name": "Smile Design Mia",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Real Smile Dentistry",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Smile Dental Center Group",
-      "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
@@ -120,7 +98,13 @@
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "The Dental Boutique",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 14
 }

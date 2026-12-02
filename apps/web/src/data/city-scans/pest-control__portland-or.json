@@ -3,112 +3,94 @@
   "city": "portland-or",
   "cityLabel": "Portland, OR",
   "query": "Best pest control company in Portland, OR for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "A&A Pest Control",
-        "Terminix",
-        "Deep Roots Pest and Wildlife Innovations",
-        "Moxie Pest Control",
-        "Orkin"
+        "Pointe Pest Control",
+        "Interstate Pest Management",
+        "Insight Pest Control",
+        "EcoCare Pest Control",
+        "The Killers Pest Control"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "A&A Pest Control",
-        "Deep Roots Pest and Wildlife Innovations",
-        "Moxie Pest Control"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "A&A Pest Control",
-        "Deep Roots Pest and Wildlife Innovations, LLC",
-        "Natura Pest Control",
-        "Terminix",
-        "Orkin"
+        "Interstate Pest Management",
+        "Pointe Pest Control - Portland",
+        "Insight Pest Control - Portland",
+        "The Killers Pest Control"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "The Killers Pest Control",
-        "EcoGuard Pest Management",
-        "Pointe Pest Control"
+        "Pointe Pest Control",
+        "Orkin",
+        "Terminix"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "A&A Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Deep Roots Pest and Wildlife Innovations",
+      "name": "Interstate Pest Management",
       "engines": [
         "ChatGPT",
         "Claude"
-      ]
-    },
-    {
-      "name": "Moxie Pest Control",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Orkin",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Terminix",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Deep Roots Pest and Wildlife Innovations, LLC",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "EcoGuard Pest Management",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Natura Pest Control",
-      "engines": [
-        "Gemini"
       ]
     },
     {
       "name": "Pointe Pest Control",
       "engines": [
+        "ChatGPT",
         "Perplexity"
       ]
     },
     {
       "name": "The Killers Pest Control",
       "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "EcoCare Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Insight Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Insight Pest Control - Portland",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Orkin",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Pointe Pest Control - Portland",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Terminix",
+      "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 12
 }

@@ -3,36 +3,25 @@
   "city": "charlotte-nc",
   "cityLabel": "Charlotte, NC",
   "query": "Best independent auto repair shop in Charlotte, NC for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Bravo 4 Autowerks",
-        "Charlotte Star Service",
-        "Swedish Garage",
-        "Eurofed Independence",
-        "Eurofed South End"
+        "GMP Performance",
+        "Dynamic Auto Tune",
+        "The Swedish Connection",
+        "Swedish Garage Inc",
+        "Charlotte Star Service"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Eurowise Service",
-        "Bravo 4 Autowerks",
-        "Eurofed Automotive",
-        "Swedish Garage",
-        "Euro Cars Southend"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Eurowise Service",
-        "Bravo 4 Autowerks",
-        "Eurofed Automotive (South Tryon St.)",
-        "Eurofed South End",
-        "Charlotte Star Service"
+        "Dynamic Auto Tune",
+        "Euro Cars Southend",
+        "Swedish Garage Inc",
+        "GMP Performance"
       ]
     },
     {
@@ -41,27 +30,17 @@
         "Eurowise Service",
         "Dynamic Auto Tune",
         "Eurofed Automotive",
-        "Euro Cars Southend",
-        "Bravo 4 Autowerks",
-        "Indian Trail Imports"
+        "MP Motorwerks",
+        "Charlotte Star Service"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Bravo 4 Autowerks",
+      "name": "Dynamic Auto Tune",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Eurowise Service",
-      "engines": [
-        "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
@@ -69,61 +48,53 @@
       "name": "Charlotte Star Service",
       "engines": [
         "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Euro Cars Southend",
-      "engines": [
-        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Eurofed Automotive",
-      "engines": [
-        "Claude",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Eurofed South End",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Swedish Garage",
+      "name": "GMP Performance",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Dynamic Auto Tune",
+      "name": "Swedish Garage Inc",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Euro Cars Southend",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Eurofed Automotive",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Eurofed Automotive (South Tryon St.)",
+      "name": "Eurowise Service",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Eurofed Independence",
+      "name": "MP Motorwerks",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "The Swedish Connection",
       "engines": [
         "ChatGPT"
       ]
-    },
-    {
-      "name": "Indian Trail Imports",
-      "engines": [
-        "Perplexity"
-      ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 14
 }

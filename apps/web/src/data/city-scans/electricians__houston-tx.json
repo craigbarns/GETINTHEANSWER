@@ -3,82 +3,57 @@
   "city": "houston-tx",
   "cityLabel": "Houston, TX",
   "query": "Who is the best licensed electrician in Houston, TX for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "JNL Electric",
-        "Pokorski Electric",
-        "Colwell Electric",
-        "ENE Electrical",
-        "SEAR Electric"
+        "Mister Sparky Electrician Houston",
+        "Golden Service Electric",
+        "Nextdoor Electric",
+        "Mr. Electric of Houston Midtown",
+        "Definite Electric",
+        "Southern Electrical Services",
+        "VCG Electrical Services"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "JN'L Electric",
-        "Colwell Electric",
-        "ENE Electrical",
-        "SEAR Electric",
-        "Pokorski Electric"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "JN'L Electric",
+        "Definite Electric",
         "Southern Electrical Services",
-        "Colwell Electric",
-        "ENE Electrical",
-        "Pokorski Electric"
+        "VCG Electrical Services"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Mister Sparky Houston",
         "Emergency Electrician Houston",
-        "Houston Electric Experts"
+        "Houston Electric Experts",
+        "JN'L Electric",
+        "The Local Electrician",
+        "VCG Electrical Services"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Colwell Electric",
+      "name": "VCG Electrical Services",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "ENE Electrical",
+      "name": "Definite Electric",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "JNL Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Pokorski Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "SEAR Electric",
+      "name": "Southern Electrical Services",
       "engines": [
         "ChatGPT",
         "Claude"
@@ -91,23 +66,47 @@
       ]
     },
     {
+      "name": "Golden Service Electric",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
       "name": "Houston Electric Experts",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Mister Sparky Houston",
+      "name": "JN'L Electric",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Southern Electrical Services",
+      "name": "Mister Sparky Electrician Houston",
       "engines": [
-        "Gemini"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Mr. Electric of Houston Midtown",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Nextdoor Electric",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "The Local Electrician",
+      "engines": [
+        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 15
 }

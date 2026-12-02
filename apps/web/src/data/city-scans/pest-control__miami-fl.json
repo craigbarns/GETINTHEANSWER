@@ -3,90 +3,39 @@
   "city": "miami-fl",
   "cityLabel": "Miami, FL",
   "query": "Best pest control company in Miami, FL for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "AL-FLEX Exterminators",
-        "Massey Services",
+        "Truly Nolen Pest & Termite Control",
         "Terminix",
-        "Apex Termite & Pest Miami",
-        "Miami Termite Pros"
+        "Quality Termite and Pest Control, LLC",
+        "Avay Pest Control, Inc",
+        "Hawx Pest Control",
+        "5 Star Pest Services"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "AL-FLEX Exterminators",
-        "Massey Services",
-        "Apex Termite & Pest Miami"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "AL-FLEX Exterminators",
-        "Massey Services",
-        "Orkin",
-        "Apex Termite & Pest Miami",
-        "Miami Termite Pros"
+        "Quality Termite and Pest Control",
+        "Truly Nolen Pest & Termite Control",
+        "Florida Pest Control",
+        "Terminix Miami Branch"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Native Pest Management",
+        "Massey Services",
         "Terminix",
-        "Orkin",
-        "Florida Termite Guys",
-        "Martian Pest Control",
-        "Al-Flex Exterminators",
-        "Flash Termite",
-        "Bye Bye Termites"
+        "Al-Flex Exterminators"
       ]
     }
   ],
   "businesses": [
-    {
-      "name": "AL-FLEX Exterminators",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Apex Termite & Pest Miami",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Massey Services",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Miami Termite Pros",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Orkin",
-      "engines": [
-        "Gemini",
-        "Perplexity"
-      ]
-    },
     {
       "name": "Terminix",
       "engines": [
@@ -95,25 +44,44 @@
       ]
     },
     {
-      "name": "Bye Bye Termites",
+      "name": "Truly Nolen Pest & Termite Control",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "5 Star Pest Services",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Al-Flex Exterminators",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Flash Termite",
+      "name": "Avay Pest Control, Inc",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Florida Termite Guys",
+      "name": "Florida Pest Control",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Martian Pest Control",
+      "name": "Hawx Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Massey Services",
       "engines": [
         "Perplexity"
       ]
@@ -123,7 +91,25 @@
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Quality Termite and Pest Control",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Quality Termite and Pest Control, LLC",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Terminix Miami Branch",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 14
 }

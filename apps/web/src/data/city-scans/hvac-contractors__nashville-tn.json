@@ -3,81 +3,69 @@
   "city": "nashville-tn",
   "cityLabel": "Nashville, TN",
   "query": "Who offers 24/7 emergency AC repair near me in Nashville, TN?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Service Experts",
+        "Service Experts Nashville",
         "Frog Air",
+        "Hiller",
         "One Hour Heating & Air Conditioning",
-        "Aire Serv of Nashville",
-        "Alpha HVAC Nashville"
+        "Capitol Climate"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Service Experts",
-        "One Hour Heating & Air Conditioning of Nashville",
-        "Hiller",
-        "Aire Serv of Nashville"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Service Experts",
+        "Service Experts Nashville",
         "Frog Air",
-        "Alpha HVAC Nashville",
-        "Aire Serv of Nashville",
-        "A/C Plus Heating & Cooling"
+        "Hiller",
+        "One Hour Heating & Air Conditioning of Nashville",
+        "Capitol Climate"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Coolray",
-        "Haskins Heating & Cooling",
+        "Service Experts Nashville",
+        "Hughes HVAC",
         "Frog Air",
-        "Lee Company",
-        "Cervino Heating & Air",
-        "Happy Hiller",
-        "Busy Bee Plumbing, Heating, & Air Conditioning",
-        "One Hour Heating & Air Conditioning of Nashville"
+        "Aire Serv of Nashville",
+        "One Hour Heating & Air Conditioning of Nashville",
+        "Lee Company"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Aire Serv of Nashville",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
       "name": "Frog Air",
       "engines": [
         "ChatGPT",
-        "Gemini",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "Service Experts",
+      "name": "Service Experts Nashville",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Alpha HVAC Nashville",
+      "name": "Capitol Climate",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Hiller",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
@@ -88,45 +76,15 @@
       ]
     },
     {
-      "name": "A/C Plus Heating & Cooling",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Busy Bee Plumbing, Heating, & Air Conditioning",
+      "name": "Aire Serv of Nashville",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Cervino Heating & Air",
+      "name": "Hughes HVAC",
       "engines": [
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Coolray",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Happy Hiller",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Haskins Heating & Cooling",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Hiller",
-      "engines": [
-        "Claude"
       ]
     },
     {
@@ -142,5 +100,5 @@
       ]
     }
   ],
-  "totalNamed": 22
+  "totalNamed": 16
 }

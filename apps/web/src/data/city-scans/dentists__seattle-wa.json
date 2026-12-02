@@ -3,109 +3,100 @@
   "city": "seattle-wa",
   "cityLabel": "Seattle, WA",
   "query": "Best cosmetic dentist for porcelain veneers in Seattle, WA",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "4th & Seneca Dental",
+        "Jihyon Kim, D.D.S",
+        "Markeson Family & Cosmetic Dentistry",
+        "Thomas McKenny, DDS & Associates",
         "Advanced Cosmetic & Implant Dentistry",
-        "Smile Ballard",
-        "Green Lake Cosmetic Dentistry",
-        "Jahyun Koo DDS"
+        "Smile Ballard"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Advanced Cosmetic & Implant Dentistry",
+        "4th & Seneca Dental",
         "Smile Ballard",
-        "Green Lake Cosmetic Dentistry",
-        "North Seattle Smiles",
-        "Aesthetic Dental Associates"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Advanced Cosmetic & Implant Dentistry",
-        "Smile Ballard",
-        "Green Lake Cosmetic Dentistry",
-        "North Seattle Smiles",
-        "Aesthetic Dental Associates"
+        "South Seattle Smiles",
+        "Markeson Family & Cosmetic Dentistry",
+        "Haalo Dentistry | Dr. Sue Kim Vetter",
+        "Evergreen Smile Studio"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Seattle Specialty Dentistry",
-        "Smile Ballard / Dr. Curalli",
-        "Green Lake Cosmetic Dentistry",
-        "4th & Seneca Dental",
-        "Seattle Dental Studio",
-        "Cindy Tseng, DDS"
+        "Moritis & Shin Dentistry",
+        "Best Dentistry",
+        "Da Vinci Dental"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Green Lake Cosmetic Dentistry",
+      "name": "4th & Seneca Dental",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Advanced Cosmetic & Implant Dentistry",
+      "name": "Markeson Family & Cosmetic Dentistry",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Smile Ballard",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Aesthetic Dental Associates",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "North Seattle Smiles",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "4th & Seneca Dental",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Cindy Tseng, DDS",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Jahyun Koo DDS",
+      "name": "Advanced Cosmetic & Implant Dentistry",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Seattle Dental Studio",
+      "name": "Best Dentistry",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Da Vinci Dental",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Evergreen Smile Studio",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Haalo Dentistry | Dr. Sue Kim Vetter",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Jihyon Kim, D.D.S",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Moritis & Shin Dentistry",
       "engines": [
         "Perplexity"
       ]
@@ -117,11 +108,17 @@
       ]
     },
     {
-      "name": "Smile Ballard / Dr. Curalli",
+      "name": "South Seattle Smiles",
       "engines": [
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Thomas McKenny, DDS & Associates",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 16
 }

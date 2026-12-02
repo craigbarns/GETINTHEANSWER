@@ -3,118 +3,112 @@
   "city": "orlando-fl",
   "cityLabel": "Orlando, FL",
   "query": "Best cosmetic dentist for porcelain veneers in Orlando, FL",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Koyfman Dental",
-        "Dr. John E. Russo, DMD",
-        "Dr. Patricia Roach",
-        "Smile Center of Orlando",
-        "Maple Dentistry"
+        "Lake Lucerne Cosmetic and Implant Dentistry",
+        "John E. Russo, DMD Family and Cosmetic Dentistry",
+        "Dynamic Smile Design",
+        "OC Smiles",
+        "Sparkle Dental"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Maple Dentistry Orlando",
+        "Lake Lucerne Cosmetic and Implant Dentistry",
+        "OC Smiles",
+        "John E. Russo, DMD Family and Cosmetic Dentistry",
+        "Dynamic Smile Design",
         "Koyfman Dental",
-        "Orlando Advanced Dentists",
-        "Smile Center of Orlando",
-        "Dr. John E. Russo, DMD"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Maple Dentistry",
-        "Koyfman Dental",
-        "Orlando Advanced Dentists",
-        "Dr. John E. Russo, DMD",
-        "Smile Center of Orlando"
+        "Smile 4 Me Dental",
+        "Sparkle Dental"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Dr. John E. Russo",
-        "Dr. Patricia Roach at Orlando Advanced Dental",
-        "Koyfman Dental",
-        "East Orlando Dental"
+        "Hillcrest Dental",
+        "Lake Lucerne Cosmetic & Implant Dentistry",
+        "Venetian Pointe Dentistry",
+        "Orlando Advanced Dentists"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Koyfman Dental",
+      "name": "Dynamic Smile Design",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
+        "Claude"
+      ]
+    },
+    {
+      "name": "John E. Russo, DMD Family and Cosmetic Dentistry",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Lake Lucerne Cosmetic and Implant Dentistry",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "OC Smiles",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Sparkle Dental",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Hillcrest Dental",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Dr. John E. Russo, DMD",
+      "name": "Koyfman Dental",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Smile Center of Orlando",
+      "name": "Lake Lucerne Cosmetic & Implant Dentistry",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Maple Dentistry",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
       "name": "Orlando Advanced Dentists",
       "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Dr. John E. Russo",
-      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Dr. Patricia Roach",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Dr. Patricia Roach at Orlando Advanced Dental",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "East Orlando Dental",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Maple Dentistry Orlando",
+      "name": "Smile 4 Me Dental",
       "engines": [
         "Claude"
       ]
+    },
+    {
+      "name": "Venetian Pointe Dentistry",
+      "engines": [
+        "Perplexity"
+      ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 16
 }

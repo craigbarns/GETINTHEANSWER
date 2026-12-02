@@ -3,77 +3,61 @@
   "city": "austin-tx",
   "cityLabel": "Austin, TX",
   "query": "Top personal injury lawyer in Austin, TX with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Michael Guajardo",
-        "Joe Lopez Law",
-        "Adam Loewy",
-        "Jay Doyle"
+        "Dow Law Firm",
+        "Dang Law Group",
+        "Howry Breen & Herman",
+        "Byrd Davis Law Firm",
+        "Guajardo Injury Law"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Guajardo Injury Law",
-        "Personal Injury Lawyer",
-        "Joe Lopez Law",
-        "Law Offices of Jay Doyle"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Guajardo Injury Law",
-        "The Law Offices of Jay Doyle, P.C",
-        "Joe Lopez Law"
+        "Dow Law Firm",
+        "Dang Law Group",
+        "The Carlson Law Firm",
+        "Steven C. Lee, Texas Personal Injury Attorney"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Thomas J. Henry Law",
-        "Howry Breen & Herman LLP",
         "FVF Law Firm",
-        "Adam Loewy / Loewy Law Firm",
-        "Danny Daniel"
+        "Byrd Davis Alden & Henrichson, LLP",
+        "Sandoval & James Car Accident & Personal Injury Lawyers Austin"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Joe Lopez Law",
+      "name": "Dang Law Group",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Guajardo Injury Law",
+      "name": "Dow Law Firm",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Adam Loewy",
+      "name": "Byrd Davis Alden & Henrichson, LLP",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Byrd Davis Law Firm",
       "engines": [
         "ChatGPT"
-      ]
-    },
-    {
-      "name": "Adam Loewy / Loewy Law Firm",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Danny Daniel",
-      "engines": [
-        "Perplexity"
       ]
     },
     {
@@ -83,47 +67,35 @@
       ]
     },
     {
-      "name": "Howry Breen & Herman LLP",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Jay Doyle",
+      "name": "Guajardo Injury Law",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Law Offices of Jay Doyle",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Michael Guajardo",
+      "name": "Howry Breen & Herman",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Personal Injury Lawyer",
+      "name": "Sandoval & James Car Accident & Personal Injury Lawyers Austin",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Steven C. Lee, Texas Personal Injury Attorney",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "The Law Offices of Jay Doyle, P.C",
+      "name": "The Carlson Law Firm",
       "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Thomas J. Henry Law",
-      "engines": [
-        "Perplexity"
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 16
+  "totalNamed": 12
 }

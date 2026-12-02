@@ -3,96 +3,83 @@
   "city": "san-antonio-tx",
   "cityLabel": "San Antonio, TX",
   "query": "Who is the most reliable emergency plumber in San Antonio, TX for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Chambliss Plumbing Company",
-        "Big City Plumbing, LLC",
+        "Bluebonnet Plumbing",
         "PlumbSmart",
-        "Roto-Rooter Plumbing & Water Cleanup"
+        "Roto-Rooter Plumbing & Water Cleanup",
+        "Stultz Plumbing",
+        "Goettl",
+        "Pocket Plumber"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Chambliss Plumbing Company",
-        "Roto-Rooter",
-        "Jon Wayne",
-        "Goettl"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Chambliss Plumbing Company",
-        "Goettl",
-        "Roto-Rooter",
-        "Jon Wayne",
-        "Beyer Plumbing"
+        "PlumbSmart",
+        "Roto-Rooter Plumbing & Water Cleanup",
+        "Stultz Plumbing",
+        "Aramendia Plumbing, Heating and Air"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Roto-Rooter San Antonio",
-        "Reliant Plumbing",
-        "Benjamin Franklin Plumbing Northeast San Antonio",
-        "SewerTV Hydro Jetting and Plumbing"
+        "Stultz Plumbing",
+        "SewerTV Hydro Jetting and Plumbing",
+        "PlumbSmart",
+        "Roto-Rooter",
+        "Reliant Plumbing"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Chambliss Plumbing Company",
+      "name": "PlumbSmart",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Goettl",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Jon Wayne",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Roto-Rooter",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Benjamin Franklin Plumbing Northeast San Antonio",
-      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Beyer Plumbing",
+      "name": "Stultz Plumbing",
       "engines": [
-        "Gemini"
+        "ChatGPT",
+        "Claude",
+        "Perplexity"
       ]
     },
     {
-      "name": "Big City Plumbing, LLC",
+      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Aramendia Plumbing, Heating and Air",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Bluebonnet Plumbing",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "PlumbSmart",
+      "name": "Goettl",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Pocket Plumber",
       "engines": [
         "ChatGPT"
       ]
@@ -104,13 +91,7 @@
       ]
     },
     {
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Roto-Rooter San Antonio",
+      "name": "Roto-Rooter",
       "engines": [
         "Perplexity"
       ]
@@ -122,5 +103,5 @@
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 15
 }

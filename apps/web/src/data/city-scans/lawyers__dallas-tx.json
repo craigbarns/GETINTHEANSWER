@@ -3,85 +3,61 @@
   "city": "dallas-tx",
   "cityLabel": "Dallas, TX",
   "query": "Top personal injury lawyer in Dallas, TX with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Jay Murray",
-        "Michael P. Lyons",
-        "Bill Curtis",
-        "Laura Benitez Geisler",
-        "Mark D. Frenkel"
+        "Miller Weisbrod Olesky",
+        "Crain Brogdon",
+        "Don Tittle Law",
+        "Ted Lyon"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Lyons & Simmons, LLP",
-        "Jay Murray",
-        "Laura Benitez Geisler",
-        "Curtis Law Group",
-        "Frenkel Firm"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Lyons & Simmons, LLP",
-        "Curtis Law Group",
-        "Jay Murray Personal Injury Lawyers",
-        "Frenkel & Frenkel"
+        "Miller Weisbrod Olesky LLP",
+        "Crain Brogdon",
+        "Ted B. Lyon Jr",
+        "Reyes Law"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Hamilton Wingo",
-        "Aldous Law",
-        "Mullen & Mullen",
-        "Lyons & Simmons",
-        "Emery Brett Ledger"
+        "Frank L. Branson",
+        "Charla G. Aldous",
+        "Thompson Law",
+        "Ryan L. Thompson",
+        "Jason B. Stephens",
+        "Emery Brett Ledger",
+        "Alexander Michael Begum"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Curtis Law Group",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Jay Murray",
+      "name": "Crain Brogdon",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Laura Benitez Geisler",
-      "engines": [
-        "ChatGPT",
-        "Claude"
-      ]
-    },
-    {
-      "name": "Lyons & Simmons, LLP",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Aldous Law",
+      "name": "Alexander Michael Begum",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Bill Curtis",
+      "name": "Charla G. Aldous",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Don Tittle Law",
       "engines": [
         "ChatGPT"
       ]
@@ -93,53 +69,59 @@
       ]
     },
     {
-      "name": "Frenkel & Frenkel",
+      "name": "Frank L. Branson",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Frenkel Firm",
+      "name": "Jason B. Stephens",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Miller Weisbrod Olesky",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Miller Weisbrod Olesky LLP",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Hamilton Wingo",
+      "name": "Reyes Law",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Ryan L. Thompson",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Jay Murray Personal Injury Lawyers",
+      "name": "Ted B. Lyon Jr",
       "engines": [
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Lyons & Simmons",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Mark D. Frenkel",
+      "name": "Ted Lyon",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Michael P. Lyons",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Mullen & Mullen",
+      "name": "Thompson Law",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 15
 }

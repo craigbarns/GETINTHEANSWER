@@ -3,128 +3,107 @@
   "city": "houston-tx",
   "cityLabel": "Houston, TX",
   "query": "Best med spa in Houston, TX for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Aven Medspa",
-        "River Oaks Galleria Med Spa",
-        "It’s a Secret Med Spa",
-        "Beverly Hills Rejuvenation Center (BHRC)"
+        "PurA Medical Aesthetics",
+        "Dream Aesthetics Medspa",
+        "NakedMD Med Spa Houston",
+        "SkinSpirit - Rice Village",
+        "milk + honey"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "River Oaks Galleria Med Spa",
-        "Beverly Hills Rejuvenation Center (BHRC) River Oaks",
-        "Glow Medical Aesthetics",
-        "Aven Medspa",
-        "It's a Secret Med Spa"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "River Oaks Galleria Med Spa (ROG Medspa)",
-        "Aven Medspa",
-        "Glow Medical Aesthetics",
-        "It’s a Secret Med Spa",
-        "Beverly Hills Rejuvenation Center (BHRC) River Oaks"
+        "PurA Medical Aesthetics",
+        "Dream Aesthetics Medspa",
+        "NakedMD Med Spa Houston",
+        "SkinSpirit - Rice Village",
+        "Celeb Aesthetics & Wellness",
+        "Skin Pharm"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "DermaTouch RN",
         "Dream Aesthetics Medspa",
-        "Persona Med Spa",
-        "Natural Balance Aesthetics",
-        "VG Medical Spa"
+        "PurA Medical Aesthetics",
+        "Nia Aesthetics MD",
+        "Skin Shop medSpa",
+        "ZO Skin Centre Houston"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Aven Medspa",
+      "name": "Dream Aesthetics Medspa",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "It’s a Secret Med Spa",
+      "name": "PurA Medical Aesthetics",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Beverly Hills Rejuvenation Center (BHRC) River Oaks",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Glow Medical Aesthetics",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "River Oaks Galleria Med Spa",
+      "name": "NakedMD Med Spa Houston",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Beverly Hills Rejuvenation Center (BHRC)",
+      "name": "SkinSpirit - Rice Village",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Celeb Aesthetics & Wellness",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Nia Aesthetics MD",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Skin Pharm",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Skin Shop medSpa",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "ZO Skin Centre Houston",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "milk + honey",
       "engines": [
         "ChatGPT"
       ]
-    },
-    {
-      "name": "DermaTouch RN",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dream Aesthetics Medspa",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Natural Balance Aesthetics",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Persona Med Spa",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "River Oaks Galleria Med Spa (ROG Medspa)",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "VG Medical Spa",
-      "engines": [
-        "Perplexity"
-      ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 16
 }

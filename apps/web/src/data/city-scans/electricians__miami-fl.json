@@ -3,100 +3,93 @@
   "city": "miami-fl",
   "cityLabel": "Miami, FL",
   "query": "Who is the best licensed electrician in Miami, FL for an emergency callout?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "Solomon Electric",
-        "Langer Electric Service Co",
-        "Pokorski Electric",
-        "Xmart Power"
+        "Miami Electric Wizards",
+        "My Angel Service",
+        "JC Advanced Electric LLC",
+        "Y&M Electrical Contractor"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Pokorski Electric",
         "Solomon Electric",
-        "Langer Electric Service Co",
-        "Xmart Power",
-        "S.E. Bates Electric"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Langer Electric Service Co",
-        "Pokorski Electric",
-        "Solomon Electric"
+        "Miami Electric Wizards",
+        "Y&M Electrical Contractor",
+        "JC Advanced Electric LLC"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Miami Electrical Contractors LLC",
-        "South Florida Electrical",
-        "Bates Electric of Miami"
+        "My Angel Service",
+        "WireMasters Electric",
+        "Trusted Electrical Solutions",
+        "Legacy Electrical Contractors",
+        "Solomon Electric"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Langer Electric Service Co",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Pokorski Electric",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
       "name": "Solomon Electric",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Xmart Power",
+      "name": "JC Advanced Electric LLC",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Bates Electric of Miami",
+      "name": "Miami Electric Wizards",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Miami Electrical Contractors LLC",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "S.E. Bates Electric",
-      "engines": [
+        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "South Florida Electrical",
+      "name": "My Angel Service",
+      "engines": [
+        "ChatGPT",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Y&M Electrical Contractor",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Legacy Electrical Contractors",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Trusted Electrical Solutions",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "WireMasters Electric",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 15
+  "totalNamed": 14
 }

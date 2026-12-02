@@ -3,125 +3,113 @@
   "city": "scottsdale-az",
   "cityLabel": "Scottsdale, AZ",
   "query": "Top personal injury lawyer in Scottsdale, AZ with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Scottsdale Injury Lawyers LLC",
         "Yearin Law Office",
-        "Knapp & Roberts",
-        "Lawrence Lazzara",
-        "Gallagher & Kennedy"
+        "Thomas Law PLLC",
+        "Tanveer A. Shah",
+        "John Evans Injury Law",
+        "KRLG Injury Lawyers"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Scottsdale Injury Lawyers LLC",
-        "Yearin Law Office",
-        "Knapp & Roberts",
-        "KRLG Injury Lawyers",
-        "Blackwell Ruiz"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Yearin Law Office",
-        "Knapp & Roberts",
-        "Scottsdale Injury Lawyers LLC",
-        "KRLG Injury Lawyers"
+        "Viper Law Group",
+        "Yearin Law Offices",
+        "Thomas Law PLLC",
+        "John Evans Injury Law"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Donald G. Yearin",
-        "Gallagher & Kennedy",
-        "Ed Parra",
-        "Freddy Saavedra",
-        "Skiver Bradley",
-        "Yearin Law Office"
+        "Frank Powers / Harris, Powers & Cunningham PLLC",
+        "Parham Hakimi / Select Law",
+        "John Kelly / Kelly Law Team",
+        "Richard Suzuki",
+        "Colby Ryan Kanouse / Stone Rose Law"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Yearin Law Office",
+      "name": "John Evans Injury Law",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Thomas Law PLLC",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Colby Ryan Kanouse / Stone Rose Law",
+      "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Knapp & Roberts",
+      "name": "Frank Powers / Harris, Powers & Cunningham PLLC",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Scottsdale Injury Lawyers LLC",
+      "name": "John Kelly / Kelly Law Team",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Gallagher & Kennedy",
-      "engines": [
-        "ChatGPT",
         "Perplexity"
       ]
     },
     {
       "name": "KRLG Injury Lawyers",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Blackwell Ruiz",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Donald G. Yearin",
+      "name": "Parham Hakimi / Select Law",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Ed Parra",
+      "name": "Richard Suzuki",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Freddy Saavedra",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Lawrence Lazzara",
+      "name": "Tanveer A. Shah",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Skiver Bradley",
+      "name": "Viper Law Group",
       "engines": [
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Yearin Law Office",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Yearin Law Offices",
+      "engines": [
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 14
 }

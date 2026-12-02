@@ -3,43 +3,34 @@
   "city": "orlando-fl",
   "cityLabel": "Orlando, FL",
   "query": "Best pest control company in Orlando, FL for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Turner Pest Control",
-        "Orkin",
+        "Clements Pest Control",
+        "Panther Pest Control",
         "Terminix",
-        "Orlando Termite Control"
+        "Pro Service Pest Solutions",
+        "Orkin"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Turner Pest Control",
-        "Orkin",
-        "Terminix",
-        "Orlando Termite Control"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Turner Pest Control",
-        "Terminix",
-        "Orkin",
-        "Truly Nolen"
+        "Solve Pest Pros",
+        "Aruza Pest Control",
+        "Massey Services Pest Control",
+        "LydyBug Pest Control",
+        "Truly Nolen Pest & Termite Control"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "Massey Services",
         "Orkin",
-        "Terminix",
-        "Turner Pest Control",
-        "Truly Nolen",
-        "All American Pest Control"
+        "Best Pest Control"
       ]
     }
   ],
@@ -48,49 +39,75 @@
       "name": "Orkin",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Aruza Pest Control",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Best Pest Control",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Clements Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "LydyBug Pest Control",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Massey Services",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Massey Services Pest Control",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Panther Pest Control",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Pro Service Pest Solutions",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Solve Pest Pros",
+      "engines": [
+        "Claude"
       ]
     },
     {
       "name": "Terminix",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Turner Pest Control",
+      "name": "Truly Nolen Pest & Termite Control",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Orlando Termite Control",
-      "engines": [
-        "ChatGPT",
         "Claude"
-      ]
-    },
-    {
-      "name": "Truly Nolen",
-      "engines": [
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "All American Pest Control",
-      "engines": [
-        "Perplexity"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 13
 }

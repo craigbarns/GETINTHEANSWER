@@ -3,115 +3,114 @@
   "city": "los-angeles-ca",
   "cityLabel": "Los Angeles, CA",
   "query": "Best independent auto repair shop in Los Angeles, CA for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "John’s European Auto Service",
-        "European Motors",
+        "Automed Euro",
+        "Euro-Tech Motors",
+        "Johanns Independent Mercedes",
         "Ingolstadt West",
-        "Otto's European Auto",
-        "Armando’s European Automotive"
+        "John’s European Auto Service",
+        "BimmerTech Pro"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "John's European Auto Service",
         "Euro-Tech Motors",
-        "Ingolstadt West",
-        "Automed Euro",
-        "Otto's European Auto"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
+        "Johanns Independent Mercedes",
+        "BIMMERTECH PRO",
         "John's European Auto Service",
-        "Ingolstadt West",
-        "European Motors",
         "Automed Euro",
-        "Otto's European Auto"
+        "Ingolstadt West, German Auto Specialists"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "Otto’s European Coach Werks",
+        "Monaco Motors",
         "Automed Euro",
-        "Euro-Tech Motors",
-        "Otto’s European Auto",
-        "D&A European Car Care",
-        "West Coast Tire & Service"
+        "European Auto Works",
+        "EuroSpec Motoring"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Otto's European Auto",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
       "name": "Automed Euro",
       "engines": [
+        "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Ingolstadt West",
+      "name": "BimmerTech Pro",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Euro-Tech Motors",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Johanns Independent Mercedes",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "John’s European Auto Service",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Euro-Tech Motors",
+      "name": "EuroSpec Motoring",
       "engines": [
-        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "European Motors",
+      "name": "European Auto Works",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Armando’s European Automotive",
+      "name": "Ingolstadt West",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "D&A European Car Care",
+      "name": "Ingolstadt West, German Auto Specialists",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Monaco Motors",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "West Coast Tire & Service",
+      "name": "Otto’s European Coach Werks",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 17
 }

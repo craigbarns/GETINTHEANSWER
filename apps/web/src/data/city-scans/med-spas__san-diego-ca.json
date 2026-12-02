@@ -3,45 +3,38 @@
   "city": "san-diego-ca",
   "cityLabel": "San Diego, CA",
   "query": "Best med spa in San Diego, CA for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Citrus Aesthetics",
+        "Dermacare Medical Aesthetics",
         "La Jolla Cosmetic Medical Spa",
-        "Neu Look Med Spa",
-        "Dermacare",
-        "Revive Med Spa",
-        "SDBotox"
+        "Glow Theory Aesthetic & Dermatology Studio",
+        "Premier Derm MD"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
         "La Jolla Cosmetic Medical Spa",
+        "Citrus Aesthetics",
         "Dermacare Medical Aesthetics",
-        "Botoxie",
-        "Neu Look Med Spa & Skin Center"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "La Jolla Cosmetic Medical Spa",
-        "Dermacare",
-        "Neu Look Med Spa & Skin Center",
-        "SDBotox",
-        "Revive Med Spa"
+        "Aluma Medical Aesthetics",
+        "Premier Derm MD",
+        "Glowtox Aesthetics - Pacific Beach",
+        "Vitality Aesthetics"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "The Laser Cafe Medical Spa",
-        "Revive Med Spa",
         "La Jolla Cosmetic Medical Spa",
-        "Dermacare Medical Aesthetics",
-        "SDBotox"
+        "The Laser Cafe Medical Spa",
+        "Skin Perfect Medical Spa",
+        "SDBotox",
+        "Botoxie / Neu Look Med Spa"
       ]
     }
   ],
@@ -51,57 +44,64 @@
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Revive Med Spa",
+      "name": "Citrus Aesthetics",
       "engines": [
         "ChatGPT",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "SDBotox",
-      "engines": [
-        "ChatGPT",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dermacare",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Dermacare Medical Aesthetics",
       "engines": [
-        "Claude",
-        "Perplexity"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Neu Look Med Spa & Skin Center",
+      "name": "Premier Derm MD",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Botoxie",
+      "name": "Aluma Medical Aesthetics",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Neu Look Med Spa",
+      "name": "Botoxie / Neu Look Med Spa",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Glow Theory Aesthetic & Dermatology Studio",
       "engines": [
         "ChatGPT"
+      ]
+    },
+    {
+      "name": "Glowtox Aesthetics - Pacific Beach",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "SDBotox",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Skin Perfect Medical Spa",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
@@ -109,7 +109,13 @@
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Vitality Aesthetics",
+      "engines": [
+        "Claude"
+      ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 17
 }

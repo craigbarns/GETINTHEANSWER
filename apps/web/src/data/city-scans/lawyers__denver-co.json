@@ -3,72 +3,46 @@
   "city": "denver-co",
   "cityLabel": "Denver, CO",
   "query": "Top personal injury lawyer in Denver, CO with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Tim Garvey",
-        "Fuicelli & Lee Injury Lawyers",
-        "The Denver Trial Lawyers",
-        "Chalat Law",
-        "Bachus & Schanker, LLC"
+        "Dan Caplis Law",
+        "Parker Lipman",
+        "Burg Simpson"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Stephen W. Wahlberg",
-        "Jim Chalat",
-        "Kyle Bachus"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "The Denver Trial Lawyers",
-        "Chalat Law",
-        "Bachus & Schanker, LLC",
-        "Fuicelli & Lee Injury Lawyers"
+        "Dan Caplis, Esq",
+        "Dan Lipman",
+        "Chris Koupal",
+        "Stephen J. Burg",
+        "Denver Trial Lawyers®"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Dan Caplis",
-        "Jordan Law",
         "Bachus & Schanker",
-        "Burg Simpson"
+        "Dan Caplis Law",
+        "Jeremy Rosenthal",
+        "Sean Olson",
+        "Todd Tenge",
+        "Kyle Bachus",
+        "Brian Michael Bradford",
+        "Frank Azar / Franklin D. Azar & Associates"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Bachus & Schanker, LLC",
+      "name": "Dan Caplis Law",
       "engines": [
         "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Chalat Law",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Fuicelli & Lee Injury Lawyers",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "The Denver Trial Lawyers",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
@@ -78,25 +52,49 @@
       ]
     },
     {
+      "name": "Brian Michael Bradford",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
       "name": "Burg Simpson",
       "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Dan Caplis",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Jim Chalat",
+      "name": "Chris Koupal",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Jordan Law",
+      "name": "Dan Caplis, Esq",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dan Lipman",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Denver Trial Lawyers®",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Frank Azar / Franklin D. Azar & Associates",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Jeremy Rosenthal",
       "engines": [
         "Perplexity"
       ]
@@ -104,19 +102,31 @@
     {
       "name": "Kyle Bachus",
       "engines": [
-        "Claude"
+        "Perplexity"
       ]
     },
     {
-      "name": "Stephen W. Wahlberg",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Tim Garvey",
+      "name": "Parker Lipman",
       "engines": [
         "ChatGPT"
+      ]
+    },
+    {
+      "name": "Sean Olson",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Stephen J. Burg",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Todd Tenge",
+      "engines": [
+        "Perplexity"
       ]
     }
   ],

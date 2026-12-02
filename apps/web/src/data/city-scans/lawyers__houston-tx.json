@@ -3,57 +3,48 @@
   "city": "houston-tx",
   "cityLabel": "Houston, TX",
   "query": "Top personal injury lawyer in Houston, TX with a proven track record",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Jim Adler",
-        "Arnold & Itkin LLP",
-        "Joe Stephens",
-        "Zehl Law",
-        "The Lanier Law Firm"
+        "Zehl & Associates",
+        "Baumgartner Law Firm",
+        "Sullo & Sullo, LLP",
+        "Gustin Law Firm",
+        "Law Office of Shane R. Kadlec"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "The Lanier Law Firm",
-        "The Texas Hammer®",
         "Zehl & Associates",
-        "The Stephens Law Firm"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Arnold & Itkin LLP",
-        "Zehl & Associates",
-        "Joe Stephens Law",
-        "Ramsey Law Group",
-        "Jim Adler & Associates"
+        "Gustin Law Firm",
+        "Williams Hart & Boundas",
+        "Baumgartner Law Firm"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Zehl & Associates Injury & Accident Lawyers",
-        "The Kishinevsky Law Firm",
-        "Perdue & Kidd",
-        "Gustin Law Firm"
+        "Zehl & Associates Injury & Accident Lawyer",
+        "Abraham, Watkins, Nichols, Agosto, Aziz & Stogner",
+        "Brian White Personal Injury Lawyers",
+        "The Law Offices of Hilda Sibrian",
+        "The Doan Law Firm / Jimmy Doan"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Arnold & Itkin LLP",
+      "name": "Baumgartner Law Firm",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "The Lanier Law Firm",
+      "name": "Gustin Law Firm",
       "engines": [
         "ChatGPT",
         "Claude"
@@ -62,82 +53,58 @@
     {
       "name": "Zehl & Associates",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Gustin Law Firm",
+      "name": "Abraham, Watkins, Nichols, Agosto, Aziz & Stogner",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Jim Adler",
+      "name": "Brian White Personal Injury Lawyers",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Law Office of Shane R. Kadlec",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Jim Adler & Associates",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Joe Stephens",
+      "name": "Sullo & Sullo, LLP",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Joe Stephens Law",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Perdue & Kidd",
+      "name": "The Doan Law Firm / Jimmy Doan",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Ramsey Law Group",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "The Kishinevsky Law Firm",
+      "name": "The Law Offices of Hilda Sibrian",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "The Stephens Law Firm",
+      "name": "Williams Hart & Boundas",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "The Texas Hammer®",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Zehl & Associates Injury & Accident Lawyers",
+      "name": "Zehl & Associates Injury & Accident Lawyer",
       "engines": [
         "Perplexity"
-      ]
-    },
-    {
-      "name": "Zehl Law",
-      "engines": [
-        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 18
+  "totalNamed": 14
 }

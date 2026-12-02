@@ -3,43 +3,33 @@
   "city": "denver-co",
   "cityLabel": "Denver, CO",
   "query": "Best pest control company in Denver, CO for a termite infestation",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Wolfco Pest Control",
+        "Terminix",
         "EnviroPest",
-        "Moxie Pest Control",
-        "Greyhawk Pest Control",
-        "Denver Termite",
-        "Solatera Home Services"
+        "Saela Pest Control",
+        "MeanGreen Pest Control"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Greyhawk Pest Control",
-        "Moxie Pest Control",
-        "EnviroPest"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "EnviroPest",
-        "Moxie Pest Control",
-        "Greyhawk Pest Control",
-        "Denver Termite",
-        "Environmental Pest Control"
+        "Wolfco Pest Control",
+        "Whitmore Pest & Wildlife Control of Denver",
+        "A.P. Pest Control",
+        "Terminix Pest Control"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
         "Orkin",
-        "Side by Side Pest Control",
-        "EnviroPest",
-        "Terminix"
+        "Terminix",
+        "EnviroPest"
       ]
     }
   ],
@@ -48,38 +38,33 @@
       "name": "EnviroPest",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Greyhawk Pest Control",
+      "name": "Terminix",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Moxie Pest Control",
+      "name": "Wolfco Pest Control",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Denver Termite",
+      "name": "A.P. Pest Control",
       "engines": [
-        "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Environmental Pest Control",
+      "name": "MeanGreen Pest Control",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
@@ -89,23 +74,23 @@
       ]
     },
     {
-      "name": "Side by Side Pest Control",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Solatera Home Services",
+      "name": "Saela Pest Control",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Terminix",
+      "name": "Terminix Pest Control",
       "engines": [
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Whitmore Pest & Wildlife Control of Denver",
+      "engines": [
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 17
+  "totalNamed": 12
 }

@@ -3,71 +3,45 @@
   "city": "dallas-tx",
   "cityLabel": "Dallas, TX",
   "query": "Who offers 24/7 emergency AC repair near me in Dallas, TX?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Ellis AC & Furnace Repair",
-        "Total Air & Heat",
-        "Berkeys",
-        "Rescue Air and Plumbing",
-        "Willard Cooling, Heating, Plumbing, & Electrical"
+        "Dallas Heating and Air Conditioning",
+        "Jade Air",
+        "Strike Force HVAC",
+        "M.B. Kiser Heating and Air Conditioning",
+        "Integrity Air Conditioning"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Ellis AC & Furnace Repair",
-        "Total Air & Heat",
-        "Cornerstone HVAC Dallas",
-        "Rescue Air and Plumbing",
-        "Willard Cooling, Heating, Plumbing, & Electrical"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Ellis AC & Furnace Repair",
-        "Total Air & Heat",
-        "Willard Cooling, Heating, Plumbing, & Electrical",
-        "Cornerstone HVAC Dallas"
+        "Dallas Heating and Air Conditioning",
+        "M.B. Kiser Heating and Air Conditioning Co. Inc",
+        "Strike Force HVAC",
+        "Jade Air",
+        "Integrity Air Conditioning"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Rescue Air and Plumbing",
-        "Willard Cooling, Heating, Plumbing, & Electrical",
-        "Jade Air",
-        "Elite Clean & Restoration",
-        "Proactive Air Conditioning",
-        "Berkeys",
-        "billyGO",
-        "Harlen Johnson HVAC, Plumbing & Electrical"
+        "Dallas Heating and Air Conditioning",
+        "TemperaturePro Dallas",
+        "Quality 1 Energy Systems Heating & Air Conditioning",
+        "Metro Air Conditioning Heating & Services",
+        "All Stars Electric",
+        "Harlen Johnson HVAC, Plumbing & Electrical",
+        "Willard Cooling, Heating, Plumbing & Electrical",
+        "LoneStar HVAC-R LLC"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Willard Cooling, Heating, Plumbing, & Electrical",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Ellis AC & Furnace Repair",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Rescue Air and Plumbing",
+      "name": "Dallas Heating and Air Conditioning",
       "engines": [
         "ChatGPT",
         "Claude",
@@ -75,29 +49,28 @@
       ]
     },
     {
-      "name": "Total Air & Heat",
+      "name": "Integrity Air Conditioning",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Berkeys",
+      "name": "Jade Air",
       "engines": [
         "ChatGPT",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Cornerstone HVAC Dallas",
+      "name": "Strike Force HVAC",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Elite Clean & Restoration",
+      "name": "All Stars Electric",
       "engines": [
         "Perplexity"
       ]
@@ -109,23 +82,47 @@
       ]
     },
     {
-      "name": "Jade Air",
+      "name": "LoneStar HVAC-R LLC",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Proactive Air Conditioning",
+      "name": "M.B. Kiser Heating and Air Conditioning",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "M.B. Kiser Heating and Air Conditioning Co. Inc",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Metro Air Conditioning Heating & Services",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "billyGO",
+      "name": "Quality 1 Energy Systems Heating & Air Conditioning",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "TemperaturePro Dallas",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Willard Cooling, Heating, Plumbing & Electrical",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 22
+  "totalNamed": 18
 }

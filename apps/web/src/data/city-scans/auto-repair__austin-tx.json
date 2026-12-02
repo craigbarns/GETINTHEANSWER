@@ -3,95 +3,101 @@
   "city": "austin-tx",
   "cityLabel": "Austin, TX",
   "query": "Best independent auto repair shop in Austin, TX for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Hill Country European Autoworks",
-        "DR Euromaster",
-        "Terry Sayther Automotive",
-        "European Motorwerks",
-        "European Automotive ATX"
+        "Ben's Workshop",
+        "Euroline Autowork LLC",
+        "Chuck the Mercedes Mechanic",
+        "Black Forest Werkshop",
+        "Motormania"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Hill Country European Autoworks",
-        "DR Euromaster",
+        "Euroline Autowork LLC",
+        "Munich Auto",
+        "Chuck the Mercedes Mechanic",
+        "Motormania",
         "Terry Sayther Automotive",
-        "European Motorwerks",
-        "European Automotive ATX"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Terry Sayther Automotive",
-        "DR Euromaster",
-        "European Motorwerks",
-        "Hill Country European Autoworks",
-        "European Automotive ATX"
+        "Ben's Workshop",
+        "Black Forest Werkshop",
+        "European Motorwerks"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Hill Country European Autoworks",
-        "DR Euromaster",
         "European Motorwerks",
-        "Luxury Auto Works",
-        "Ben White Automotive"
+        "DR Euromaster",
+        "Hill Country European Autoworks",
+        "TCM Werkshop",
+        "Terry Sayther Automotive",
+        "Luxury Auto Works"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "DR Euromaster",
+      "name": "Ben's Workshop",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
+      ]
+    },
+    {
+      "name": "Black Forest Werkshop",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Chuck the Mercedes Mechanic",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Euroline Autowork LLC",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "European Motorwerks",
       "engines": [
-        "ChatGPT",
         "Claude",
-        "Gemini",
         "Perplexity"
       ]
     },
     {
-      "name": "Hill Country European Autoworks",
+      "name": "Motormania",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "European Automotive ATX",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Terry Sayther Automotive",
       "engines": [
-        "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Ben White Automotive",
+      "name": "DR Euromaster",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Hill Country European Autoworks",
       "engines": [
         "Perplexity"
       ]
@@ -101,7 +107,19 @@
       "engines": [
         "Perplexity"
       ]
+    },
+    {
+      "name": "Munich Auto",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "TCM Werkshop",
+      "engines": [
+        "Perplexity"
+      ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 19
 }

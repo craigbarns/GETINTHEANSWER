@@ -3,125 +3,133 @@
   "city": "portland-or",
   "cityLabel": "Portland, OR",
   "query": "Best chiropractor in Portland, OR for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Rogue Chiropractic",
+        "Stumptown Chiropractic",
+        "Cascade Spine & Injury Center",
+        "Jordan Graeme, D.C., M.S.H.N.F.M",
+        "West Coast Chiropractic",
+        "Bridgetown Chiropractic and Wellness",
         "Solutions Sports & Spine",
-        "Bridgetown Chiropractic",
-        "Portland Backsmith Chiropractic",
-        "Wise Chiropractic"
+        "Laurelhurst Chiropractic",
+        "Portland Chiropractic Clinic"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Cascade Spine & Injury Center",
+        "Stumptown Chiropractic",
+        "West Coast Chiropractic",
         "Solutions Sports & Spine",
-        "Rogue Chiropractic",
-        "Portland Wellness Care",
-        "Portland Backsmith Chiropractic",
-        "Bridgetown Chiropractic"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Solutions Sports & Spine",
-        "Wise Chiropractic",
-        "Portland Wellness Care",
-        "Portland Backsmith Chiropractic Care",
-        "Bridgetown Chiropractic"
+        "Bridgetown Chiropractic and Wellness"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Rogue Chiropractic",
-        "Calm Chiropractic and Wellness",
-        "Sunstone Chiropractic and Massage",
-        "Concordia Chiropractic Center",
-        "Back To Life Chiropractic"
+        "Dr. Todd J. Hartwig at Marcum Chiropractic Clinic",
+        "Dr. Keenan Borgardt",
+        "Dr. Jeff Devine",
+        "True Chiropractic Portland",
+        "ALVIS Chiropractic",
+        "Pro Health Therapies / Dr. Norman Price"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Bridgetown Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Rogue Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Solutions Sports & Spine",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Portland Backsmith Chiropractic",
+      "name": "Bridgetown Chiropractic and Wellness",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Portland Wellness Care",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Wise Chiropractic",
+      "name": "Cascade Spine & Injury Center",
       "engines": [
         "ChatGPT",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Back To Life Chiropractic",
+      "name": "Solutions Sports & Spine",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Stumptown Chiropractic",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "West Coast Chiropractic",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "ALVIS Chiropractic",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Calm Chiropractic and Wellness",
+      "name": "Dr. Jeff Devine",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Concordia Chiropractic Center",
+      "name": "Dr. Keenan Borgardt",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Portland Backsmith Chiropractic Care",
+      "name": "Dr. Todd J. Hartwig at Marcum Chiropractic Clinic",
       "engines": [
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
-      "name": "Sunstone Chiropractic and Massage",
+      "name": "Jordan Graeme, D.C., M.S.H.N.F.M",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Laurelhurst Chiropractic",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Portland Chiropractic Clinic",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Pro Health Therapies / Dr. Norman Price",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "True Chiropractic Portland",
       "engines": [
         "Perplexity"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 19
 }

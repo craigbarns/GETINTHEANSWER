@@ -3,125 +3,136 @@
   "city": "los-angeles-ca",
   "cityLabel": "Los Angeles, CA",
   "query": "Best med spa in Los Angeles, CA for Botox and dermal fillers",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Cienega Medical",
-        "OU Beauty",
-        "Vanity Look Skin Center",
-        "Nassif MD Medical Spa",
-        "Dr. Refresh Med Spa"
+        "Rejuvify Med Spa",
+        "YouthFill MD Med Spa - Beverly Hills",
+        "SILK, A Medical Spa",
+        "Ruth Swissa Permanent Makeup and Med Spa",
+        "Giffen Health – Injectables & Skin Resurfacing",
+        "Beverly Hills Beauty & Aesthetics"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Beverly Wilshire Aesthetics",
-        "OU Beauty",
-        "Vanity Look Skin Center",
-        "Cienega Medical",
-        "Dr. Paul Yamauchi Dermatology"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "OU Beauty",
-        "Vanity Look Skin Center",
-        "Cienega Medical",
-        "NassifMD Medical Spa®",
-        "Stoker Aesthetics"
+        "Rejuvify Med Spa",
+        "Ruth Swissa Permanent Makeup and Med Spa",
+        "Dahl Aesthetics, Skin Care & Wellness",
+        "Aleix Maximus Bazzi, MD | L'Artiste Aesthetics",
+        "Beverly Hills Beauty & Aesthetics",
+        "Cosmetic Injectables Center Medspa"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "Beverly Wilshire Aesthetics",
-        "Cienega Medical",
-        "Cienega Med Spa",
-        "Marina Medspa",
-        "Smooth Skin Lounge"
+        "Next Health Century City Westfield Mall",
+        "Double J Medical Aesthetics and Hair Clinic",
+        "Bright Medical Spa",
+        "Skinsation LA",
+        "Beverly Wilshire Aesthetics Beverly Hills Medical Spa",
+        "Nassif MD Medspa"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Cienega Medical",
+      "name": "Beverly Hills Beauty & Aesthetics",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "OU Beauty",
+      "name": "Rejuvify Med Spa",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Vanity Look Skin Center",
+      "name": "Ruth Swissa Permanent Makeup and Med Spa",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Beverly Wilshire Aesthetics",
-      "engines": [
-        "Claude",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Nassif MD Medical Spa",
-      "engines": [
-        "ChatGPT",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Cienega Med Spa",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dr. Paul Yamauchi Dermatology",
+      "name": "Aleix Maximus Bazzi, MD | L'Artiste Aesthetics",
       "engines": [
         "Claude"
       ]
     },
     {
-      "name": "Dr. Refresh Med Spa",
+      "name": "Beverly Wilshire Aesthetics Beverly Hills Medical Spa",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Bright Medical Spa",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Cosmetic Injectables Center Medspa",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dahl Aesthetics, Skin Care & Wellness",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Double J Medical Aesthetics and Hair Clinic",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Giffen Health – Injectables & Skin Resurfacing",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "Marina Medspa",
+      "name": "Nassif MD Medspa",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Smooth Skin Lounge",
+      "name": "Next Health Century City Westfield Mall",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Stoker Aesthetics",
+      "name": "SILK, A Medical Spa",
       "engines": [
-        "Gemini"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Skinsation LA",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "YouthFill MD Med Spa - Beverly Hills",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 18
 }

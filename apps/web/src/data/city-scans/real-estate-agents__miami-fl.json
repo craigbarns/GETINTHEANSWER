@@ -3,45 +3,35 @@
   "city": "miami-fl",
   "cityLabel": "Miami, FL",
   "query": "Who is the best real estate agent to sell a luxury home in Miami, FL?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Dora Puig - Luxe Living Realty",
-        "Jeff Miller - Jeff Miller Group",
+        "The Jills Zeder Group",
         "Abraham Ash",
-        "Joanna Jimenez - The Opes Group at Compass",
-        "Michele Redlich - Coldwell Banker"
+        "Dora Puig",
+        "Eric Farmelant",
+        "The Carroll Group"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Dora Puig",
+        "The Jills Zeder Group",
         "Abraham Ash",
-        "Jeff Miller",
-        "Michele Redlich",
-        "Joanna Jimenez"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Luxe Living Realty",
-        "Jeff Miller Group",
-        "Coldwell Banker Global Luxury",
-        "The Opes Group at Compass",
-        "Michele Redlich"
+        "Dina Goldentayer",
+        "Ximena Penuela"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "David Siddons",
-        "The Jills Zeder Group",
+        "David Siddons Group",
+        "Dora Puig",
+        "Joelle Oiknine",
         "Ivan & Mike Team",
-        "Dora Puig"
+        "Abraham Ash"
       ]
     }
   ],
@@ -50,37 +40,38 @@
       "name": "Abraham Ash",
       "engines": [
         "ChatGPT",
-        "Claude"
+        "Claude",
+        "Perplexity"
       ]
     },
     {
       "name": "Dora Puig",
       "engines": [
-        "Claude",
+        "ChatGPT",
         "Perplexity"
       ]
     },
     {
-      "name": "Michele Redlich",
+      "name": "The Jills Zeder Group",
       "engines": [
-        "Claude",
-        "Gemini"
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
-      "name": "Coldwell Banker Global Luxury",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "David Siddons",
+      "name": "David Siddons Group",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Dora Puig - Luxe Living Realty",
+      "name": "Dina Goldentayer",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Eric Farmelant",
       "engines": [
         "ChatGPT"
       ]
@@ -92,59 +83,23 @@
       ]
     },
     {
-      "name": "Jeff Miller",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Jeff Miller - Jeff Miller Group",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Jeff Miller Group",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Joanna Jimenez",
-      "engines": [
-        "Claude"
-      ]
-    },
-    {
-      "name": "Joanna Jimenez - The Opes Group at Compass",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "Luxe Living Realty",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Michele Redlich - Coldwell Banker",
-      "engines": [
-        "ChatGPT"
-      ]
-    },
-    {
-      "name": "The Jills Zeder Group",
+      "name": "Joelle Oiknine",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "The Opes Group at Compass",
+      "name": "The Carroll Group",
       "engines": [
-        "Gemini"
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Ximena Penuela",
+      "engines": [
+        "Claude"
       ]
     }
   ],
-  "totalNamed": 19
+  "totalNamed": 14
 }

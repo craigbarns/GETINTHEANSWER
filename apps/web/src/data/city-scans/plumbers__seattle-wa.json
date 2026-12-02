@@ -3,47 +3,37 @@
   "city": "seattle-wa",
   "cityLabel": "Seattle, WA",
   "query": "Who is the most reliable emergency plumber in Seattle, WA for a burst pipe?",
-  "scannedAt": "2026-11-05",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
         "2 Sons Plumbing & Sewer",
-        "Mega Mushroom Plumbing and Mechanical",
-        "Water Heater Doctor",
+        "Bee's Plumbing and Heating",
+        "Bob Oates Plumbing, Sewer & Rooter",
         "Beacon Plumbing",
-        "Roto-Rooter"
+        "Fischer Plumbing"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
-        "Roto-Rooter",
-        "2 Sons Plumbing & Sewer",
         "Bee's Plumbing and Heating",
+        "2 Sons Plumbing & Sewer",
+        "Ben's Plumbing & Drain Cleaning",
+        "Bob Oates Sewer Rooter",
         "Beacon Plumbing",
         "True Blue Plumbing Northwest"
       ]
     },
     {
-      "engine": "Gemini",
-      "businesses": [
-        "Beacon Plumbing",
-        "Roto-Rooter Plumbing & Water Cleanup",
-        "Bob Oates Plumbing, Sewer & Rooter",
-        "Bee's Plumbing and Heating",
-        "2 Sons Plumbing & Sewer",
-        "O'Neill Plumbing"
-      ]
-    },
-    {
       "engine": "Perplexity",
       "businesses": [
-        "2 Sons Plumbing & Sewer",
-        "Gene Johnson Plumbing, Heating, Cooling & Electrical",
-        "I Need A Plumber Now",
-        "Raymark Plumbing & Sewer",
-        "Bob Oates Plumbing, Sewer & Rooter"
+        "Rush Plumbing",
+        "Bob Oates Sewer Rooter",
+        "Mr. Rooter Plumbing Seattle",
+        "Harts Plumbers",
+        "Price Busters Plumbing"
       ]
     }
   ],
@@ -52,74 +42,70 @@
       "name": "2 Sons Plumbing & Sewer",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Perplexity"
+        "Claude"
       ]
     },
     {
       "name": "Beacon Plumbing",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
       "name": "Bee's Plumbing and Heating",
-      "engines": [
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Bob Oates Plumbing, Sewer & Rooter",
-      "engines": [
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Roto-Rooter",
       "engines": [
         "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Gene Johnson Plumbing, Heating, Cooling & Electrical",
+      "name": "Bob Oates Sewer Rooter",
       "engines": [
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "I Need A Plumber Now",
+      "name": "Ben's Plumbing & Drain Cleaning",
       "engines": [
-        "Perplexity"
+        "Claude"
       ]
     },
     {
-      "name": "Mega Mushroom Plumbing and Mechanical",
+      "name": "Bob Oates Plumbing, Sewer & Rooter",
       "engines": [
         "ChatGPT"
       ]
     },
     {
-      "name": "O'Neill Plumbing",
+      "name": "Fischer Plumbing",
       "engines": [
-        "Gemini"
+        "ChatGPT"
       ]
     },
     {
-      "name": "Raymark Plumbing & Sewer",
+      "name": "Harts Plumbers",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "name": "Mr. Rooter Plumbing Seattle",
       "engines": [
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Price Busters Plumbing",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Rush Plumbing",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
@@ -127,13 +113,7 @@
       "engines": [
         "Claude"
       ]
-    },
-    {
-      "name": "Water Heater Doctor",
-      "engines": [
-        "ChatGPT"
-      ]
     }
   ],
-  "totalNamed": 21
+  "totalNamed": 16
 }

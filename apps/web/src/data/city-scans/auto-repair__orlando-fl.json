@@ -3,15 +3,16 @@
   "city": "orlando-fl",
   "cityLabel": "Orlando, FL",
   "query": "Best independent auto repair shop in Orlando, FL for European cars",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Dealer Service Alternative",
-        "JSI European Specialist",
-        "Europa Auto",
-        "Eurocraft Automotive",
+        "Dynasty Automotive Orlando",
+        "Sports & Import Services",
+        "Auto Solutions",
+        "FS Tuning European Autowerks",
+        "Euro Motors",
         "Corsa Automotive"
       ]
     },
@@ -19,104 +20,88 @@
       "engine": "Claude",
       "businesses": [
         "Corsa Automotive",
-        "Dealer Service Alternative",
-        "JSI European",
-        "Europa Auto",
-        "EuroCraft Automotive"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Dealer Service Alternative (DSA)",
-        "Eurocraft Automotive",
-        "JSI European",
-        "Europa Auto",
-        "Corsa Automotive"
+        "Euro Motors",
+        "Dynasty Automotive Orlando",
+        "Auto Solutions",
+        "FS Tuning European Autowerks"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "JSI European Specialist",
-        "Dealer Service Alternative",
-        "Euro Motors",
-        "Irish Mike’s Automotive",
-        "C & S Euro Shop"
+        "Dynasty Automotive",
+        "Eurocraft Automotive",
+        "C&S Euro Shop",
+        "JSI European Specialist"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Corsa Automotive",
+      "name": "Auto Solutions",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Dealer Service Alternative",
+      "name": "Corsa Automotive",
       "engines": [
         "ChatGPT",
-        "Claude",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Dynasty Automotive Orlando",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Euro Motors",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "FS Tuning European Autowerks",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "C&S Euro Shop",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Dynasty Automotive",
+      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Eurocraft Automotive",
       "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Europa Auto",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "JSI European",
-      "engines": [
-        "Claude",
-        "Gemini"
+        "Perplexity"
       ]
     },
     {
       "name": "JSI European Specialist",
       "engines": [
-        "ChatGPT",
         "Perplexity"
       ]
     },
     {
-      "name": "C & S Euro Shop",
+      "name": "Sports & Import Services",
       "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Dealer Service Alternative (DSA)",
-      "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Euro Motors",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Irish Mike’s Automotive",
-      "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 20
+  "totalNamed": 15
 }

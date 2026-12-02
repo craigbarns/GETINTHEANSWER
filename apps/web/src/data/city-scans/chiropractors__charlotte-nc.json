@@ -3,114 +3,119 @@
   "city": "charlotte-nc",
   "cityLabel": "Charlotte, NC",
   "query": "Best chiropractor in Charlotte, NC for lower back pain and sciatica",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
+        "Peak Health Chiropractic",
+        "Charlotte Chiropractic Center, PLLC",
+        "Jaffe Chiropractic",
+        "Williams Chiropractic and Wellness, PLLC",
         "Keith Clinic",
-        "Innovation Health",
-        "Proactive Chiropractic",
-        "Bowker Clinic",
-        "Limitless Chiropractic"
+        "Clear Life Scoliosis and Chiropractic Center",
+        "Accident & Injury Center"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Peak Health Chiropractic",
+        "Charlotte Chiropractic Center, PLLC",
+        "Clear Life Scoliosis and Chiropractic Center",
+        "Jaffe Chiropractic",
         "Keith Clinic",
-        "Innovation Health",
-        "Limitless Chiropractic",
-        "Proactive Chiropractic",
-        "Bowker Clinic"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "Keith Clinic",
-        "Innovation Health",
-        "Limitless Chiropractic",
-        "Bowker Clinic of Chiropractic"
+        "Proactive Chiropractic"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
+        "Charlotte Chiropractic Center",
         "Jaffe Chiropractic",
-        "Clearview Family Chiropractic",
-        "Greater Life Chiropractic",
-        "Active Life NC"
+        "Chiropractic Fitness",
+        "ChiroCarolina",
+        "Tebby Chiropractic and Sports Medicine Clinic"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "Innovation Health",
+      "name": "Jaffe Chiropractic",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini"
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Charlotte Chiropractic Center, PLLC",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Clear Life Scoliosis and Chiropractic Center",
+      "engines": [
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Keith Clinic",
       "engines": [
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Claude"
       ]
     },
     {
-      "name": "Limitless Chiropractic",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Bowker Clinic",
+      "name": "Peak Health Chiropractic",
       "engines": [
         "ChatGPT",
         "Claude"
+      ]
+    },
+    {
+      "name": "Accident & Injury Center",
+      "engines": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "name": "Charlotte Chiropractic Center",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "ChiroCarolina",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Chiropractic Fitness",
+      "engines": [
+        "Perplexity"
       ]
     },
     {
       "name": "Proactive Chiropractic",
       "engines": [
-        "ChatGPT",
         "Claude"
       ]
     },
     {
-      "name": "Active Life NC",
+      "name": "Tebby Chiropractic and Sports Medicine Clinic",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Bowker Clinic of Chiropractic",
+      "name": "Williams Chiropractic and Wellness, PLLC",
       "engines": [
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Clearview Family Chiropractic",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Greater Life Chiropractic",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Jaffe Chiropractic",
-      "engines": [
-        "Perplexity"
+        "ChatGPT"
       ]
     }
   ],

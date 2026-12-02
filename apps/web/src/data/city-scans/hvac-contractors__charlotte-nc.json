@@ -3,136 +3,116 @@
   "city": "charlotte-nc",
   "cityLabel": "Charlotte, NC",
   "query": "Who offers 24/7 emergency AC repair near me in Charlotte, NC?",
-  "scannedAt": "2026-09-06",
+  "scannedAt": "2026-12-02",
   "engines": [
     {
       "engine": "ChatGPT",
       "businesses": [
-        "Keystone HVAC Charlotte",
-        "One Hour Heating & Air Conditioning® of Charlotte",
-        "Roland Black",
         "Morris-Jenkins",
-        "ER Services Heating and Cooling"
+        "Service Experts Charlotte",
+        "City Heating & Air Conditioning",
+        "Ross & Witmer",
+        "Quality Pro Services"
       ]
     },
     {
       "engine": "Claude",
       "businesses": [
+        "Service Experts Charlotte",
+        "City Heating & Air Conditioning",
+        "Penguin Cooling & Heating",
         "One Hour Heating & Air Conditioning® of Charlotte",
-        "Keystone HVAC Charlotte",
-        "Roland Black",
-        "Morris-Jenkins",
-        "ER Services Heating and Cooling"
-      ]
-    },
-    {
-      "engine": "Gemini",
-      "businesses": [
-        "One Hour Heating & Air Conditioning® of Charlotte",
-        "Keystone HVAC Charlotte",
-        "Roland Black",
-        "ER Services Heating and Cooling",
-        "Morris-Jenkins"
+        "Ross & Witmer"
       ]
     },
     {
       "engine": "Perplexity",
       "businesses": [
-        "One Hour Heating & Air Conditioning of Charlotte",
-        "Bradham Comfort Services",
         "Service Experts Charlotte",
-        "South End Plumbing Heating & Air",
-        "Aire Serv Charlotte",
-        "Brothers Heating, Cooling & Plumbing",
-        "Rudy Cools Heating & Air Conditioning",
-        "Total Plumbing Pros"
+        "Morris-Jenkins",
+        "Brothers Heating, Cooling, & Plumbing",
+        "Ross & Witmer",
+        "Aire Serv of Charlotte",
+        "One Hour Heating & Air Conditioning® of Charlotte",
+        "Horne HVAC Charlotte",
+        "Chad Love Services"
       ]
     }
   ],
   "businesses": [
     {
-      "name": "One Hour Heating & Air Conditioning® of Charlotte",
+      "name": "Ross & Witmer",
       "engines": [
         "ChatGPT",
         "Claude",
-        "Gemini",
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "ER Services Heating and Cooling",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Keystone HVAC Charlotte",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Morris-Jenkins",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Roland Black",
-      "engines": [
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "Aire Serv Charlotte",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Bradham Comfort Services",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Brothers Heating, Cooling & Plumbing",
-      "engines": [
-        "Perplexity"
-      ]
-    },
-    {
-      "name": "Rudy Cools Heating & Air Conditioning",
-      "engines": [
         "Perplexity"
       ]
     },
     {
       "name": "Service Experts Charlotte",
       "engines": [
+        "ChatGPT",
+        "Claude",
         "Perplexity"
       ]
     },
     {
-      "name": "South End Plumbing Heating & Air",
+      "name": "City Heating & Air Conditioning",
+      "engines": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "name": "Morris-Jenkins",
+      "engines": [
+        "ChatGPT",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "One Hour Heating & Air Conditioning® of Charlotte",
+      "engines": [
+        "Claude",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Aire Serv of Charlotte",
       "engines": [
         "Perplexity"
       ]
     },
     {
-      "name": "Total Plumbing Pros",
+      "name": "Brothers Heating, Cooling, & Plumbing",
       "engines": [
         "Perplexity"
+      ]
+    },
+    {
+      "name": "Chad Love Services",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Horne HVAC Charlotte",
+      "engines": [
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Penguin Cooling & Heating",
+      "engines": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "Quality Pro Services",
+      "engines": [
+        "ChatGPT"
       ]
     }
   ],
-  "totalNamed": 23
+  "totalNamed": 18
 }
